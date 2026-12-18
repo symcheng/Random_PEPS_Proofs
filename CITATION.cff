@@ -5,7 +5,7 @@ title: "Random PEPS Proofs"
 authors:
   - family-names: "Cheng"
     given-names: "Song"
-version: "1.0"
+version: "1.1"
 repository-code: "https://github.com/symcheng/Random_PEPS_Proofs"
 license: Apache-2.0
 keywords:

@@ -1,112 +1,76 @@
-# Reproducing the main-text Lean proofs
+# Reproducing the v1.1 Lean proofs
 
-Start at the project root containing `SHA256SUMS`. In the Git repository, run
-`python3 -B verify.py` to verify the sources, the two archived runs and the maps.
-If `generated/` is present at that root, the same command checks all 2,170
-generated files. From a full Git checkout, `python3 -B lean/release/package.py check`
-also runs this check and requires `generated/`. A clean checkout can rebuild the
-files from the pinned inputs.
-The v1.0 release ZIP includes these files. Section 1 describes its strict check.
+Run commands from the directory containing `verify.py`. Start with the [15-label review](../MAIN_THEOREMS.md), [guide to the new proofs](../flagship/README.md) or [evidence directory](../../evidence/README.md). The manuscript is separate.
 
-The [index](../theorem_index.tsv) contains labels and line ranges from the
-10 December 2026 reference. The manuscript is separate from this distribution.
-Read the [statement review](../MAIN_THEOREMS.md) before interpreting the count
-of 14 theorem labels. It explains the conditional hypothesis in `thm:A`, the
-Gaussian estimates that discharge the intermediate assumptions at bond dimension
-five, and the scope of the arithmetic and sampling models. The statement
-correspondence is a mathematical review. Lean checks the formal statements.
+## 1. Check the archive and evidence offline
 
-## 1. Check a downloaded copy offline
-
-Compare the SHA-256 of the ZIP with a trusted copy of the detached checksum.
-For example, in the download directory on Linux, run
-`sha256sum -c PEPSProofs-v1.0.zip.sha256`. On macOS use
-`shasum -a 256 -c PEPSProofs-v1.0.zip.sha256`. The checksums detect corruption.
-They provide no signature or independent evidence of authorship.
-
-Use a fresh extraction. The file manifest is exhaustive, so additional files
-such as `.DS_Store`, a build directory or a Python bytecode cache will fail
-the check. The commands use Python 3.9 or later and its standard library.
+The full asset is `PEPSProofs-v1.1.zip`. Place its checksum file beside it, then verify before extracting. On macOS use `shasum -a 256 -c PEPSProofs-v1.1.zip.sha256` in place of `sha256sum`.
 
 ```sh
-python3 -B lean/release/package.py check
+sha256sum -c PEPSProofs-v1.1.zip.sha256
+unzip PEPSProofs-v1.1.zip
+cd PEPSProofs-v1.1
+python3 -B verify.py
 ```
 
-This [package check](package.py) validates the file list, input snapshot,
-generated source digests, two sets of proof records, diagrams and internal
-links. It runs the checks in [verify_release.py](verify_release.py). These
-recompute tables from stored logs and check that the sources and compiled-object
-receipts agree. Offline checking trusts the archived Lean output. For example,
-the six auxiliary numeric checks have stored logs. Their exit codes are checked
-when the programs are actually run during the next procedure.
+The same command works in a Git checkout. Python 3.9 or later and its standard library suffice. The verifier hashes the shared files, scans the Lean sources for proof placeholders and project axioms, checks the archived core and joint audits, reconstructs all 73 worker outputs, checks internal links and regenerates all six maps and indexes for byte comparison. With `generated/` present, it also verifies 2,170 generated files. Without them it checks the published records and generator inputs.
+
+To compare a ZIP with a separate checkout, run `python3 -B verify.py --archive /path/to/PEPSProofs-v1.1.zip` in the checkout. This checks the checksum when available, the exact ordered file list, every member's hash and the numerical witnesses. The checker reads the compressed entries without executing any code from that ZIP. Digests detect differences relative to a trusted copy. They provide no signature or independent evidence of authorship.
+
+For a readable copy of the combined Lean output, export the [recorded log set](../../evidence/worker-logs.sha256). Use a new directory.
+
+```sh
+python3 -B lean/flagship/receipts.py ../PEPSProofs-logs
+python3 -B lean/flagship/replay.py collect ../PEPSProofs-audit ../PEPSProofs-logs
+```
+
+The second command compares each worker file with its recorded digest and recomputes the joint tables from the recovered logs. A reader who has the manuscript can optionally run `python3 -B lean/flagship/replay.py compare /path/to/flagship.tex`. It hashes the 15 theorem environments in order after removing comments and normalizing whitespace, nonbreaking spaces and one typesetting wrapper. [Statement hashes](../flagship/statements.sha256.tsv) detect textual drift. The [mathematical review](../MAIN_THEOREMS.md) describes how the prose corresponds to Lean.
 
 ## 2. Rebuild the entire proof
 
-Use a Linux environment with UTF-8, LF line endings, Git, Python ≥ 3.9 with
-assertions enabled, a C++17 compiler supporting `unsigned __int128`, and
-Lean **4.36.0-rc1** with Lake. The default compiler is `c++`. To select a
-different one, set `CXX`. Use the [pinned toolchain](../lean-toolchain)
-through elan or supply matching `lean` and `lake` executables on `PATH`.
+Use x86-64 Linux with UTF-8, LF line endings, symlinks, Git, Python 3.9+ with assertions enabled, and a C++17 compiler supporting `unsigned __int128`. Set `CXX` to override `c++`. Install the [pinned Lean toolchain](../lean-toolchain) with Lake using elan, or supply matching binaries on `PATH`. The recorded build used Lean 4.36.0-rc1, commit `c9afcddf514a6772bd4d649f7cfc04eff0b9f15e`. Leave room for thousands of files and open descriptors. A soft limit of 8,192 descriptors worked in the recorded environment.
 
-The first run needs network access to fetch missing dependencies and curl to
-download the mathlib cache. The [Lake lockfile](../lake-manifest.json) fixes all
-14 external Git revisions. Keep the destination outside the extracted directory.
-It must not exist yet. Reusing project objects, previous logs or the shipped
-generated source would defeat a clean replay.
+The first run needs Git access for any missing dependencies and curl for the mathlib cache. The [Lake lockfile](../lake-manifest.json) pins all 14 external repositories. Choose a new, nonexistent output path outside the source directory.
 
 ```sh
-python3 -B lean/release/replay.py ../PEPSProofs-fresh --jobs 4 --threads 8
-python3 -B lean/release/refinements.py ../PEPSProofs-fresh
+python3 -B -u lean/flagship/rebuild.py ../PEPSProofs-fresh --jobs 4 --threads 8
 ```
 
-Run both commands from the same project root. The first compiles the
-core and checks its evidence. The second reads the two extra Lean sources from the original directory
-and the checked core sources, tools and objects from the new build. It
-compiles the eight supporting modules in a fresh system temporary directory
-and checks their dependency paths and the enlarged inventory.
+The [driver](../flagship/rebuild.py) prepares the audited sources, builds the base in `core/`, checks the supporting proofs, compiles all additions and reruns the joint audit, direct references and exact comparison count. Success requires the final line beginning `Verified v1.1 with Lean. 15/15 labels` and a zero exit status. An intermediate 14-label result belongs to the archived core. The default Lake targets alone cover only part of this process.
 
-The two numbers are an example. `--threads` sets `LEAN_NUM_THREADS` during
-the build. `--jobs` bounds the number of simultaneous audit or certificate
-processes, which are separate Lean processes with their own memory use.
-The full verification is a large server workload. Allow space for the
-external checkouts, their builds and the project output. For measured elapsed
-times and disk usage of the reference run, inspect `evidence/runs.json`.
-The figures are observations on a shared host. They are not resource limits.
-The full replay sets no Lean memory cap.
+| Directory under the new destination | Contents |
+| --- | --- |
+| `core/lean/.lake/` | Dependency builds, project objects and regenerated numerical witnesses |
+| `core/evidence/` | Core and supporting proof records |
+| `input/` | Isolated input for the 71-command joint audit |
+| `output/logs/` | Worker output, including `AuditAll.log` and `Parameter105.log` |
+| `output/reports/` | Fresh Lean type, direct-reference and comparison-count reports |
+| `audit/` | Newly computed joint summary, digests and tables |
 
-For a background run with an existing trusted collection of external
-dependencies, substitute the directory containing the 14 matching Git
-checkouts for the last argument below. Run from the extracted root.
+This is a server workload. `--threads` sets the Lean thread count during the Lake build. `--jobs` bounds the number of concurrent certificate or module checks. Each can run a separate Lean process. The [core timings and disk usage](../../evidence/runs.json) and [joint worker timings](../../evidence/runs.tsv) are observations on shared hardware. The driver sets no Lean memory cap.
+
+For a background job with trusted external dependencies, substitute their existing `.lake/packages` path below. Check the exit file as well as the log. Failed runs keep their diagnostics.
 
 ```sh
 nohup sh -c '
-  python3 -B -u lean/release/replay.py ../PEPSProofs-repeat \
-    --jobs 4 --threads 8 --packages /path/to/trusted/.lake/packages &&
-  python3 -B -u lean/release/refinements.py ../PEPSProofs-repeat
-  rc=$?
-  printf "%s\n" "$rc" > ../PEPSProofs-repeat.exit
-  exit "$rc"
+  python3 -B -u lean/flagship/rebuild.py ../PEPSProofs-repeat \
+    --jobs 4 --threads 8 --packages /path/to/trusted/.lake/packages
+  status=$?
+  printf "%s\n" "$status" > ../PEPSProofs-repeat.exit
+  exit "$status"
 ' > ../PEPSProofs-repeat.log 2>&1 </dev/null &
 ```
 
-- `--packages` copies the external checkouts including existing dependency
-  builds and symbolic links. It skips the explicit cache download. The audit
-  checks each Git HEAD and tracked-file status. Supply only trusted external
-  binaries and checkouts with intact Git metadata.
-- `--no-cache` skips the explicit mathlib cache download. Missing packages
-  still require Git access. The replay disables Lake's general artifact cache
-  and clears inherited project import paths.
-- Check both exit statuses and the final messages `Clean replay complete` and
-  `Supporting checks complete`. Audit output appears under `evidence/` in the
-  new directory. For a retry of the second stage alone, use its `--output`
-  option with a new directory to keep old diagnostics.
-  A failed destination remains available for diagnosis. Use a new path on
-  retry. Running `lake build` by itself checks only the default targets.
+- `--packages` copies the external checkouts, symlinks and prebuilt dependencies, then skips the explicit mathlib cache fetch. Use trusted builds with intact Git metadata. The audit checks revisions and tracked-file status.
+- `--no-cache` skips the explicit mathlib cache download. Lake can still need network access for missing repositories.
+- `--reuse-core ../PEPSProofs-fresh/core` selects an existing build for a shorter replay. Use a new destination and omit the other cache options. This recompiles the additions and supporting modules and runs the complete joint audit. It leaves the existing 4,236 base modules in place. Every reused project and certificate object must match its pinned digest. Use a full build to regenerate those objects from source.
 
-### What the two stages check
+## 3. What runs at each stage
+
+### Pinned core and supporting proofs
 
 1. [Prepare the input tree](replay.py) from the [2,504-file manifest](inputs.sha256).
-   This includes the theorem index, 2,454 Lean files, the build
+   This includes the v1.0 core index, 2,454 Lean files, the build
    configuration, generators and their data. The top-level Lean and Python files under
    `lean/release/` are also copied. The project and joint audits record the
    same 20 core audit hashes, including the manifest. The supporting audit
@@ -144,7 +108,7 @@ nohup sh -c '
    including the same counts for the original 4,236 modules. It audits the
    60 named supporting results and traces their actual reference paths.
 
-The 28 named supplementary theorems are checked separately by
+The 28 original supporting theorems are checked separately by
 [CostBounds](CostBounds.lean), [Grouping](Grouping.lean),
 [Measurement](Measurement.lean), [SuccessEvents](SuccessEvents.lean) and
 [JointSampling](JointSampling.lean). The second stage adds 10 results
@@ -153,72 +117,23 @@ lists accompany the extended inventory.
 The checkerboard checks cover 2,614 printed entries and 29,358 required
 direct references. These are counts of checks, which may repeat a declaration.
 
-## 3. Trace a dependency
+### Joint verification
 
-Open `DEPENDENCIES.html` in a browser. Its data are embedded and the page makes
-no network requests. Pick a paper label, then an entry. Expand the source locations
-and the type printed by Lean. The upper list shows
-direct references. The lower search finds shortest reference paths to project
-modules. Both types and proof terms can contain references. Pure imports do
-not imply a reference. The search stops at external library declarations.
-Use the language button to switch between English and Chinese.
+The [flagship worker](../flagship/worker.py) rechecks 2,568 project files, nine IR signatures and 1,695 certificate artifacts before and after compilation. The project search path is a fresh directory populated only from these lists. The worker compiles 57 `LowCorner` modules, two public interfaces, eight supporting modules and two audit tools. The 69 builds plus `Parameter105.lean` and [AuditAll.lean](../flagship/AuditAll.lean) give 71 commands.
 
-Choose **View supporting results** for a separate view of the seven proof
-files and their 60 named results. Open the selected Lean proof or the whole
-source file. In this view the first steps listed come from the retained
-shortest paths. They are examples. The complete list of direct project
-references is available in the main view for the 66 core entries.
+The mathematical inventory covers 4,303 modules. It includes 59 additions to the 4,244-module extended base. The two audit tools and standalone drivers are outside this count. [Report.lean](../flagship/Report.lean) extracts types and direct dependencies of the 127 named theorems. [CountComparisons.lean](../flagship/CountComparisons.lean) verifies the size of the finite low-dimensional check. Both additional outputs are compared with their archived logs.
 
-The two printable SVGs use the same index as the explorer. The top 14 rows
-show a direct theorem reference for each manuscript label. The seven rows
-below the numerical certificates show one first step per supporting file.
-The label under each of those steps distinguishes a theorem from a constant.
-Each mark represents one of the 66 main entries or 60 supporting results in
-the order of `ENTRY_POINTS.tsv` or `SUPPORTING.tsv`. The dark mark identifies
-the example in that row. Keep `DEPENDENCIES.html` in the same directory as the
-SVG and open the SVG in a browser to follow the links.
+## 4. Trace a dependency
 
-`PROOF_PATHS.md` extends each main example into a chain of theorems with
-links to the source files. The command-line search takes the label and part
-of a module name.
+Open [the explorer](../../DEPENDENCIES.html) locally in a browser. Its data are embedded and the page makes no network requests. Select a label and an entry, then open the type printed by Lean. A reference is a constant that occurs in a declaration's type or value. An import alone creates no edge. The first list shows the direct project references. The lower search shows one shortest witness per reached project module. Traversal stops at external libraries.
+
+The two printable SVGs use the same index. Their top 15 rows show one direct theorem reference for each manuscript label. The seven rows below the numerical checks show one direct reference per supporting file. Each mark represents a main or supporting entry. Keep both SVGs next to the HTML file to follow their links locally. [Proof paths](../../PROOF_PATHS.md) gives one chain per label as Markdown.
 
 ```sh
-python3 -B lean/release/routes.py thm:A Cavity
-python3 -B lean/release/routes.py fd:thm:fivefull FrontierGaussianLocalBounds
-python3 -B lean/release/routes.py ext:thm:checkerboardsixqubits SevenPolygonCertificate
+python3 -B lean/flagship/replay.py route fd:thm:lowcorner LowCornerTableCheck
+python3 -B lean/flagship/replay.py route ext:thm:fullobservables UniformFrontierActual
+python3 -B lean/flagship/replay.py route ext:thm:checkerboardsixqubits SevenPolygonCertificate
 ```
-
-Pass `--evidence ../PEPSProofs-fresh/evidence` to read a new run. Each entry
-has one retained shortest path per reached module. Several shortest paths are
-possible. The result is a witness to use, with no claim of logical necessity.
-
-Read the **declaration** at the end of a path as well as the module name.
-For an equation lemma such as `Endpoint.ofBasis.eq_1`, Lean records a module
-that generated the lemma while unfolding the definition. Several modules
-can generate it. In the full audit the path from `fiveFullTorus` to
-`CheckerboardStartingEndpoint` ends at that equation for
-[`Endpoint.ofBasis`](../PEPSProofs/FrontierHaarBoundary.lean#L30).
-The path shows a shared definition. It gives no evidence that the bond-five
-proof uses a checkerboard sampling theorem.
-
-| Archive path | Contents |
-|---|---|
-| `ENTRY_POINTS.tsv` | Reference line ranges, source files and declaration lines for all 66 entries |
-| `SUPPORTING.tsv` | Source positions and axiom sets for all 60 supporting results |
-| `evidence/joint/paper/statements.md` | Lean's printed types for all 66 reviewed entries |
-| `evidence/joint/paper/theorems.tsv` | Each label, entry and transitive axiom set |
-| `evidence/joint/paper/direct-uses.tsv` | Direct project references and declaration kind |
-| `evidence/joint/paths.tsv` and `reachability.tsv` | Parent pointers, depths, module membership and counts |
-| `evidence/joint/imports.tsv` | Module imports, kept separate from proof references |
-| `evidence/joint/inventory.tsv` | Count of declarations, theorems and private theorems by module |
-| `evidence/joint/paper/parameters.tsv` | The 105 distinct parameter checks and their axiom sets |
-| `evidence/joint/tables.tsv` | Counts and digests of the eight star families |
-| `evidence/project/checkerboard/` | Audit sources identified by digest, required edges, spin pairs and logs |
-| `evidence/project/compilations.tsv` and `evidence/joint/star-build.tsv` | Source and object digests in the project and certificate builds |
-| `evidence/refinements/theorems.tsv` | Axioms of the 28 original and 32 further supporting results |
-| `evidence/refinements/paths.tsv` | Shortest path records for the 60 supporting roots |
-| `evidence/refinements/inventory.tsv` | Counts in the extended audit, including private declarations |
-| `generated/lean/` and `generated/stars/` | Reference copies of the checked sources and integer tables |
 
 The [bond-seven proof](../PEPSProofs/CheckerboardSevenPolygonCertificate.lean)
 uses the [directional counting argument](../PEPSProofs/CheckerboardSevenPolygonPacked.lean).
@@ -227,14 +142,11 @@ lengths 20–106 for a different route through `PolygonCounts`. No such
 assumption occurs in the joined theorem. Its spin audit checks 148 parents,
 11,026 pairs, 1,975,004 terms and 247,296 blocks.
 
-The combined coverage log also reports existing appendix reuse checks. The
-release denominator counts only the 14 main-text theorem environments.
+## 5. Provenance of the core
 
-## 4. Inspect the two builds
-
-The archived runs used a reference file to enumerate labels. This release
-replaces it with [theorem_index.tsv](../theorem_index.tsv) and updates the
-coverage reader and its tests. [The provenance check](provenance.py) pins the
+The two base runs read a separate manuscript to enumerate labels. The v1.0
+public tools use a [fixed core index](../theorem_index.tsv) and adjusted
+coverage reader and tests. [The provenance check](provenance.py) pins the
 original input and tool receipts. It replaces the index and two
 coverage scripts' manifest entries with their three original name and hash
 pairs in memory. This reconstructs the entire original input digest without
@@ -242,7 +154,7 @@ opening the reference file. All 2,501 other inputs, including 2,454 Lean
 files, must match. Only `common.py`,
 `verify_release.py` and `inputs.sha256` have new hashes in the 20-file
 audit tool list. It checks those three public hashes separately. The archived
-logs and all Lean sources are unchanged.
+core logs and all core Lean sources are unchanged.
 
 A fresh replay checks its own complete input and tool manifests. It checks
 the label mapping against the index. Verifying how those labels correspond
@@ -267,28 +179,18 @@ Both builds began with empty project output trees.
 files are stored once, at their normal paths under `evidence/`. Any differing
 unit-test timings and supporting run timestamps are retained under `evidence/coordinated/`. The package check
 requires exact equality for the proof records, including the compiled-object
-digests. These are observations for the recorded builds. The public replay
-checks fresh objects against its own build and makes no assumption that object
-bytes are portable between systems.
+digests. The flagship worker requires the archived object digests for the base it
+loads. Use the recorded Linux toolchain for byte-level reproducibility.
 
-The 17 offline package tests can also be run from `lean/release` using
-`python3 -B -m unittest test_package`. The 37 project and 20 core release tests
-are part of the fresh build.
-
-To reproduce the maps or repack a full copy, choose fresh destinations.
-Repacking requires the complete `generated/` directory at the project root.
+## 6. Check the distribution tools
 
 ```sh
+python3 -B lean/flagship/test_flagship.py
+(cd lean/release && python3 -B -m unittest test_package test_release test_checker_audits)
 python3 -B lean/release/diagram.py ../PEPSProofs-maps
 python3 -B lean/release/package.py pack ../PEPSProofs-copy
 ```
 
-The first command generates the maps, paths and index for byte comparison.
-The links in `PROOF_PATHS.md` are relative to the complete package root.
-Follow them there or in the full copy produced by the second command.
+Use fresh destinations. The first two commands exercise the evidence parsers, rejection cases and packaging checks. The maps command writes two SVGs, the HTML explorer, one Markdown file and two TSV indexes. Use their links from a full copy of the project. Repacking requires `generated/` and produces a checked directory, a ZIP and a SHA-256 sidecar.
 
-A new ZIP uses the map revision date (18 December 2026) for all entries,
-with fixed file permissions and entry order. The manuscript date remains
-10 December 2026. The compressed bytes can depend on the compression library.
-In the release ZIP, `SHA256SUMS` covers every file except itself. For code licensing, the paper's retained
-rights and pinned dependency revisions, see [THIRD_PARTY.md](../THIRD_PARTY.md).
+The ZIP uses sorted filenames, fixed permissions and the map revision date, 18 December 2026. Compression libraries can produce different compressed bytes. [SHA256SUMS](../../SHA256SUMS) covers the shared source files, documentation, maps, receipts and [generated-file manifest](../../GENERATED.sha256). The verifier pins the digest of `SHA256SUMS`. The external ZIP checksum covers the whole archive including `verify.py` and `SHA256SUMS`. See the [license and dependency notices](../THIRD_PARTY.md).

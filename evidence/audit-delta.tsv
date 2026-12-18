@@ -1,0 +1,988 @@
+PEPS_ENTRY	PEPSProofs.thmA	#[propext, Classical.choice, Quot.sound]
+PEPS_ENTRY	PEPSProofs.thmA_regular_torus	#[propext, Classical.choice, Quot.sound]
+PEPS_ENTRY	PEPSProofs.Circuit.nativePrefix	#[propext, Classical.choice, Quot.sound]
+PEPS_ENTRY	PEPSProofs.Circuit.reject_zero_norm	#[propext, Classical.choice, Quot.sound]
+PEPS_ENTRY	PEPSProofs.FrontierFive.torusContours	#[propext, Classical.choice, Quot.sound]
+PEPS_ENTRY	PEPSProofs.fiveFullTorus	#[propext, Classical.choice, Quot.sound]
+PEPS_ENTRY	PEPSProofs.Flagship.Paper.lowCorner	#[propext, Classical.choice, Quot.sound]
+PEPS_ENTRY	PEPSProofs.FrontierFive.fullFrontier	#[propext, Classical.choice, Quot.sound]
+PEPS_ENTRY	PEPSProofs.Flagship.Paper.fullObservables	#[propext, Classical.choice, Quot.sound]
+PEPS_ENTRY	PEPSProofs.Circuit.joint	#[propext, Classical.choice, Quot.sound]
+PEPS_ENTRY	PEPSProofs.Circuit.Builds.capacity	#[propext, Classical.choice, Quot.sound]
+PEPS_ENTRY	PEPSProofs.Circuit.reject_one_gate_pair	#[propext, Classical.choice, Quot.sound]
+PEPS_ENTRY	PEPSProofs.Circuit.shared_one_gate_pair	#[propext, Classical.choice, Quot.sound]
+PEPS_ENTRY	PEPSProofs.Circuit.reject_zero_shift	#[propext, Classical.choice, Quot.sound]
+PEPS_ENTRY	PEPSProofs.ReadoutBorn.bornSparseSampling	#[propext, Classical.choice, Quot.sound]
+PEPS_ENTRY	PEPSProofs.ReadoutBorn.bornSparseSampling_smallTorus	#[propext, Classical.choice, Quot.sound]
+PEPS_ENTRY	PEPSProofs.ReadoutBorn.bornSparseSampling_empty	#[propext, Classical.choice, Quot.sound]
+PEPS_ENTRY	PEPSProofs.ReadoutBorn.countedNativeSmallTorusTranscript_gaussian_ae	#[propext, Classical.choice, Quot.sound]
+PEPS_ENTRY	PEPSProofs.ReadoutBorn.countedNativeSmallTorusTranscript_gaussian_probability	#[propext, Classical.choice, Quot.sound]
+PEPS_ENTRY	PEPSProofs.ReadoutBorn.countedSharpSparseTranscript_cost	#[propext, Classical.choice, Quot.sound]
+PEPS_ENTRY	PEPSProofs.ReadoutBorn.countedSharpSparseTranscript_polynomial	#[propext, Classical.choice, Quot.sound]
+PEPS_ENTRY	PEPSProofs.ReadoutBorn.countedNativeSmallTorusTranscript_cost_monomial	#[propext, Classical.choice, Quot.sound]
+PEPS_ENTRY	PEPSProofs.Circuit.SamplingEval.minimum	#[propext, Classical.choice, Quot.sound]
+PEPS_ENTRY	PEPSProofs.Circuit.sparseSampler	#[propext, Classical.choice, Quot.sound]
+PEPS_ENTRY	PEPSProofs.Circuit.smallSampler	#[propext, Classical.choice, Quot.sound]
+PEPS_ENTRY	PEPSProofs.Circuit.branch_eq	#[propext, Classical.choice, Quot.sound]
+PEPS_ENTRY	PEPSProofs.ReadoutBorn.denseBath_fixedProfile_log_decay	#[propext, Classical.choice, Quot.sound]
+PEPS_ENTRY	PEPSProofs.ReadoutBorn.denseBath_fixedProfile_theorem	#[propext, Classical.choice, Quot.sound]
+PEPS_ENTRY	PEPSProofs.ReadoutBorn.denseBath_countedSampler	#[propext, Classical.choice, Quot.sound]
+PEPS_ENTRY	PEPSProofs.Circuit.densePair	#[propext, Classical.choice, Quot.sound]
+PEPS_ENTRY	PEPSProofs.Circuit.denseSampler	#[propext, Classical.choice, Quot.sound]
+PEPS_ENTRY	PEPSProofs.Circuit.denseBasisSampler	#[propext, Classical.choice, Quot.sound]
+PEPS_ENTRY	PEPSProofs.ReadoutBorn.checkerboard_joint_all_parameters	#[propext, Classical.choice, Quot.sound]
+PEPS_ENTRY	PEPSProofs.ReadoutBorn.checkerboard_joint_paper	#[propext, Classical.choice, Quot.sound]
+PEPS_ENTRY	PEPSProofs.Circuit.checkerSampler	#[propext, Classical.choice, Quot.sound]
+PEPS_ENTRY	PEPSProofs.Circuit.checkerBasisSampler	#[propext, Classical.choice, Quot.sound]
+PEPS_ENTRY	PEPSProofs.Circuit.adaptiveSampler	#[propext, Classical.choice, Quot.sound]
+PEPS_ENTRY	PEPSProofs.BiasConstant.fixed_bias	#[propext, Classical.choice, Quot.sound]
+PEPS_ENTRY	PEPSProofs.Circuit.bias	#[propext, Classical.choice, Quot.sound]
+PEPS_ENTRY	PEPSProofs.thmPhase	#[propext, Classical.choice, Quot.sound]
+PEPS_ENTRY	PEPSProofs.thmPhase_labelled	#[propext, Classical.choice, Quot.sound]
+PEPS_ENTRY	PEPSProofs.thmPhase_torus	#[propext, Classical.choice, Quot.sound]
+PEPS_ENTRY	PEPSProofs.GaugeGrouping.torusGaugeGrouping_fixed	#[propext, Classical.choice, Quot.sound]
+PEPS_ENTRY	PEPSProofs.GaugeGrouping.torusGaugeGrouping_growing	#[propext, Classical.choice, Quot.sound]
+PEPS_ENTRY	PEPSProofs.GaugeGrouping.torusLargeSignEvent_eq_sSup	#[propext, Classical.choice, Quot.sound]
+PEPS_ENTRY	PEPSProofs.GaugeGrouping.isOpen_torusLargeSignEvent	#[propext, Classical.choice, Quot.sound]
+PEPS_ENTRY	PEPSProofs.GaugeGrouping.torusPairedIdeal_success_bounds	#[propext, Classical.choice, Quot.sound]
+PEPS_ENTRY	PEPSProofs.GaugeGrouping.torusPairedIdeal_success_le_exp	#[propext, Classical.choice, Quot.sound]
+PEPS_ENTRY	PEPSProofs.GaugeGrouping.torusPairedImportanceSample_conditionalMean	#[propext, Classical.choice, Quot.sound]
+PEPS_ENTRY	PEPSProofs.GaugeGrouping.torusAdaptiveSampling_relativeMSE	#[propext, Classical.choice, Quot.sound]
+PEPS_ENTRY	PEPSProofs.GaugeGrouping.torusGaugeNormSq_ae_pos	#[propext, Classical.choice, Quot.sound]
+PEPS_ENTRY	PEPSProofs.GaugeGrouping.nativeGaugeTensor_stateCoeff	#[propext, Classical.choice, Quot.sound]
+PEPS_ENTRY	PEPSProofs.GaugeGrouping.nativeGaugeAmplitude_eq_literal	#[propext, Classical.choice, Quot.sound]
+PEPS_ENTRY	PEPSProofs.GaugeGrouping.torusRealGroupedSign_eq_paired	#[propext, Classical.choice, Quot.sound]
+PEPS_ENTRY	PEPSProofs.GaugeGrouping.torusRealGroupedSign_pos	#[propext, Classical.choice, Quot.sound]
+PEPS_ENTRY	PEPSProofs.GaugeGrouping.torusPairedEstimate_mean_variance	#[propext, Classical.choice, Quot.sound]
+PEPS_ENTRY	PEPSProofs.GaugeGrouping.torusPaired_relative_variance	#[propext, Classical.choice, Quot.sound]
+PEPS_ENTRY	PEPSProofs.GaugeGrouping.torusPairedIdeal_exists	#[propext, Classical.choice, Quot.sound]
+PEPS_ENTRY	PEPSProofs.GaugeGrouping.measurableSet_torusGaugeSamplingEvent	#[propext, Classical.choice, Quot.sound]
+PEPS_ENTRY	PEPSProofs.GaugeGrouping.torusGaugeSamplingEvent_measure	#[propext, Classical.choice, Quot.sound]
+PEPS_ENTRY	PEPSProofs.GaugeGrouping.torusAdaptiveSampling_relativeMSE_exp	#[propext, Classical.choice, Quot.sound]
+PEPS_ENTRY	PEPSProofs.GaugeGrouping.torusGaugeGrouping_fixed_sampling	#[propext, Classical.choice, Quot.sound]
+PEPS_ENTRY	PEPSProofs.AmplitudeFinitePowers.finite_powers	#[propext, Classical.choice, Quot.sound]
+PEPS_ENTRY	PEPSProofs.StripLog.stripLog	#[propext, Classical.choice, Quot.sound]
+PEPS_ENTRY	PEPSProofs.Circuit.stripLogEval	#[propext, Classical.choice, Quot.sound]
+PEPS_ENTRY	PEPSProofs.Circuit.stripArithmetic	#[propext, Classical.choice, Quot.sound]
+PEPS_ENTRY	PEPSProofs.SignedLocalProduct.signed_local_products	#[propext, Classical.choice, Quot.sound]
+PEPS_ENTRY	PEPSProofs.Release.PolynomialCost.scale_ge	#[propext, Classical.choice, Quot.sound]
+PEPS_ENTRY	PEPSProofs.Release.PolynomialCost.add	#[propext, Classical.choice, Quot.sound]
+PEPS_ENTRY	PEPSProofs.Release.PolynomialCost.mul	#[propext, Classical.choice, Quot.sound]
+PEPS_ENTRY	PEPSProofs.Release.PolynomialCost.const	#[propext, Classical.choice, Quot.sound]
+PEPS_ENTRY	PEPSProofs.Release.PolynomialCost.size	#[propext, Classical.choice, Quot.sound]
+PEPS_ENTRY	PEPSProofs.Release.PolynomialCost.power	#[propext, Classical.choice, Quot.sound]
+PEPS_ENTRY	PEPSProofs.Release.PolynomialCost.split_budget	#[propext, Classical.choice, Quot.sound]
+PEPS_ENTRY	PEPSProofs.Release.PolynomialCost.cap	#[propext, Classical.choice, Quot.sound]
+PEPS_ENTRY	PEPSProofs.Release.PolynomialCost.norm	#[propext, Classical.choice, Quot.sound]
+PEPS_ENTRY	PEPSProofs.Release.PolynomialCost.projector	#[propext, Classical.choice, Quot.sound]
+PEPS_ENTRY	PEPSProofs.Release.PolynomialCost.observable	#[propext, Classical.choice, Quot.sound]
+PEPS_ENTRY	PEPSProofs.Release.PolynomialCost.uniform_outputs	#[propext, Classical.choice, Quot.sound]
+PEPS_ENTRY	PEPSProofs.Release.PolynomialCost.five_norm	#[propext, Classical.choice, Quot.sound]
+PEPS_ENTRY	PEPSProofs.Release.PolynomialCost.five_observable	#[propext, Classical.choice, Quot.sound]
+PEPS_ENTRY	PEPSProofs.Release.PolynomialCost.scaled	#[propext, Classical.choice, Quot.sound]
+PEPS_ENTRY	PEPSProofs.Release.PolynomialCost.five_outputs	#[propext, Classical.choice, Quot.sound]
+PEPS_ENTRY	PEPSProofs.Release.PolynomialCost.frontier_norm	#[propext, Classical.choice, Quot.sound]
+PEPS_ENTRY	PEPSProofs.ReadoutBorn.sparse_with_circuit	#[propext, Classical.choice, Quot.sound]
+PEPS_ENTRY	PEPSProofs.ReadoutBorn.dense_pair_with_circuit	#[propext, Classical.choice, Quot.sound]
+PEPS_ENTRY	PEPSProofs.ReadoutBorn.dense_sampler_with_circuit	#[propext, Classical.choice, Quot.sound]
+PEPS_ENTRY	PEPSProofs.GaugeGrouping.growing_sign_exponent	#[propext, Classical.choice, Quot.sound]
+PEPS_ENTRY	PEPSProofs.GaugeGrouping.growing_sampling_event	#[propext, Classical.choice, Quot.sound]
+PEPS_ENTRY	PEPSProofs.GaugeGrouping.ideal_sampling_on_event	#[propext, Classical.choice, Quot.sound]
+PEPS_ENTRY	PEPSProofs.Circuit.Builds.measurable_comp	#[propext, Classical.choice, Quot.sound]
+PEPS_ENTRY	PEPSProofs.Circuit.RealEval.measurable_comp	#[propext, Classical.choice, Quot.sound]
+PEPS_ENTRY	PEPSProofs.BiasConstant.measurable_success	#[propext, Classical.choice, Quot.sound]
+PEPS_ENTRY	PEPSProofs.BiasConstant.fixed_bias_certified	#[propext, Classical.choice, Quot.sound]
+PEPS_ENTRY	PEPSProofs.ReadoutBorn.checkerboard_with_circuits	#[propext, Classical.choice, Quot.sound]
+PEPS_ENTRY	PEPSProofs.ReadoutBorn.SparseRates.interval	#[propext, Classical.choice, Quot.sound]
+PEPS_ENTRY	PEPSProofs.ReadoutBorn.SparseRates.round_up	#[propext, Classical.choice, Quot.sound]
+PEPS_ENTRY	PEPSProofs.ReadoutBorn.SparseRates.compare_rate	#[propext, Classical.choice, Quot.sound]
+PEPS_ENTRY	PEPSProofs.ReadoutBorn.SparseRates.compare_budgets	#[propext, Classical.choice, Quot.sound]
+PEPS_ENTRY	PEPSProofs.ReadoutBorn.SparseRates.parameters	#[propext, Classical.choice, Quot.sound]
+PEPS_ENTRY	PEPSProofs.ReadoutBorn.SparseRates.decay	#[propext, Classical.choice, Quot.sound]
+PEPS_ENTRY	PEPSProofs.ReadoutBorn.SparseRates.success_event	#[propext, Classical.choice, Quot.sound]
+PEPS_ENTRY	PEPSProofs.ReadoutBorn.SparseRates.sparse_real	#[propext, Classical.choice, Quot.sound]
+PEPS_ENTRY	PEPSProofs.ReadoutBorn.SparseRates.small_real	#[propext, Classical.choice, Quot.sound]
+PEPS_ENTRY	PEPSProofs.ReadoutBorn.SparseRates.empty	#[propext, Classical.choice, Quot.sound]
+PEPS_ENTRY	PEPSProofs.Circuit.Registers.quotient_run	#[propext, Classical.choice, Quot.sound]
+PEPS_ENTRY	PEPSProofs.Circuit.Registers.divide_run	#[propext, Classical.choice, Quot.sound]
+PEPS_ENTRY	PEPSProofs.Circuit.Registers.Op.correct	#[propext, Classical.choice, Quot.sound]
+PEPS_ENTRY	PEPSProofs.Circuit.Registers.execute_correct	#[propext, Classical.choice, Quot.sound]
+PEPS_ENTRY	PEPSProofs.Circuit.Registers.eval_append_data	#[propext, Classical.choice, Quot.sound]
+PEPS_ENTRY	PEPSProofs.Circuit.Registers.Covers.retain	#[propext, Classical.choice, Quot.sound]
+PEPS_ENTRY	PEPSProofs.Circuit.Registers.Covers.union	#[propext, Classical.choice, Quot.sound]
+PEPS_ENTRY	PEPSProofs.Circuit.Registers.Compiles.thenKeep	#[propext, Classical.choice, Quot.sound]
+PEPS_ENTRY	PEPSProofs.Circuit.Registers.Compiles.inputs	#[propext, Classical.choice, Quot.sound]
+PEPS_ENTRY	PEPSProofs.Circuit.Registers.Compiles.outputs	#[propext, Classical.choice, Quot.sound]
+PEPS_ENTRY	PEPSProofs.Circuit.Registers.Compiles.both	#[propext, Classical.choice, Quot.sound]
+PEPS_ENTRY	PEPSProofs.Circuit.Registers.Compiles.binary	#[propext, Classical.choice, Quot.sound]
+PEPS_ENTRY	PEPSProofs.Circuit.Registers.Compiles.constant	#[propext, Classical.choice, Quot.sound]
+PEPS_ENTRY	PEPSProofs.Circuit.Registers.compiles	#[propext, Classical.choice, Quot.sound]
+PEPS_ENTRY	PEPSProofs.Circuit.Registers.Compiles.realize	#[propext, Classical.choice, Quot.sound]
+PEPS_ENTRY	PEPSProofs.Circuit.Registers.inputs_ready	#[propext, Classical.choice, Quot.sound]
+PEPS_ENTRY	PEPSProofs.Circuit.Registers.program	#[propext, Classical.choice, Quot.sound]
+PEPS_ENTRY	PEPSProofs.Circuit.Registers.estimator	#[propext, Classical.choice, Quot.sound]
+PEPS_ENTRY	PEPSProofs.Circuit.Registers.draw_program	#[propext, Classical.choice, Quot.sound]
+PEPS_ENTRY	PEPSProofs.Circuit.Registers.policy	#[propext, Classical.choice, Quot.sound]
+PEPS_ENTRY	PEPSProofs.Circuit.Registers.Implements.run	#[propext, Classical.choice, Quot.sound]
+PEPS_ENTRY	PEPSProofs.Circuit.Registers.sampler	#[propext, Classical.choice, Quot.sound]
+PEPS_MODULE	FlagshipPaper	21	19	3
+PEPS_MODULE	FlagshipResults	10	10	0
+PEPS_MODULE	PEPSProofs.LowCornerAlgorithms	23	12	0
+PEPS_MODULE	PEPSProofs.LowCornerChord	4	3	0
+PEPS_MODULE	PEPSProofs.LowCornerContact	12	10	0
+PEPS_MODULE	PEPSProofs.LowCornerCost	13	12	0
+PEPS_MODULE	PEPSProofs.LowCornerDerivative	14	12	0
+PEPS_MODULE	PEPSProofs.LowCornerEndpoint	13	12	0
+PEPS_MODULE	PEPSProofs.LowCornerFactors	12	12	0
+PEPS_MODULE	PEPSProofs.LowCornerGeometry	89	71	0
+PEPS_MODULE	PEPSProofs.LowCornerGeometryTorus	6	6	5
+PEPS_MODULE	PEPSProofs.LowCornerGraph	17	9	1
+PEPS_MODULE	PEPSProofs.LowCornerHaar	16	13	1
+PEPS_MODULE	PEPSProofs.LowCornerHaarGram	55	42	11
+PEPS_MODULE	PEPSProofs.LowCornerHaarTrace	18	15	8
+PEPS_MODULE	PEPSProofs.LowCornerMixed	4	4	2
+PEPS_MODULE	PEPSProofs.LowCornerMixedHaar	12	9	2
+PEPS_MODULE	PEPSProofs.LowCornerMixedInverse	9	8	0
+PEPS_MODULE	PEPSProofs.LowCornerMixedOperator	18	13	0
+PEPS_MODULE	PEPSProofs.LowCornerMixedRadial	85	61	0
+PEPS_MODULE	PEPSProofs.LowCornerMixedSecond	2	2	0
+PEPS_MODULE	PEPSProofs.LowCornerMixedTilt	5	5	1
+PEPS_MODULE	PEPSProofs.LowCornerMixedWick	22	17	0
+PEPS_MODULE	PEPSProofs.LowCornerProbe	17	14	0
+PEPS_MODULE	PEPSProofs.LowCornerProjection	28	24	0
+PEPS_MODULE	PEPSProofs.LowCornerPurity	32	26	0
+PEPS_MODULE	PEPSProofs.LowCornerPurityBranch	8	8	5
+PEPS_MODULE	PEPSProofs.LowCornerPurityCharge	4	4	1
+PEPS_MODULE	PEPSProofs.LowCornerPurityChild	50	32	0
+PEPS_MODULE	PEPSProofs.LowCornerPurityCost	13	11	2
+PEPS_MODULE	PEPSProofs.LowCornerPurityFrames	70	35	0
+PEPS_MODULE	PEPSProofs.LowCornerPurityGaussian	11	10	3
+PEPS_MODULE	PEPSProofs.LowCornerPurityIteration	34	28	1
+PEPS_MODULE	PEPSProofs.LowCornerPurityNative	7	6	1
+PEPS_MODULE	PEPSProofs.LowCornerPurityReadout	41	32	0
+PEPS_MODULE	PEPSProofs.LowCornerPurityRotation	59	28	0
+PEPS_MODULE	PEPSProofs.LowCornerPuritySite	31	25	5
+PEPS_MODULE	PEPSProofs.LowCornerPurityTransport	5	3	0
+PEPS_MODULE	PEPSProofs.LowCornerReadout	29	23	0
+PEPS_MODULE	PEPSProofs.LowCornerResample	5	4	0
+PEPS_MODULE	PEPSProofs.LowCornerRoot	22	15	0
+PEPS_MODULE	PEPSProofs.LowCornerRows	28	28	8
+PEPS_MODULE	PEPSProofs.LowCornerRowsSpec	9	3	0
+PEPS_MODULE	PEPSProofs.LowCornerSpectral	28	23	13
+PEPS_MODULE	PEPSProofs.LowCornerSquares	16	15	0
+PEPS_MODULE	PEPSProofs.LowCornerStep	10	10	3
+PEPS_MODULE	PEPSProofs.LowCornerStepActive	20	16	0
+PEPS_MODULE	PEPSProofs.LowCornerStepBounds	12	5	0
+PEPS_MODULE	PEPSProofs.LowCornerStepInactive	35	32	30
+PEPS_MODULE	PEPSProofs.LowCornerStepMass	5	5	1
+PEPS_MODULE	PEPSProofs.LowCornerStepParent	7	6	3
+PEPS_MODULE	PEPSProofs.LowCornerStepPrice	19	19	3
+PEPS_MODULE	PEPSProofs.LowCornerStepSector	5	5	3
+PEPS_MODULE	PEPSProofs.LowCornerStepWeights	44	40	0
+PEPS_MODULE	PEPSProofs.LowCornerTableCheck	14	14	0
+PEPS_MODULE	PEPSProofs.LowCornerTableLemmas	55	55	0
+PEPS_MODULE	PEPSProofs.LowCornerTableTypes	34	0	0
+PEPS_MODULE	PEPSProofs.LowCornerTheorem	12	12	0
+PEPS_MODULE	PEPSProofs.LowCornerTypes	5	1	0
+PEPS_TOTAL	4303	1019521	614362	11439
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	0	PEPSProofs.Flagship.Paper.lowCorner	-	FlagshipPaper	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	1	PEPSProofs.LowCorner.exponent	PEPSProofs.Flagship.Paper.lowCorner	PEPSProofs.LowCornerReadout	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	1	PEPSProofs.FrontierFive.uniformObservablesCostBound	PEPSProofs.Flagship.Paper.lowCorner	PEPSProofs.FixedObservableUniformTheorem	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	1	PEPSProofs.Flagship.Paper.fullObservables	PEPSProofs.Flagship.Paper.lowCorner	FlagshipPaper	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	1	PEPSProofs.Flagship.lowCorner	PEPSProofs.Flagship.Paper.lowCorner	FlagshipResults	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	1	PEPSProofs.Flagship.Paper.NormApproximation	PEPSProofs.Flagship.Paper.lowCorner	FlagshipPaper	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	1	PEPSProofs.Release.PolynomialCost	PEPSProofs.Flagship.Paper.lowCorner	CostBounds	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	1	PEPSProofs.LowCorner.Guarantees.moments	PEPSProofs.Flagship.Paper.lowCorner	PEPSProofs.LowCornerAlgorithms	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	1	PEPSProofs.FrontierFive.uniformNormCostBound	PEPSProofs.Flagship.Paper.lowCorner	PEPSProofs.FixedObservableUniformNorm	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	1	PEPSProofs.LowCorner.Response	PEPSProofs.Flagship.Paper.lowCorner	PEPSProofs.LowCornerReadout	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	2	PEPSProofs.LowCorner.rate	PEPSProofs.LowCorner.exponent	PEPSProofs.LowCornerTypes	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	2	PEPSProofs.FrontierFive.torusProjectorCostBound	PEPSProofs.FrontierFive.uniformObservablesCostBound	PEPSProofs.FiveFullProjector	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	2	PEPSProofs.FrontierFive.torusObservableCostBound	PEPSProofs.FrontierFive.uniformObservablesCostBound	PEPSProofs.FixedObservableUniformObservable	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	2	PEPSProofs.FrontierFive.fixedReadoutConstant	PEPSProofs.FrontierFive.uniformObservablesCostBound	PEPSProofs.FixedObservableUniform	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	2	PEPSProofs.normalizedObservableExpectation	PEPSProofs.Flagship.Paper.fullObservables	PEPSProofs.ObservableReduction	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	2	PEPSProofs.Circuit.rows	PEPSProofs.Flagship.Paper.fullObservables	PEPSProofs.ArithmeticCircuit	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	2	PEPSProofs.FrontierFive.FiveObservableOutputs.connectedCorrelation	PEPSProofs.Flagship.Paper.fullObservables	PEPSProofs.FiveFullObservables	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	2	PEPSProofs.FrontierFive.Cut.cutWavefunction	PEPSProofs.Flagship.Paper.fullObservables	PEPSProofs.ProjectorReadout	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	2	PEPSProofs.instIsProbabilityMeasureGaussianGraphSamplesGaussianGraphLaw	PEPSProofs.Flagship.Paper.fullObservables	PEPSProofs.GraphGaussian	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	2	PEPSProofs.FrontierFive.pairProductObservable	PEPSProofs.Flagship.Paper.fullObservables	PEPSProofs.FiveFullCorrelation	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	2	PEPSProofs.LowCorner.paperExponent	PEPSProofs.Flagship.Paper.fullObservables	PEPSProofs.LowCornerAlgorithms	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	2	PEPSProofs.FrontierFive.Cut.removed	PEPSProofs.Flagship.Paper.fullObservables	PEPSProofs.FrontierInduction	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	2	PEPSProofs.FrontierFive.exteriorCut	PEPSProofs.Flagship.Paper.fullObservables	PEPSProofs.FrontierExteriorTrace	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	2	PEPSProofs.SiteIndex	PEPSProofs.Flagship.Paper.fullObservables	PEPSProofs.GraphInsertion	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	2	PEPSProofs.SiteRows	PEPSProofs.Flagship.Paper.fullObservables	PEPSProofs.GraphPartial	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	2	PEPSProofs.FrontierFive.Cut.Remaining	PEPSProofs.Flagship.Paper.fullObservables	PEPSProofs.FrontierGraphCut	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	2	PEPSProofs.SquareTorusRows	PEPSProofs.Flagship.Paper.fullObservables	PEPSProofs.TorusPrefixEstimator	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	2	PEPSProofs.Flagship.fullObservables	PEPSProofs.Flagship.Paper.fullObservables	FlagshipResults	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	2	PEPSProofs.LowCorner.lowCorner	PEPSProofs.Flagship.lowCorner	PEPSProofs.LowCornerTheorem	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	2	PEPSProofs.Circuit.NormEval	PEPSProofs.Flagship.Paper.NormApproximation	PEPSProofs.CircuitNorm	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	2	PEPSProofs.prefixRadiusFactor	PEPSProofs.FrontierFive.uniformNormCostBound	PEPSProofs.PrefixRadius	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	2	PEPSProofs.gaussianCavityDistance	PEPSProofs.LowCorner.Response	PEPSProofs.TorusGaussianPrefix	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	2	PEPSProofs.gaussianGraphCrossRatio	PEPSProofs.LowCorner.Response	PEPSProofs.FiveFullReadout	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	3	PEPSProofs.FrontierFive.outcomeCap	PEPSProofs.FrontierFive.torusObservableCostBound	PEPSProofs.FiveFullObservable	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	3	PEPSProofs.FrontierFive.Cut.readoutHalfBound	PEPSProofs.FrontierFive.fixedReadoutConstant	PEPSProofs.FixedObservableConstants	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	3	PEPSProofs.FrontierFive.fullExteriorExponent	PEPSProofs.LowCorner.paperExponent	PEPSProofs.FullObservables	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	3	PEPSProofs.LowCorner.fullObservables	PEPSProofs.Flagship.fullObservables	PEPSProofs.LowCornerTheorem	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	3	PEPSProofs.LowCorner.sectors	PEPSProofs.LowCorner.lowCorner	PEPSProofs.LowCornerTheorem	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	3	PEPSProofs.LowCorner.of_sectors	PEPSProofs.LowCorner.lowCorner	PEPSProofs.LowCornerAlgorithms	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	3	PEPSProofs.Circuit.RealEval	PEPSProofs.Circuit.NormEval	PEPSProofs.CircuitCertificate	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	3	PEPSProofs.torusPrefixArithmetic	PEPSProofs.Circuit.NormEval	PEPSProofs.TorusPrefixTheorem	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	4	PEPSProofs.FrontierFive.Cut.gaussianHalfBound	PEPSProofs.FrontierFive.Cut.readoutHalfBound	PEPSProofs.ProjectedFillLaw	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	4	PEPSProofs.FrontierFive.fullExteriorRate	PEPSProofs.FrontierFive.fullExteriorExponent	PEPSProofs.FullObservables	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	4	PEPSProofs.LowCorner.all_outputs	PEPSProofs.LowCorner.fullObservables	PEPSProofs.LowCornerAlgorithms	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	4	PEPSProofs.LowCorner.sector_of_contact	PEPSProofs.LowCorner.sectors	PEPSProofs.LowCornerStepSector	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	4	PEPSProofs.FrontierFive.Cut.profile	PEPSProofs.LowCorner.sectors	PEPSProofs.FrontierInduction	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	4	PEPSProofs.LowCorner.active_contact	PEPSProofs.LowCorner.sectors	PEPSProofs.LowCornerContact	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	4	PEPSProofs.torus_degree_four	PEPSProofs.LowCorner.sectors	PEPSProofs.FiveFullTorusBridge	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	4	PEPSProofs.LowCorner.observables_of_exterior	PEPSProofs.LowCorner.of_sectors	PEPSProofs.LowCornerAlgorithms	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	4	PEPSProofs.LowCorner.exterior	PEPSProofs.LowCorner.of_sectors	PEPSProofs.LowCornerReadout	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	4	PEPSProofs.LowCorner.response	PEPSProofs.LowCorner.of_sectors	PEPSProofs.LowCornerReadout	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	4	PEPSProofs.FrontierFive.norm_of_exteriorDecay	PEPSProofs.LowCorner.of_sectors	PEPSProofs.FixedObservableUniformNorm	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	4	_private.PEPSProofs.TorusPrefixTheorem.0.PEPSProofs.torusLocalRatioArithmetic	PEPSProofs.torusPrefixArithmetic	PEPSProofs.TorusPrefixTheorem	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	4	PEPSProofs.TorusArithmetic.torusEstimateArithmetic	PEPSProofs.torusPrefixArithmetic	PEPSProofs.TorusPrefixCost	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	5	PEPSProofs.gaussianColumnMean	PEPSProofs.FrontierFive.Cut.gaussianHalfBound	PEPSProofs.GaussianLogProbe	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	5	PEPSProofs.UniformFrontier.Reference.two	PEPSProofs.FrontierFive.fullExteriorRate	PEPSProofs.UniformFrontierCertificate	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	5	PEPSProofs.LargeBondFrontier.rate	PEPSProofs.FrontierFive.fullExteriorRate	PEPSProofs.LargeBondFrontierCertificate	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	5	PEPSProofs.FrontierFive.fullObservables_fixedExteriorDecay	PEPSProofs.LowCorner.all_outputs	PEPSProofs.FullObservables	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	5	PEPSProofs.LowCorner.active_bounds	PEPSProofs.LowCorner.sector_of_contact	PEPSProofs.LowCornerStepActive	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	5	_private.PEPSProofs.LowCornerStepSector.0.PEPSProofs.LowCorner.saturate	PEPSProofs.LowCorner.sector_of_contact	PEPSProofs.LowCornerStepSector	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	5	PEPSProofs.LowCorner.LocalBounds	PEPSProofs.LowCorner.sector_of_contact	PEPSProofs.LowCornerStepBounds	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	5	PEPSProofs.LowCorner.projected_frontier_decay	PEPSProofs.LowCorner.sector_of_contact	PEPSProofs.LowCornerStep	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	5	PEPSProofs.FrontierFive.Cut.gaussianErrorMean	PEPSProofs.LowCorner.sector_of_contact	PEPSProofs.FrontierGaussianReadout	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	5	PEPSProofs.LowCorner.torus_grid	PEPSProofs.LowCorner.sector_of_contact	PEPSProofs.LowCornerGeometryTorus	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	5	PEPSProofs.FrontierFive.Profile	PEPSProofs.FrontierFive.Cut.profile	PEPSProofs.FrontierFive	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	5	PEPSProofs.LowCorner.charge	PEPSProofs.LowCorner.active_contact	PEPSProofs.LowCornerCost	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	5	PEPSProofs.ReadoutBorn.checkerboardSpectatorCut_endpoints	PEPSProofs.LowCorner.active_contact	PEPSProofs.CheckerboardSpectatorGeometry	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	5	PEPSProofs.LowCorner.SpectProfile	PEPSProofs.LowCorner.active_contact	PEPSProofs.LowCornerPurityTransport	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	5	PEPSProofs.FrontierFive.Cut.selectedEndpoints	PEPSProofs.LowCorner.active_contact	PEPSProofs.FrontierInitialBound	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	5	PEPSProofs.LowCorner.deletion_bound	PEPSProofs.LowCorner.active_contact	PEPSProofs.LowCornerContact	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	5	PEPSProofs.FrontierFive.fullObservables_of_exteriorDecay	PEPSProofs.LowCorner.observables_of_exterior	PEPSProofs.FixedObservableUniformTheorem	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	5	PEPSProofs.FrontierFive.fixedExteriorDecay_of_gaussianSectorDecay	PEPSProofs.LowCorner.exterior	PEPSProofs.FrontierUniformTrace	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	5	PEPSProofs.integrable_gaussianCavityDistance	PEPSProofs.LowCorner.response	PEPSProofs.TorusGaussianPrefix	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	5	PEPSProofs.LowCorner.probe_max	PEPSProofs.LowCorner.response	PEPSProofs.LowCornerReadout	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	5	PEPSProofs.FrontierFive.singleSite_le_of_exteriorDecay	PEPSProofs.LowCorner.response	PEPSProofs.FullFrontier	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	5	PEPSProofs.FrontierFive.prefixLocality_of_exteriorDecay	PEPSProofs.FrontierFive.norm_of_exteriorDecay	PEPSProofs.FixedObservableUniformNorm	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	5	PEPSProofs.thmA_regular_torus	PEPSProofs.FrontierFive.norm_of_exteriorDecay	PEPSProofs.CircuitNorm	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	5	PEPSProofs.localRowMajorPrefix	_private.PEPSProofs.TorusPrefixTheorem.0.PEPSProofs.torusLocalRatioArithmetic	PEPSProofs.TorusPrefixGeometry	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	5	_private.PEPSProofs.TorusPrefixTheorem.0.PEPSProofs.guardedArithmetic	_private.PEPSProofs.TorusPrefixTheorem.0.PEPSProofs.torusLocalRatioArithmetic	PEPSProofs.TorusPrefixTheorem	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	5	PEPSProofs.TorusArithmetic.torusActivityContraction	PEPSProofs.TorusArithmetic.torusEstimateArithmetic	PEPSProofs.TorusPrefixCost	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	6	PEPSProofs.LargeBondFrontier.gaussianErrorMean_le	PEPSProofs.FrontierFive.fullObservables_fixedExteriorDecay	PEPSProofs.LargeBondFrontierRecursion	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	6	PEPSProofs.FrontierFive.Cut.gaussian_localSectorBounds	PEPSProofs.FrontierFive.fullObservables_fixedExteriorDecay	PEPSProofs.FrontierGaussianLocalBounds	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	6	PEPSProofs.UniformFrontier.Reference.actualFixedExteriorDecay	PEPSProofs.FrontierFive.fullObservables_fixedExteriorDecay	PEPSProofs.UniformFrontierActual	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	6	PEPSProofs.LowCorner.matrixCoeff	PEPSProofs.LowCorner.active_bounds	PEPSProofs.LowCornerTableTypes	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	6	PEPSProofs.LowCorner.Grid	PEPSProofs.LowCorner.active_bounds	PEPSProofs.LowCornerGeometry	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	6	PEPSProofs.FrontierTracelessBasis.Upper	PEPSProofs.LowCorner.active_bounds	PEPSProofs.FrontierTracelessBasis	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	6	PEPSProofs.LowCorner.active_branch_nonneg	PEPSProofs.LowCorner.active_bounds	PEPSProofs.LowCornerStepActive	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	6	PEPSProofs.FrontierFive.Cut.cutHaarListAt_factor_eq	PEPSProofs.LowCorner.active_bounds	PEPSProofs.FrontierUniformInitial	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	6	PEPSProofs.LowCorner.coeff_nonneg	PEPSProofs.LowCorner.active_bounds	PEPSProofs.LowCornerTableLemmas	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	6	PEPSProofs.LowCorner.local_bounds	PEPSProofs.LowCorner.active_bounds	PEPSProofs.LowCornerStepWeights	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	6	PEPSProofs.FrontierFive.Cut.observedErrorAt	PEPSProofs.LowCorner.active_bounds	PEPSProofs.FrontierActualReadout	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	6	PEPSProofs.FrontierFive.Cut.gaussianErrorMean_initial	PEPSProofs.LowCorner.active_bounds	PEPSProofs.FrontierInitialObservable	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	6	PEPSProofs.FrontierHaar.boundaryFactor	PEPSProofs.LowCorner.active_bounds	PEPSProofs.FrontierHaarBoundary	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	6	PEPSProofs.FrontierFive.Cut.gaussianErrorMean_active_detached_at	PEPSProofs.LowCorner.active_bounds	PEPSProofs.FrontierDetachedHaar	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	6	PEPSProofs.FrontierFive.Cut.gaussianErrorMean_of_common_inactive	_private.PEPSProofs.LowCornerStepSector.0.PEPSProofs.LowCorner.saturate	PEPSProofs.FrontierInactiveReadout	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	6	PEPSProofs.LowCorner.inactive_mean_eq	_private.PEPSProofs.LowCornerStepSector.0.PEPSProofs.LowCorner.saturate	PEPSProofs.LowCornerStepInactive	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	6	PEPSProofs.LowCorner.projected_weight_decay	PEPSProofs.LowCorner.projected_frontier_decay	PEPSProofs.LowCornerStep	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	6	PEPSProofs.LowCorner.conditional_bound	PEPSProofs.LowCorner.deletion_bound	PEPSProofs.LowCornerContact	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	6	PEPSProofs.LowCorner.profileExpense_bound	PEPSProofs.LowCorner.deletion_bound	PEPSProofs.LowCornerContact	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	6	PEPSProofs.LowCorner.error_resampling	PEPSProofs.LowCorner.deletion_bound	PEPSProofs.LowCornerResample	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	6	PEPSProofs.FrontierFive.torusObservables_of_exteriorDecay	PEPSProofs.FrontierFive.fullObservables_of_exteriorDecay	PEPSProofs.FixedObservableUniformTheorem	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	6	PEPSProofs.FrontierFive.torusConnectedCorrelation_ofReal	PEPSProofs.FrontierFive.fullObservables_of_exteriorDecay	PEPSProofs.FixedObservableUniformCorrelation	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	6	PEPSProofs.FrontierFive.gaussian_exterior_trace_of_projected	PEPSProofs.FrontierFive.fixedExteriorDecay_of_gaussianSectorDecay	PEPSProofs.FrontierUniformTrace	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	6	PEPSProofs.measurable_gaussianCavityDistance	PEPSProofs.integrable_gaussianCavityDistance	PEPSProofs.TorusGaussianPrefix	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	6	PEPSProofs.gaussianGraph_partialContraction_ae_pos	PEPSProofs.integrable_gaussianCavityDistance	PEPSProofs.GraphGaussian	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	6	_private.PEPSProofs.TorusGaussianPrefix.0.PEPSProofs.traceNorm_sub_le_two	PEPSProofs.integrable_gaussianCavityDistance	PEPSProofs.TorusGaussianPrefix	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	6	PEPSProofs.log_cross_ratio	PEPSProofs.LowCorner.probe_max	PEPSProofs.Cavity	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	6	PEPSProofs.torusMultiBall	PEPSProofs.FrontierFive.prefixLocality_of_exteriorDecay	PEPSProofs.TorusMultiBall	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	6	PEPSProofs.torusFullWeight_eq_graphSquaredNorm	PEPSProofs.thmA_regular_torus	PEPSProofs.TorusPrefixEstimator	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	6	PEPSProofs.Circuit.normEval	PEPSProofs.thmA_regular_torus	PEPSProofs.CircuitNorm	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	6	PEPSProofs.run_torusPrefixArithmetic	PEPSProofs.thmA_regular_torus	PEPSProofs.TorusPrefixTheorem	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	6	PEPSProofs.guardedTorusSupportIso	_private.PEPSProofs.TorusPrefixTheorem.0.PEPSProofs.guardedArithmetic	PEPSProofs.TorusGuardBox	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	6	PEPSProofs.SupportIncidenceIso.transportRows	_private.PEPSProofs.TorusPrefixTheorem.0.PEPSProofs.guardedArithmetic	PEPSProofs.GraphSupport	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	6	PEPSProofs.TorusArithmetic.periodicContraction	PEPSProofs.TorusArithmetic.torusActivityContraction	PEPSProofs.TorusArithmeticCost	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	7	PEPSProofs.LargeBondFrontier.Regime.gaussianErrorMean_le	PEPSProofs.LargeBondFrontier.gaussianErrorMean_le	PEPSProofs.LargeBondFrontierRecursion	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	7	PEPSProofs.FrontierFive.Cut.contactScalarEnergy.eq_1	PEPSProofs.FrontierFive.Cut.gaussian_localSectorBounds	PEPSProofs.FrontierContactWiring	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	7	PEPSProofs.FrontierFive.matrixChargeAt	PEPSProofs.FrontierFive.Cut.gaussian_localSectorBounds	PEPSProofs.FrontierCharges	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	7	PEPSProofs.FrontierFive.Cut.gaussianCut_trace_ne_zero_ae	PEPSProofs.FrontierFive.Cut.gaussian_localSectorBounds	PEPSProofs.FrontierCutPositivity	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	7	PEPSProofs.FrontierFive.Cut.localSectorBounds_of_active_contact	PEPSProofs.FrontierFive.Cut.gaussian_localSectorBounds	PEPSProofs.FrontierActualLocalBounds	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	7	PEPSProofs.FrontierFive.Cut.integral_actual_contact_scalar_charge	PEPSProofs.FrontierFive.Cut.gaussian_localSectorBounds	PEPSProofs.FrontierContactScalar	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	7	PEPSProofs.FrontierFive.Cut.contactScalarEnergy	PEPSProofs.FrontierFive.Cut.gaussian_localSectorBounds	PEPSProofs.FrontierContactDifference	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	7	PEPSProofs.FrontierFive.Cut.fullDeletion	PEPSProofs.FrontierFive.Cut.gaussian_localSectorBounds	PEPSProofs.FrontierGraphChannel	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	7	PEPSProofs.FrontierFive.Cut.observedErrorMean_nonneg	PEPSProofs.FrontierFive.Cut.gaussian_localSectorBounds	PEPSProofs.FrontierLocalReduction	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	7	PEPSProofs.FrontierFive.Cut.observedErrorMean_active_contact_of_scalar	PEPSProofs.FrontierFive.Cut.gaussian_localSectorBounds	PEPSProofs.FrontierContactWiring	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	7	PEPSProofs.UniformFrontier.projected_frontier_decay	PEPSProofs.UniformFrontier.Reference.actualFixedExteriorDecay	PEPSProofs.UniformFrontierRecursion	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	7	PEPSProofs.LowCorner.fresh_mass_nonneg	PEPSProofs.LowCorner.active_branch_nonneg	PEPSProofs.LowCornerStepPrice	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	7	PEPSProofs.FrontierFive.Cut.AugmentedSite	PEPSProofs.FrontierFive.Cut.cutHaarListAt_factor_eq	PEPSProofs.FrontierAugmentedCut	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	7	PEPSProofs.FrontierFive.Cut.cutBoundaryEnergy_eq_observedProfileAt	PEPSProofs.FrontierFive.Cut.gaussianErrorMean_initial	PEPSProofs.FrontierInitialObservable	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	7	PEPSProofs.FrontierFive.Cut.observedProfileEnergy_le_boundaryFactor	PEPSProofs.FrontierFive.Cut.gaussianErrorMean_initial	PEPSProofs.FrontierInitialIndex	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	7	PEPSProofs.FrontierFive.Cut.gaussianDetachedRootEnergy	PEPSProofs.FrontierFive.Cut.gaussianErrorMean_active_detached_at	PEPSProofs.FrontierDetachedEnergy	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	7	PEPSProofs.FrontierFive.Cut.gaussianDetachedRootEnergy_integral_le_at	PEPSProofs.FrontierFive.Cut.gaussianErrorMean_active_detached_at	PEPSProofs.FrontierDetachedHaar	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	7	PEPSProofs.FrontierFive.Cut.gaussianErrorMean_detached_eq	PEPSProofs.FrontierFive.Cut.gaussianErrorMean_active_detached_at	PEPSProofs.FrontierDetachedEnergy	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	7	PEPSProofs.LowCorner.distance_induction	PEPSProofs.LowCorner.projected_weight_decay	PEPSProofs.LowCornerStep	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	7	PEPSProofs.LowCorner.trial_integral	PEPSProofs.LowCorner.conditional_bound	PEPSProofs.LowCornerGraph	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	7	PEPSProofs.LowCorner.expense	PEPSProofs.LowCorner.conditional_bound	PEPSProofs.LowCornerDerivative	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	7	PEPSProofs.LowCorner.trial	PEPSProofs.LowCorner.conditional_bound	PEPSProofs.LowCornerGraph	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	7	PEPSProofs.ReadoutBorn.instMeasurableSpaceCheckerboardMixedSpectatorUnitary	PEPSProofs.LowCorner.conditional_bound	PEPSProofs.CheckerboardSpectatorMixedHaar	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	7	PEPSProofs.FrontierFive.Cut.AtVertex	PEPSProofs.LowCorner.conditional_bound	PEPSProofs.FrontierGraphDeletion	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	7	PEPSProofs.LowCorner.lifted_density	PEPSProofs.LowCorner.conditional_bound	PEPSProofs.LowCornerGraph	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	7	PEPSProofs.LowCorner.row_size_eq	PEPSProofs.LowCorner.conditional_bound	PEPSProofs.LowCornerFactors	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	7	PEPSProofs.LowCorner.reading	PEPSProofs.LowCorner.conditional_bound	PEPSProofs.LowCornerRoot	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	7	PEPSProofs.LowCorner.reading_price	PEPSProofs.LowCorner.conditional_bound	PEPSProofs.LowCornerDerivative	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	7	PEPSProofs.LowCorner.Joint	PEPSProofs.LowCorner.conditional_bound	PEPSProofs.LowCornerMixedHaar	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	7	PEPSProofs.LowCorner.liftedInput	PEPSProofs.LowCorner.conditional_bound	PEPSProofs.LowCornerGraph	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	7	PEPSProofs.ReadoutBorn.checkerboardMixedHaarList	PEPSProofs.LowCorner.conditional_bound	PEPSProofs.CheckerboardMixedSpectatorNumbering	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	7	PEPSProofs.ReadoutBorn.checkerboardMixedSpectatorUnitary	PEPSProofs.LowCorner.conditional_bound	PEPSProofs.CheckerboardSpectatorMixedRotation	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	7	PEPSProofs.LowCorner.charge_weighted	PEPSProofs.LowCorner.profileExpense_bound	PEPSProofs.LowCornerPurityCharge	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	7	PEPSProofs.LowCorner.spectator_factor	PEPSProofs.LowCorner.profileExpense_bound	PEPSProofs.LowCornerFactors	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	7	PEPSProofs.UniformFrontier.haar_nonneg	PEPSProofs.LowCorner.profileExpense_bound	PEPSProofs.UniformFrontierCharges	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	7	PEPSProofs.LowCorner.trial_measurable	PEPSProofs.LowCorner.error_resampling	PEPSProofs.LowCornerGraph	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	7	PEPSProofs.LowCorner.trial_preserving	PEPSProofs.LowCorner.error_resampling	PEPSProofs.LowCornerResample	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	7	PEPSProofs.ReadoutBorn.cbSigned_nested_average	PEPSProofs.LowCorner.error_resampling	PEPSProofs.CheckerboardSignedFubini	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	7	PEPSProofs.FrontierFive.Cut.integrable_gaussianErrorAt	PEPSProofs.LowCorner.error_resampling	PEPSProofs.FrontierGaussianReadout	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	7	PEPSProofs.FrontierFive.torusObservableEstimate_count	PEPSProofs.FrontierFive.torusObservables_of_exteriorDecay	PEPSProofs.FixedObservableUniformObservable	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	7	PEPSProofs.Circuit.observable	PEPSProofs.FrontierFive.torusObservables_of_exteriorDecay	PEPSProofs.CircuitObservable	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	7	PEPSProofs.FrontierFive.torusObservableEstimate_probability	PEPSProofs.FrontierFive.torusObservables_of_exteriorDecay	PEPSProofs.FixedObservableUniformObservable	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	7	PEPSProofs.FrontierFive.projectedNorm_of_exteriorDecay	PEPSProofs.FrontierFive.torusObservables_of_exteriorDecay	PEPSProofs.FixedObservableUniformProjectedNorm	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	7	PEPSProofs.FrontierFive.exteriorRegisterMatrix	PEPSProofs.FrontierFive.gaussian_exterior_trace_of_projected	PEPSProofs.FrontierExteriorCoordinates	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	7	PEPSProofs.FrontierMatrixSectors.projectedMarginalSquared	PEPSProofs.FrontierFive.gaussian_exterior_trace_of_projected	PEPSProofs.FrontierMatrixSectors	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	7	_private.PEPSProofs.FrontierUniformTrace.0.PEPSProofs.FrontierFive.exterior_traceNorm_eq	PEPSProofs.FrontierFive.gaussian_exterior_trace_of_projected	PEPSProofs.FrontierUniformTrace	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	7	PEPSProofs.continuous_traceNorm	PEPSProofs.measurable_gaussianCavityDistance	PEPSProofs.FrontierReadout	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	7	PEPSProofs.gaussianGraph_readout_split_fresh	PEPSProofs.gaussianGraph_partialContraction_ae_pos	PEPSProofs.GraphGaussian	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	7	_private.PEPSProofs.TorusGaussianPrefix.0.PEPSProofs.traceNorm_eq_one_of_density	_private.PEPSProofs.TorusGaussianPrefix.0.PEPSProofs.traceNorm_sub_le_two	PEPSProofs.TorusGaussianPrefix	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	7	PEPSProofs.graphSquaredNorm_eq_partialContraction	PEPSProofs.torusFullWeight_eq_graphSquaredNorm	PEPSProofs.GraphPartial	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	7	PEPSProofs.Circuit.prefixCircuit	PEPSProofs.Circuit.normEval	PEPSProofs.CircuitNorm	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	7	PEPSProofs.TorusArithmetic.run_torusEstimateArithmetic	PEPSProofs.run_torusPrefixArithmetic	PEPSProofs.TorusPrefixCost	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	7	PEPSProofs.TorusSlice	PEPSProofs.TorusArithmetic.periodicContraction	PEPSProofs.TorusRowTransfer	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	8	_private.PEPSProofs.LargeBondFrontierRecursion.0.PEPSProofs.LargeBondFrontier.Regime.gaussianLocalBounds	PEPSProofs.LargeBondFrontier.Regime.gaussianErrorMean_le	PEPSProofs.LargeBondFrontierRecursion	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	8	PEPSProofs.FrontierFive.Cut.cutHaarList_factor_le_root_spectators	PEPSProofs.FrontierFive.Cut.integral_actual_contact_scalar_charge	PEPSProofs.FrontierContactFactor	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	8	PEPSProofs.FrontierFive.Cut.contactScalarWeight_rotateSeries	PEPSProofs.FrontierFive.Cut.integral_actual_contact_scalar_charge	PEPSProofs.FrontierContactScalar	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	8	PEPSProofs.FrontierFive.Cut.weighted_observedProfileEnergy_le	PEPSProofs.FrontierFive.Cut.integral_actual_contact_scalar_charge	PEPSProofs.FrontierContactHaar	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	8	_private.PEPSProofs.FrontierContactScalar.0.PEPSProofs.FrontierFive.Cut.contactScalarWeight_le_children	PEPSProofs.FrontierFive.Cut.integral_actual_contact_scalar_charge	PEPSProofs.FrontierContactScalar	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	8	PEPSProofs.FrontierFive.Cut.instFintypeProdForallRootSelectedEdgeFinForallOtherSelectedEdge	PEPSProofs.FrontierFive.Cut.integral_actual_contact_scalar_charge	PEPSProofs.FrontierSelectedChannel	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	8	PEPSProofs.FrontierFive.Cut.contactMatrixEnergy	PEPSProofs.FrontierFive.Cut.observedErrorMean_active_contact_of_scalar	PEPSProofs.FrontierContactMatrix	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	8	PEPSProofs.FrontierFive.Cut.observedErrorAt_eq_contactCoordinates	PEPSProofs.FrontierFive.Cut.observedErrorMean_active_contact_of_scalar	PEPSProofs.FrontierContactCoordinates	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	8	PEPSProofs.FrontierFive.Cut.contactDifferenceCoordinates_ae_sub	PEPSProofs.FrontierFive.Cut.observedErrorMean_active_contact_of_scalar	PEPSProofs.FrontierContactWiring	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	8	_private.PEPSProofs.UniformFrontierRecursion.0.PEPSProofs.UniformFrontier.Reference.contact_step	PEPSProofs.UniformFrontier.projected_frontier_decay	PEPSProofs.UniformFrontierRecursion	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	8	PEPSProofs.FrontierFive.Cut.selected_card_eq_spectator_add_root	PEPSProofs.UniformFrontier.projected_frontier_decay	PEPSProofs.UniformFrontierGeometry	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	8	PEPSProofs.FrontierHaar.boundaryEnergy_eq_sum_trace	PEPSProofs.FrontierFive.Cut.cutBoundaryEnergy_eq_observedProfileAt	PEPSProofs.FrontierBoundaryBasis	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	8	PEPSProofs.FrontierFive.Cut.cutBoundaryCoordinate_eq_observed	PEPSProofs.FrontierFive.Cut.cutBoundaryEnergy_eq_observedProfileAt	PEPSProofs.FrontierInitialObservable	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	8	PEPSProofs.FrontierFive.Cut.freshEdge_isEmpty_of_freshNeighbors_empty	PEPSProofs.FrontierFive.Cut.gaussianDetachedRootEnergy_integral_le_at	PEPSProofs.FrontierDetached	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	8	PEPSProofs.FrontierHaar.integral_detachedGaussianOutput_energy_le_at	PEPSProofs.FrontierFive.Cut.gaussianDetachedRootEnergy_integral_le_at	PEPSProofs.FrontierDetachedHaar	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	8	PEPSProofs.FrontierFive.Cut.rootSelectedNumberingAt	PEPSProofs.FrontierFive.Cut.gaussianDetachedRootEnergy_integral_le_at	PEPSProofs.FrontierRootNumbering	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	8	PEPSProofs.splitFreshVertex_symm_root	PEPSProofs.FrontierFive.Cut.gaussianDetachedRootEnergy_integral_le_at	PEPSProofs.FreshSiteIntegral	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	8	PEPSProofs.FrontierFive.Cut.gaussianSelectedState_split_deleted	PEPSProofs.FrontierFive.Cut.gaussianErrorMean_detached_eq	PEPSProofs.FrontierCutLaw	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	8	PEPSProofs.LowCorner.checkGrade_eq	PEPSProofs.LowCorner.distance_induction	PEPSProofs.LowCornerTableCheck	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	8	PEPSProofs.LowCorner.trial_eq	PEPSProofs.LowCorner.trial_integral	PEPSProofs.LowCornerGraph	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	8	PEPSProofs.LowCorner.root_measurable	PEPSProofs.LowCorner.trial_integral	PEPSProofs.LowCornerRoot	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	8	PEPSProofs.LowCorner.numberTrial	PEPSProofs.LowCorner.trial_integral	PEPSProofs.LowCornerGraph	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	8	PEPSProofs.LowCorner.energy	PEPSProofs.LowCorner.expense	PEPSProofs.LowCornerSquares	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	8	PEPSProofs.LowCorner.excess	PEPSProofs.LowCorner.expense	PEPSProofs.LowCornerChord	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	8	PEPSProofs.FrontierHaar.bathLift	PEPSProofs.LowCorner.trial	PEPSProofs.FrontierHaar	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	8	PEPSProofs.ReadoutBorn.cbSigned_graph_density	PEPSProofs.LowCorner.lifted_density	PEPSProofs.CheckerboardSignedGraphNumerator	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	8	PEPSProofs.ReadoutBorn.bornDefectRows	PEPSProofs.LowCorner.lifted_density	PEPSProofs.BornTiltSymmetry	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	8	PEPSProofs.ReadoutBorn.emptySpectatorHistory	PEPSProofs.LowCorner.lifted_density	PEPSProofs.CheckerboardReferenceLift	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	8	PEPSProofs.LowCorner.centered	PEPSProofs.LowCorner.reading_price	PEPSProofs.LowCornerRoot	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	8	PEPSProofs.LowCorner.centered_bound	PEPSProofs.LowCorner.reading_price	PEPSProofs.LowCornerDerivative	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	8	PEPSProofs.LowCorner.reading_bound	PEPSProofs.LowCorner.reading_price	PEPSProofs.LowCornerRoot	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	8	PEPSProofs.ReadoutBorn.checkerboardNumberedMixedBornMarginal	PEPSProofs.LowCorner.liftedInput	PEPSProofs.CheckerboardMixedSpectatorReadout	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	8	PEPSProofs.FrontierFive.Cut.EndpointRows	PEPSProofs.ReadoutBorn.checkerboardMixedSpectatorUnitary	PEPSProofs.FrontierEndpointGaussian	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	8	_private.PEPSProofs.FrontierSpectatorRotation.0.PEPSProofs.FrontierFive.Cut.instDecidableEqEndpointRows	PEPSProofs.ReadoutBorn.checkerboardMixedSpectatorUnitary	PEPSProofs.FrontierSpectatorRotation	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	8	PEPSProofs.LowCorner.numberedState	PEPSProofs.LowCorner.charge_weighted	PEPSProofs.LowCornerPurityCost	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	8	PEPSProofs.LowCorner.spectatorEnergy_nonneg	PEPSProofs.LowCorner.charge_weighted	PEPSProofs.LowCornerMixedHaar	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	8	PEPSProofs.LowCorner.scalar_weighted	PEPSProofs.LowCorner.charge_weighted	PEPSProofs.LowCornerPurityCost	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	8	PEPSProofs.LowCorner.spectator_weighted	PEPSProofs.LowCorner.charge_weighted	PEPSProofs.LowCornerPurityCost	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	8	PEPSProofs.ReadoutBorn.checkerboardMixedHaarList.eq_1	PEPSProofs.LowCorner.spectator_factor	PEPSProofs.CheckerboardSignedSpectator	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	8	PEPSProofs.ReadoutBorn.checkerboardMixedHaarEndpointAt.eq_1	PEPSProofs.LowCorner.spectator_factor	PEPSProofs.CheckerboardScaledHaar	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	8	PEPSProofs.ReadoutBorn.checkerboardSharpHaarEndpointAt	PEPSProofs.LowCorner.spectator_factor	PEPSProofs.CheckerboardSharpSpectatorProduct	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	8	PEPSProofs.LowCorner.trialRows_measurable	PEPSProofs.LowCorner.trial_measurable	PEPSProofs.LowCornerGraph	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	8	_private.PEPSProofs.CheckerboardMixedSpectatorActualWickBound.0.PEPSProofs.ReadoutBorn.Spectator	PEPSProofs.LowCorner.trial_preserving	PEPSProofs.CheckerboardMixedSpectatorActualWickBound	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	8	PEPSProofs.ReadoutBorn.checkerboardMixedRotatedReferenceMarginal	PEPSProofs.LowCorner.trial_preserving	PEPSProofs.CheckerboardReferenceLift	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	8	PEPSProofs.ReadoutBorn.cbWardReplace	PEPSProofs.LowCorner.trial_preserving	PEPSProofs.CheckerboardWardResample	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	8	PEPSProofs.LowCorner.observedErrorAt_eq_parentRows	PEPSProofs.LowCorner.trial_preserving	PEPSProofs.LowCornerStepParent	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	8	PEPSProofs.LowCorner.parentRows	PEPSProofs.LowCorner.trial_preserving	PEPSProofs.LowCornerStepParent	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	8	PEPSProofs.ReadoutBorn.checkerboardChildMarginal	PEPSProofs.LowCorner.trial_preserving	PEPSProofs.CheckerboardDeletionRectangular	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	8	PEPSProofs.LowCorner.empty_transport	PEPSProofs.LowCorner.trial_preserving	PEPSProofs.LowCornerPurityTransport	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	8	PEPSProofs.integrable_continuous_density_sub	PEPSProofs.FrontierFive.Cut.integrable_gaussianErrorAt	PEPSProofs.FrontierEnergyIntegral	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	8	PEPSProofs.TorusArithmetic.fixedClusterBornCount	PEPSProofs.FrontierFive.torusObservableEstimate_count	PEPSProofs.TorusMultiBallCost	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	8	_private.PEPSProofs.CircuitObservable.0.PEPSProofs.Circuit.observableOfEntries	PEPSProofs.Circuit.observable	PEPSProofs.CircuitObservable	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	8	PEPSProofs.FrontierFive.torusProjectorEstimate_probability_of_exteriorDecay	PEPSProofs.FrontierFive.torusObservableEstimate_probability	PEPSProofs.FiveFullProjector	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	8	PEPSProofs.Circuit.projectorEval	PEPSProofs.FrontierFive.projectedNorm_of_exteriorDecay	PEPSProofs.CircuitPair	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	8	_private.PEPSProofs.FrontierUniformTrace.0.PEPSProofs.FrontierFive.exteriorLabels	_private.PEPSProofs.FrontierUniformTrace.0.PEPSProofs.FrontierFive.exterior_traceNorm_eq	PEPSProofs.FrontierUniformTrace	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	8	PEPSProofs.gaussianGraph_readout_eq_cavityTrace	PEPSProofs.gaussianGraph_readout_split_fresh	PEPSProofs.GraphGaussian	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	8	PEPSProofs.traceNorm_eq_sum_abs_eigenvalues	_private.PEPSProofs.TorusGaussianPrefix.0.PEPSProofs.traceNorm_eq_one_of_density	PEPSProofs.LogProbeTrace	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	8	PEPSProofs.bornWeight	PEPSProofs.graphSquaredNorm_eq_partialContraction	PEPSProofs.TensorBridge	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	8	_private.PEPSProofs.CircuitNorm.0.PEPSProofs.Circuit.localRatio	PEPSProofs.Circuit.prefixCircuit	PEPSProofs.CircuitNorm	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	8	PEPSProofs.Circuit.activity	PEPSProofs.Circuit.prefixCircuit	PEPSProofs.CircuitActivity	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	8	PEPSProofs.TorusArithmetic.run_torusActivityContraction	PEPSProofs.TorusArithmetic.run_torusEstimateArithmetic	PEPSProofs.TorusPrefixCost	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	9	PEPSProofs.FrontierFive.Cut.gaussianErrorMean_common_active_contact_at	_private.PEPSProofs.LargeBondFrontierRecursion.0.PEPSProofs.LargeBondFrontier.Regime.gaussianLocalBounds	PEPSProofs.FrontierContactUniform	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	9	PEPSProofs.FrontierFive.Cut.EndpointOperations	PEPSProofs.FrontierFive.Cut.contactScalarWeight_rotateSeries	PEPSProofs.FrontierHaarGraphProduct	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	9	_private.PEPSProofs.FrontierContactScalar.0.PEPSProofs.FrontierFive.Cut.contactOutputTrace_rotateSeries	PEPSProofs.FrontierFive.Cut.contactScalarWeight_rotateSeries	PEPSProofs.FrontierContactScalar	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	9	PEPSProofs.FrontierFive.Cut.instDecidableEqFreshEdge	_private.PEPSProofs.FrontierContactScalar.0.PEPSProofs.FrontierFive.Cut.contactScalarWeight_le_children	PEPSProofs.FrontierContactScalarMass	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	9	PEPSProofs.FrontierFive.Cut.integral_contactScalarWeight_le	_private.PEPSProofs.FrontierContactScalar.0.PEPSProofs.FrontierFive.Cut.contactScalarWeight_le_children	PEPSProofs.FrontierContactScalarConditional	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	9	PEPSProofs.FrontierFive.Cut.normalizedCoordinate_sub	PEPSProofs.FrontierFive.Cut.contactDifferenceCoordinates_ae_sub	PEPSProofs.FrontierContactDifference	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	9	PEPSProofs.UniformFrontier.Reference.spectatorHaar_product_le	_private.PEPSProofs.UniformFrontierRecursion.0.PEPSProofs.UniformFrontier.Reference.contact_step	PEPSProofs.UniformFrontierGeometry	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	9	PEPSProofs.FrontierFive.Cut.GroupedLabels	PEPSProofs.FrontierFive.Cut.cutBoundaryCoordinate_eq_observed	PEPSProofs.FrontierAugmentedRotation	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	9	PEPSProofs.FrontierHaar.Endpoint.ofBasis.eq_1	PEPSProofs.FrontierHaar.integral_detachedGaussianOutput_energy_le_at	PEPSProofs.CheckerboardStartingEndpoint	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	9	PEPSProofs.ReadoutBorn.checkerboardRootHaarReadout	PEPSProofs.LowCorner.trial_eq	PEPSProofs.CheckerboardRootHaarSigned	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	9	PEPSProofs.ReadoutBorn.checkerboardMixedWickDirection	PEPSProofs.LowCorner.trial_eq	PEPSProofs.CheckerboardMixedSpectatorWickRotation	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	9	PEPSProofs.LowCorner.trialRows_eq	PEPSProofs.LowCorner.trial_eq	PEPSProofs.LowCornerGraph	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	9	PEPSProofs.LowCorner.normal_measurable	PEPSProofs.LowCorner.root_measurable	PEPSProofs.LowCornerRoot	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	9	PEPSProofs.ReadoutBorn.checkerboardBoundarySampleInv	PEPSProofs.LowCorner.numberTrial	PEPSProofs.CheckerboardMixedSpectatorProbe	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	9	PEPSProofs.deletionRowOutput	PEPSProofs.LowCorner.centered	PEPSProofs.GaussianDeletionMatrix	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	9	PEPSProofs.LowCorner.discrepancy	PEPSProofs.LowCorner.centered	PEPSProofs.LowCornerProjection	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	9	PEPSProofs.LowCorner.centered_ae	PEPSProofs.LowCorner.centered_bound	PEPSProofs.LowCornerDerivative	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	9	PEPSProofs.LowCorner.endpoint_bound	PEPSProofs.LowCorner.centered_bound	PEPSProofs.LowCornerDerivative	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	9	PEPSProofs.ReadoutBorn.cbSigned_measurable_trace	PEPSProofs.LowCorner.centered_bound	PEPSProofs.CheckerboardSignedSpectralPrice	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	9	PEPSProofs.LowCorner.row_bounds	PEPSProofs.LowCorner.centered_bound	PEPSProofs.LowCornerRows	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	9	PEPSProofs.FrontierFive.Cut.rotateEndpointSample_measurePreserving	PEPSProofs.LowCorner.reading_bound	PEPSProofs.FrontierEndpointRotationLaw	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	9	PEPSProofs.LowCorner.root_mean	PEPSProofs.LowCorner.reading_bound	PEPSProofs.LowCornerRoot	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	9	PEPSProofs.ReadoutBorn.checkerboardSpectatorCoefficient	PEPSProofs.LowCorner.spectatorEnergy_nonneg	PEPSProofs.CheckerboardSpectatorBound	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	9	PEPSProofs.LowCorner.inputDensity	PEPSProofs.LowCorner.scalar_weighted	PEPSProofs.LowCornerPurityChild	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	9	_private.PEPSProofs.CheckerboardGraphSignedTilt.0.PEPSProofs.ReadoutBorn.RootInput	PEPSProofs.LowCorner.scalar_weighted	PEPSProofs.CheckerboardGraphSignedTilt	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	9	PEPSProofs.LowCorner.branch_weighted	PEPSProofs.LowCorner.scalar_weighted	PEPSProofs.LowCornerPurityBranch	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	9	PEPSProofs.LowCorner.spectator_identity	PEPSProofs.LowCorner.spectator_weighted	PEPSProofs.LowCornerPurityCost	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	9	PEPSProofs.LowCorner.measurable_mixed_born	PEPSProofs.LowCorner.trialRows_measurable	PEPSProofs.LowCornerPurityNative	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	9	_private.PEPSProofs.CheckerboardRootHaarSpectatorTrace.0.PEPSProofs.ReadoutBorn.MixedParameter	PEPSProofs.ReadoutBorn.checkerboardMixedRotatedReferenceMarginal	PEPSProofs.CheckerboardRootHaarSpectatorTrace	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	9	PEPSProofs.LowCorner.coordinate_eq_parentRows	PEPSProofs.LowCorner.observedErrorAt_eq_parentRows	PEPSProofs.LowCornerStepParent	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	9	PEPSProofs.LowCorner.observedErrorAt_comm	PEPSProofs.LowCorner.observedErrorAt_eq_parentRows	PEPSProofs.LowCornerStepMass	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	9	PEPSProofs.FrontierParseval.readRight	PEPSProofs.LowCorner.parentRows	PEPSProofs.FrontierParseval	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	9	PEPSProofs.LowCorner.mixed_transport	PEPSProofs.LowCorner.empty_transport	PEPSProofs.LowCornerPurityTransport	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	9	PEPSProofs.Circuit.projector	_private.PEPSProofs.CircuitObservable.0.PEPSProofs.Circuit.observableOfEntries	PEPSProofs.CircuitProjector	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	9	PEPSProofs.FrontierFive.gaussianFixedReadout_ratio_probability_of_exteriorDecay	PEPSProofs.FrontierFive.torusProjectorEstimate_probability_of_exteriorDecay	PEPSProofs.FixedObservableUniform	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	9	PEPSProofs.FrontierFive.exteriorCut_isSelected	_private.PEPSProofs.FrontierUniformTrace.0.PEPSProofs.FrontierFive.exteriorLabels	PEPSProofs.FrontierExteriorFull	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	9	_private.PEPSProofs.GraphGaussian.0.PEPSProofs.gaussianGraphRows_gram_reindex	PEPSProofs.gaussianGraph_readout_eq_cavityTrace	PEPSProofs.GraphGaussian	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	9	_private.PEPSProofs.CircuitNorm.0.PEPSProofs.Circuit.guardBox	_private.PEPSProofs.CircuitNorm.0.PEPSProofs.Circuit.localRatio	PEPSProofs.CircuitNorm	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	9	PEPSProofs.Circuit.periodic	PEPSProofs.Circuit.activity	PEPSProofs.CircuitTransfer	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	9	PEPSProofs.squareTorus_edge_card	PEPSProofs.TorusArithmetic.run_torusActivityContraction	PEPSProofs.TorusContraction	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	10	PEPSProofs.FrontierFive.Cut.contactOutput_trace_eq_cutGram_div	_private.PEPSProofs.FrontierContactScalar.0.PEPSProofs.FrontierFive.Cut.contactOutputTrace_rotateSeries	PEPSProofs.FrontierContactTrace	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	10	PEPSProofs.deletionNormalize	PEPSProofs.FrontierFive.Cut.normalizedCoordinate_sub	PEPSProofs.GaussianDeletion	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	10	PEPSProofs.UniformFrontier.Reference.spectatorProduct_le_bound	PEPSProofs.UniformFrontier.Reference.spectatorHaar_product_le	PEPSProofs.UniformFrontierEnvelope	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	10	PEPSProofs.ReadoutBorn.CheckerboardOldSpectator	PEPSProofs.ReadoutBorn.checkerboardMixedWickDirection	PEPSProofs.CheckerboardMixedSpectatorProductTransport	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	10	PEPSProofs.ReadoutBorn.checkerboardMixedRotatedBorn_readRight_eq_coefficient	PEPSProofs.LowCorner.trialRows_eq	PEPSProofs.CheckerboardMixedSpectatorWickRotation	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	10	PEPSProofs.ReadoutBorn.checkerboardMixedRotatedBorn_freshMarginal_eq	PEPSProofs.LowCorner.trialRows_eq	PEPSProofs.CheckerboardMixedSpectatorFreshMarginal	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	10	PEPSProofs.deletionGaussianRows	PEPSProofs.LowCorner.normal_measurable	PEPSProofs.GaussianDeletionScalar	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	10	PEPSProofs.LowCorner.positive_read	PEPSProofs.LowCorner.centered_ae	PEPSProofs.LowCornerDerivative	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	10	PEPSProofs.ReadoutBorn.cbCurveRead	PEPSProofs.LowCorner.centered_ae	PEPSProofs.CheckerboardCurveLaplace	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	10	PEPSProofs.LowCorner.RowBounds	PEPSProofs.LowCorner.endpoint_bound	PEPSProofs.LowCornerRowsSpec	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	10	PEPSProofs.LowCorner.mixed_haar_inverse	PEPSProofs.LowCorner.endpoint_bound	PEPSProofs.LowCornerMixed	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	10	PEPSProofs.LowCorner.second_average	PEPSProofs.LowCorner.endpoint_bound	PEPSProofs.LowCornerSquares	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	10	PEPSProofs.LowCorner.signed_average	PEPSProofs.LowCorner.endpoint_bound	PEPSProofs.LowCornerSquares	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	10	PEPSProofs.LowCorner.inverse_bound	PEPSProofs.LowCorner.row_bounds	PEPSProofs.LowCornerRows	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	10	PEPSProofs.LowCorner.matrix_bound	PEPSProofs.LowCorner.row_bounds	PEPSProofs.LowCornerRows	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	10	PEPSProofs.LowCorner.projected_sub	PEPSProofs.LowCorner.root_mean	PEPSProofs.LowCornerEndpoint	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	10	_private.PEPSProofs.LowCornerPurityBranch.0.PEPSProofs.LowCorner.single_weighted	PEPSProofs.LowCorner.branch_weighted	PEPSProofs.LowCornerPurityBranch	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	10	PEPSProofs.LowCorner.measurable_inputPurity	PEPSProofs.LowCorner.spectator_identity	PEPSProofs.LowCornerPurityGaussian	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	10	PEPSProofs.ReadoutBorn.checkerboardBath_trace_eq_rowOutput	PEPSProofs.LowCorner.coordinate_eq_parentRows	PEPSProofs.CheckerboardSignedCavityBridge	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	10	PEPSProofs.ReadoutBorn.partialContraction_ratio_eq_cutGram_trace_ratio	PEPSProofs.LowCorner.mixed_transport	PEPSProofs.CheckerboardDeletionIdentity	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	10	PEPSProofs.fixedSupportRatio_at_radius	PEPSProofs.FrontierFive.gaussianFixedReadout_ratio_probability_of_exteriorDecay	PEPSProofs.FixedObservableRadius	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	10	PEPSProofs.FrontierFive.gaussianCutFillReadout_restore_log_of_exteriorDecay	PEPSProofs.FrontierFive.gaussianFixedReadout_ratio_probability_of_exteriorDecay	PEPSProofs.FixedObservableUniform	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	10	PEPSProofs.FrontierFive.Cut.gaussianCutFillReadout_inverse_half	PEPSProofs.FrontierFive.gaussianFixedReadout_ratio_probability_of_exteriorDecay	PEPSProofs.ProjectedFillLaw	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	10	PEPSProofs.gaussianSiteEntry	_private.PEPSProofs.GraphGaussian.0.PEPSProofs.gaussianGraphRows_gram_reindex	PEPSProofs.GaussianSite	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	10	PEPSProofs.Circuit.transport	_private.PEPSProofs.CircuitNorm.0.PEPSProofs.Circuit.guardBox	PEPSProofs.CircuitTransport	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	11	PEPSProofs.ReadoutBorn.checkerboardSpectatorCoefficient_trace_pairing	PEPSProofs.ReadoutBorn.checkerboardMixedRotatedBorn_readRight_eq_coefficient	PEPSProofs.CheckerboardMixedSpectatorWickTransport	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	11	PEPSProofs.ReadoutBorn.cbCurve_read_pos	PEPSProofs.LowCorner.positive_read	PEPSProofs.CheckerboardCurveLaplace	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	11	PEPSProofs.LowCorner.MixedSpectrum	PEPSProofs.LowCorner.mixed_haar_inverse	PEPSProofs.LowCornerMixedRadial	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	11	PEPSProofs.ReadoutBorn.checkerboardSignedSpectatorBasisInput	PEPSProofs.LowCorner.mixed_haar_inverse	PEPSProofs.CheckerboardSignedRayTransport	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	11	PEPSProofs.ReadoutBorn.cbWardConjugate	PEPSProofs.LowCorner.mixed_haar_inverse	PEPSProofs.CheckerboardWardSlice	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	11	PEPSProofs.ReadoutBorn.cbCurve_eigenbasis	PEPSProofs.LowCorner.mixed_haar_inverse	PEPSProofs.CheckerboardCurveGaussian	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	11	PEPSProofs.ReadoutBorn.cbCurve_conjugate	PEPSProofs.LowCorner.mixed_haar_inverse	PEPSProofs.CheckerboardCurveTransport	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	11	PEPSProofs.LowCorner.MixedSpectrum.read	PEPSProofs.LowCorner.mixed_haar_inverse	PEPSProofs.LowCornerMixedInverse	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	11	PEPSProofs.LowCorner.MixedSpectrum.spectral_inverse	PEPSProofs.LowCorner.mixed_haar_inverse	PEPSProofs.LowCornerMixedInverse	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	11	PEPSProofs.LowCorner.mixed_second_bound	PEPSProofs.LowCorner.second_average	PEPSProofs.LowCornerMixedSecond	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	11	PEPSProofs.LowCorner.numerator_measurable	PEPSProofs.LowCorner.signed_average	PEPSProofs.LowCornerProjection	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	11	_private.PEPSProofs.LowCornerRows.0.PEPSProofs.LowCorner.row_spectral_data	PEPSProofs.LowCorner.inverse_bound	PEPSProofs.LowCornerRows	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	11	_private.PEPSProofs.LowCornerRows.0.PEPSProofs.LowCorner.row_inverse	PEPSProofs.LowCorner.inverse_bound	PEPSProofs.LowCornerRows	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	11	PEPSProofs.ReadoutBorn.checkerboardGaussianRayReadout	PEPSProofs.LowCorner.inverse_bound	PEPSProofs.CheckerboardLaplaceConditional	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	11	_private.PEPSProofs.LowCornerRows.0.PEPSProofs.LowCorner.row_test	PEPSProofs.LowCorner.matrix_bound	PEPSProofs.LowCornerRows	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	11	PEPSProofs.LowCorner.gaussian_weighted	_private.PEPSProofs.LowCornerPurityBranch.0.PEPSProofs.LowCorner.single_weighted	PEPSProofs.LowCornerPurityGaussian	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	11	PEPSProofs.LowCorner.gain	_private.PEPSProofs.LowCornerPurityBranch.0.PEPSProofs.LowCorner.single_weighted	PEPSProofs.LowCornerPurityIteration	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	11	PEPSProofs.ReadoutBorn.seedInactive_cutGram_trace	PEPSProofs.ReadoutBorn.partialContraction_ratio_eq_cutGram_trace_ratio	PEPSProofs.ReadoutSeedInactiveTrace	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	11	PEPSProofs.normalized_readout_ratio_probability	PEPSProofs.fixedSupportRatio_at_radius	PEPSProofs.ProjectedLogReadout	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	11	PEPSProofs.FrontierFive.Cut.gaussianCutFillReadout_log_bound	PEPSProofs.FrontierFive.gaussianCutFillReadout_restore_log_of_exteriorDecay	PEPSProofs.FixedObservableGaussian	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	11	PEPSProofs.FrontierFive.Cut.projectedGaussianPartialContraction_ae_pos	PEPSProofs.FrontierFive.Cut.gaussianCutFillReadout_inverse_half	PEPSProofs.ProjectedFillLaw	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	12	PEPSProofs.ReadoutBorn.cbCurve_probe	PEPSProofs.ReadoutBorn.cbCurve_read_pos	PEPSProofs.CheckerboardCurveFinite	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	12	PEPSProofs.LowCorner.MixedSpectrum.haar_tilt	PEPSProofs.LowCorner.MixedSpectrum.spectral_inverse	PEPSProofs.LowCornerMixedTilt	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	12	PEPSProofs.LowCorner.MixedSpectrum.read_mass	PEPSProofs.LowCorner.MixedSpectrum.spectral_inverse	PEPSProofs.LowCornerMixedInverse	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	12	PEPSProofs.LowCorner.MixedSpectrum.perturbationDiag	PEPSProofs.LowCorner.MixedSpectrum.spectral_inverse	PEPSProofs.LowCornerMixedWick	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	12	PEPSProofs.ReadoutBorn.cbCurve_read_diagonal	PEPSProofs.LowCorner.MixedSpectrum.spectral_inverse	PEPSProofs.CheckerboardCurveGaussian	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	12	PEPSProofs.LowCorner.MixedSpectrum.integral_bound	PEPSProofs.LowCorner.MixedSpectrum.spectral_inverse	PEPSProofs.LowCornerMixedRadial	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	12	PEPSProofs.LowCorner.numerator_eq	PEPSProofs.LowCorner.numerator_measurable	PEPSProofs.LowCornerProjection	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	12	PEPSProofs.ReadoutBorn.cbCurve_repeat	_private.PEPSProofs.LowCornerRows.0.PEPSProofs.LowCorner.row_spectral_data	PEPSProofs.CheckerboardCurveRadial	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	12	PEPSProofs.ReadoutBorn.cbWard_inverse_second	_private.PEPSProofs.LowCornerRows.0.PEPSProofs.LowCorner.row_inverse	PEPSProofs.CheckerboardWardInverse	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	12	PEPSProofs.LowCorner.rowPair	_private.PEPSProofs.LowCornerRows.0.PEPSProofs.LowCorner.row_test	PEPSProofs.LowCornerProbe	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	12	PEPSProofs.LowCorner.probe_gram	_private.PEPSProofs.LowCornerRows.0.PEPSProofs.LowCorner.row_test	PEPSProofs.LowCornerProbe	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	12	PEPSProofs.ReadoutBorn.cbWardSignal	_private.PEPSProofs.LowCornerRows.0.PEPSProofs.LowCorner.row_test	PEPSProofs.CheckerboardWardJointGram	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	12	PEPSProofs.ReadoutBorn.cbWardSize	_private.PEPSProofs.LowCornerRows.0.PEPSProofs.LowCorner.row_test	PEPSProofs.CheckerboardWardDeficit	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	12	PEPSProofs.LowCorner.wireKOld	PEPSProofs.LowCorner.gaussian_weighted	PEPSProofs.LowCornerPurityRotation	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	12	PEPSProofs.LowCorner.FreshJoint	PEPSProofs.LowCorner.gaussian_weighted	PEPSProofs.LowCornerPurityFrames	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	12	PEPSProofs.LowCorner.rotation_sum	PEPSProofs.LowCorner.gaussian_weighted	PEPSProofs.LowCornerPurityIteration	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	12	PEPSProofs.LowCorner.purity_conjugate	PEPSProofs.LowCorner.gaussian_weighted	PEPSProofs.LowCornerPurityGaussian	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	12	PEPSProofs.LowCorner.error_conjugate	PEPSProofs.LowCorner.gaussian_weighted	PEPSProofs.LowCornerPurityGaussian	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	12	PEPSProofs.LowCorner.Operator	PEPSProofs.LowCorner.gaussian_weighted	PEPSProofs.LowCornerHaar	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	12	PEPSProofs.LowCorner.spin	PEPSProofs.LowCorner.gaussian_weighted	PEPSProofs.LowCornerPuritySite	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	12	PEPSProofs.LowCorner.Leg	PEPSProofs.LowCorner.gaussian_weighted	PEPSProofs.LowCornerHaarGram	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	12	PEPSProofs.FrontierFive.Cut.projectedGaussianInsertion_conditional	PEPSProofs.FrontierFive.Cut.projectedGaussianPartialContraction_ae_pos	PEPSProofs.ProjectedFillLaw	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	13	PEPSProofs.LowCorner.MixedSpectrum.numerator_tilt	PEPSProofs.LowCorner.MixedSpectrum.haar_tilt	PEPSProofs.LowCornerMixedTilt	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	13	PEPSProofs.LowCorner.mixedRow	PEPSProofs.LowCorner.MixedSpectrum.haar_tilt	PEPSProofs.LowCornerMixedOperator	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	13	PEPSProofs.ReadoutBorn.cbCurve_ratio_lower	PEPSProofs.LowCorner.MixedSpectrum.read_mass	PEPSProofs.CheckerboardCurveLaplace	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	13	PEPSProofs.ReadoutBorn.checkerboardGaussianRayReadout.eq_1	PEPSProofs.ReadoutBorn.cbCurve_read_diagonal	PEPSProofs.CheckerboardRaySpectrum	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	13	PEPSProofs.LowCorner.MixedSpectrum.integral_defect_zero	PEPSProofs.LowCorner.MixedSpectrum.integral_bound	PEPSProofs.LowCornerMixedRadial	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	13	PEPSProofs.LowCorner.MixedSpectrum.defect_measurable	PEPSProofs.LowCorner.MixedSpectrum.integral_bound	PEPSProofs.LowCornerMixedRadial	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	13	PEPSProofs.ReadoutBorn.cbSigned_numerator.eq_1	PEPSProofs.LowCorner.numerator_eq	PEPSProofs.CheckerboardSignedBlockPrice	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	13	PEPSProofs.ReadoutBorn.cbWard_density_nonneg	PEPSProofs.LowCorner.probe_gram	PEPSProofs.CheckerboardWardBoundary	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	13	PEPSProofs.LowCorner.rotation_bound	PEPSProofs.LowCorner.rotation_sum	PEPSProofs.LowCornerPurityIteration	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	13	PEPSProofs.LowCorner.child_purity	PEPSProofs.LowCorner.purity_conjugate	PEPSProofs.LowCornerPurityChild	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	13	PEPSProofs.LowCorner.childSignals.eq_1	PEPSProofs.LowCorner.error_conjugate	PEPSProofs.LowCornerPurityReadout	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	13	PEPSProofs.FrontierFive.Cut.projectedGaussianFreshProbe_inverse_half	PEPSProofs.FrontierFive.Cut.projectedGaussianInsertion_conditional	PEPSProofs.ProjectedFillLaw	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	14	PEPSProofs.ReadoutBorn.checkerboard_signedWick_integrable_and_eq	PEPSProofs.LowCorner.MixedSpectrum.numerator_tilt	PEPSProofs.CheckerboardSignedWick	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	14	PEPSProofs.ReadoutBorn.checkerboardWhitenedInput	PEPSProofs.LowCorner.MixedSpectrum.numerator_tilt	PEPSProofs.CheckerboardSignedOperator	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	14	PEPSProofs.ReadoutBorn.cbCurve_ratio_integrable	PEPSProofs.ReadoutBorn.cbCurve_ratio_lower	PEPSProofs.CheckerboardCurveFinite	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	14	PEPSProofs.BiasConstant.AllMoments	PEPSProofs.ReadoutBorn.cbCurve_ratio_lower	PEPSProofs.BiasConstantMoments	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	14	PEPSProofs.ReadoutBorn.measurable_cbCurveOutput	PEPSProofs.ReadoutBorn.cbCurve_ratio_lower	PEPSProofs.CheckerboardCurveCenter	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	14	PEPSProofs.ReadoutBorn.measurable_cbTrace	PEPSProofs.ReadoutBorn.cbCurve_ratio_lower	PEPSProofs.CheckerboardTraceRatio	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	14	PEPSProofs.LowCorner.MixedSpectrum.primitive_tail	PEPSProofs.LowCorner.MixedSpectrum.integral_defect_zero	PEPSProofs.LowCornerMixedRadial	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	14	PEPSProofs.LowCorner.mixedMean	PEPSProofs.LowCorner.MixedSpectrum.defect_measurable	PEPSProofs.LowCornerSpectral	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	14	PEPSProofs.LowCorner.joint_iteration	PEPSProofs.LowCorner.rotation_bound	PEPSProofs.LowCornerPurityIteration	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	14	PEPSProofs.LowCorner.child_input	PEPSProofs.LowCorner.child_purity	PEPSProofs.LowCornerPurityChild	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	14	PEPSProofs.gaussianProbeTrace_inverse_half_bound	PEPSProofs.FrontierFive.Cut.projectedGaussianFreshProbe_inverse_half	PEPSProofs.ProjectedGaussianMoments	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	15	_private.PEPSProofs.CheckerboardSignedWick.0.PEPSProofs.ReadoutBorn.trace_rowDiagonal_moment	PEPSProofs.ReadoutBorn.checkerboard_signedWick_integrable_and_eq	PEPSProofs.CheckerboardSignedWick	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	15	PEPSProofs.ReadoutBorn.gaussianProbeTrace_inverse_fourth	PEPSProofs.ReadoutBorn.cbCurve_ratio_integrable	PEPSProofs.ReadoutCavityMoment	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	15	PEPSProofs.ReadoutBorn.inverseFourth	PEPSProofs.ReadoutBorn.cbCurve_ratio_integrable	PEPSProofs.ReadoutRate	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	15	PEPSProofs.LowCorner.MixedSpectrum.normalizer_tail	PEPSProofs.LowCorner.MixedSpectrum.primitive_tail	PEPSProofs.LowCornerMixedRadial	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	15	PEPSProofs.LowCorner.joint_step	PEPSProofs.LowCorner.joint_iteration	PEPSProofs.LowCornerPurityIteration	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	15	PEPSProofs.LowCorner.price_split	PEPSProofs.LowCorner.joint_iteration	PEPSProofs.LowCornerPurity	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	15	PEPSProofs.LowCorner.child_physical	PEPSProofs.LowCorner.child_input	PEPSProofs.LowCornerPurityChild	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	16	_private.PEPSProofs.CheckerboardSignedWick.0.PEPSProofs.ReadoutBorn.rowTriple_moment	_private.PEPSProofs.CheckerboardSignedWick.0.PEPSProofs.ReadoutBorn.trace_rowDiagonal_moment	PEPSProofs.CheckerboardSignedWick	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	16	PEPSProofs.ReadoutBorn.gaussianColumn_mixture_inverse_fourth	PEPSProofs.ReadoutBorn.gaussianProbeTrace_inverse_fourth	PEPSProofs.ReadoutGamma	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	16	PEPSProofs.ReadoutBorn.checkerboardGaussianRayNormalizer_le_four	PEPSProofs.LowCorner.MixedSpectrum.normalizer_tail	PEPSProofs.CheckerboardRayIntegrability	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	16	PEPSProofs.LowCorner.turn_comparison	PEPSProofs.LowCorner.joint_step	PEPSProofs.LowCornerPuritySite	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	16	PEPSProofs.ReadoutBorn.checkerboardChildAugmentedMarginal.congr_simp	PEPSProofs.LowCorner.child_physical	PEPSProofs.CheckerboardWardChild	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	17	_private.PEPSProofs.CheckerboardSignedWick.0.PEPSProofs.ReadoutBorn.mixedRowForm_centered	_private.PEPSProofs.CheckerboardSignedWick.0.PEPSProofs.ReadoutBorn.rowTriple_moment	PEPSProofs.CheckerboardSignedWick	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	17	_private.PEPSProofs.CheckerboardSignedWick.0.PEPSProofs.ReadoutBorn.mixedRowForm_moment	_private.PEPSProofs.CheckerboardSignedWick.0.PEPSProofs.ReadoutBorn.rowTriple_moment	PEPSProofs.CheckerboardSignedWick	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	17	PEPSProofs.LowCorner.weighted_unselected	PEPSProofs.LowCorner.turn_comparison	PEPSProofs.LowCornerPurity	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	17	PEPSProofs.LowCorner.weighted_selected	PEPSProofs.LowCorner.turn_comparison	PEPSProofs.LowCornerPurity	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	18	PEPSProofs.ReadoutBorn.wickCenteredPair	_private.PEPSProofs.CheckerboardSignedWick.0.PEPSProofs.ReadoutBorn.mixedRowForm_centered	PEPSProofs.ReadoutWickCentered	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	18	_private.PEPSProofs.CheckerboardSignedWick.0.PEPSProofs.ReadoutBorn.mixedRowPair_integrable	_private.PEPSProofs.CheckerboardSignedWick.0.PEPSProofs.ReadoutBorn.mixedRowForm_moment	PEPSProofs.CheckerboardSignedWick	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	18	PEPSProofs.LowCorner.unselected_pair	PEPSProofs.LowCorner.weighted_unselected	PEPSProofs.LowCornerPurity	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	18	PEPSProofs.LowCorner.selected_pair	PEPSProofs.LowCorner.weighted_selected	PEPSProofs.LowCornerPurity	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	19	PEPSProofs.ReadoutBorn.wickCenteredProduct_integrable	_private.PEPSProofs.CheckerboardSignedWick.0.PEPSProofs.ReadoutBorn.mixedRowPair_integrable	PEPSProofs.ReadoutWickCentered	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	19	PEPSProofs.LowCorner.local_second	PEPSProofs.LowCorner.unselected_pair	PEPSProofs.LowCornerHaar	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	19	PEPSProofs.LowCorner.local_cross	PEPSProofs.LowCorner.selected_pair	PEPSProofs.LowCornerPurity	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	20	_private.PEPSProofs.ReadoutWickCentered.0.PEPSProofs.ReadoutBorn.wickCenteringTerm_integrable	PEPSProofs.ReadoutBorn.wickCenteredProduct_integrable	PEPSProofs.ReadoutWickCentered	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	20	PEPSProofs.LowCorner.two_twirl	PEPSProofs.LowCorner.local_second	PEPSProofs.LowCornerHaarGram	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	20	PEPSProofs.LowCorner.trace_two	PEPSProofs.LowCorner.local_second	PEPSProofs.LowCornerHaarTrace	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	20	PEPSProofs.ReadoutBorn.cbWardPair	PEPSProofs.LowCorner.local_second	PEPSProofs.CheckerboardWardCycleSearch	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	20	PEPSProofs.ReadoutBorn.cbWardLegOperator	PEPSProofs.LowCorner.local_second	PEPSProofs.CheckerboardWardCycles	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	20	PEPSProofs.LowCorner.local_fourth_le	PEPSProofs.LowCorner.local_cross	PEPSProofs.LowCornerHaar	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	21	_private.PEPSProofs.ReadoutWickCentered.0.PEPSProofs.ReadoutBorn.wickPartial_integrable	_private.PEPSProofs.ReadoutWickCentered.0.PEPSProofs.ReadoutBorn.wickCenteringTerm_integrable	PEPSProofs.ReadoutWickCentered	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	21	PEPSProofs.ReadoutBorn.cbWard_twirl_iff	PEPSProofs.LowCorner.two_twirl	PEPSProofs.CheckerboardWardTwirl	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	21	PEPSProofs.LowCorner.local_fourth	PEPSProofs.LowCorner.local_fourth_le	PEPSProofs.LowCornerHaar	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	22	PEPSProofs.ReadoutBorn.wickCoordinate_permutation_integrable	_private.PEPSProofs.ReadoutWickCentered.0.PEPSProofs.ReadoutBorn.wickPartial_integrable	PEPSProofs.ReadoutWickPermutation	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	22	PEPSProofs.ReadoutBorn.cbWardAll4	PEPSProofs.LowCorner.local_fourth	PEPSProofs.CheckerboardWardFour	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	23	PEPSProofs.ReadoutBorn.wickCoordinate_matching_integrable	PEPSProofs.ReadoutBorn.wickCoordinate_permutation_integrable	PEPSProofs.ReadoutWickPermutation	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	24	PEPSProofs.ReadoutBorn.wickCoordinate_joint_integrable	PEPSProofs.ReadoutBorn.wickCoordinate_matching_integrable	PEPSProofs.ReadoutWickMoments	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	25	PEPSProofs.GaugeGrouping.pairSample_coordinate	PEPSProofs.ReadoutBorn.wickCoordinate_joint_integrable	PEPSProofs.GaugeGroupingGaussianCoords	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	25	PEPSProofs.GaugeGrouping.rectanglePairLaw	PEPSProofs.ReadoutBorn.wickCoordinate_joint_integrable	PEPSProofs.GaugeGroupingGaussianRects	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.lowCorner	25	PEPSProofs.GaugeGrouping.pairComplex	PEPSProofs.ReadoutBorn.wickCoordinate_joint_integrable	PEPSProofs.GaugeGroupingGaussianDisk	constant
+PEPS_REACHED	PEPSProofs.Flagship.Paper.lowCorner	4997	239	398
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	0	PEPSProofs.Flagship.Paper.fullObservables	-	FlagshipPaper	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	1	PEPSProofs.FrontierFive.uniformObservablesCostBound	PEPSProofs.Flagship.Paper.fullObservables	PEPSProofs.FixedObservableUniformTheorem	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	1	PEPSProofs.Flagship.fullObservables._proof_4	PEPSProofs.Flagship.Paper.fullObservables	FlagshipResults	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	1	PEPSProofs.LowCorner.ObservableGuarantees	PEPSProofs.Flagship.Paper.fullObservables	PEPSProofs.LowCornerAlgorithms	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	1	PEPSProofs.normalizedObservableExpectation	PEPSProofs.Flagship.Paper.fullObservables	PEPSProofs.ObservableReduction	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	1	PEPSProofs.Circuit.rows	PEPSProofs.Flagship.Paper.fullObservables	PEPSProofs.ArithmeticCircuit	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	1	PEPSProofs.FrontierFive.FiveObservableOutputs.connectedCorrelation	PEPSProofs.Flagship.Paper.fullObservables	PEPSProofs.FiveFullObservables	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	1	PEPSProofs.FrontierFive.Cut.cutWavefunction	PEPSProofs.Flagship.Paper.fullObservables	PEPSProofs.ProjectorReadout	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	1	PEPSProofs.instIsProbabilityMeasureGaussianGraphSamplesGaussianGraphLaw	PEPSProofs.Flagship.Paper.fullObservables	PEPSProofs.GraphGaussian	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	1	PEPSProofs.FrontierFive.pairProductObservable	PEPSProofs.Flagship.Paper.fullObservables	PEPSProofs.FiveFullCorrelation	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	1	PEPSProofs.Release.PolynomialCost.uniform_outputs	PEPSProofs.Flagship.Paper.fullObservables	CostBounds	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	1	PEPSProofs.LowCorner.paperExponent	PEPSProofs.Flagship.Paper.fullObservables	PEPSProofs.LowCornerAlgorithms	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	1	PEPSProofs.FrontierFive.Cut.removed	PEPSProofs.Flagship.Paper.fullObservables	PEPSProofs.FrontierInduction	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	1	PEPSProofs.FrontierFive.exteriorCut	PEPSProofs.Flagship.Paper.fullObservables	PEPSProofs.FrontierExteriorTrace	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	1	PEPSProofs.SiteIndex	PEPSProofs.Flagship.Paper.fullObservables	PEPSProofs.GraphInsertion	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	1	PEPSProofs.SiteRows	PEPSProofs.Flagship.Paper.fullObservables	PEPSProofs.GraphPartial	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	1	PEPSProofs.FrontierFive.Cut.Remaining	PEPSProofs.Flagship.Paper.fullObservables	PEPSProofs.FrontierGraphCut	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	1	PEPSProofs.SquareTorusRows	PEPSProofs.Flagship.Paper.fullObservables	PEPSProofs.TorusPrefixEstimator	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	1	PEPSProofs.Flagship.fullObservables	PEPSProofs.Flagship.Paper.fullObservables	FlagshipResults	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	2	PEPSProofs.FrontierFive.torusProjectorCostBound	PEPSProofs.FrontierFive.uniformObservablesCostBound	PEPSProofs.FiveFullProjector	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	2	PEPSProofs.FrontierFive.torusObservableCostBound	PEPSProofs.FrontierFive.uniformObservablesCostBound	PEPSProofs.FixedObservableUniformObservable	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	2	PEPSProofs.FrontierFive.uniformNormCostBound	PEPSProofs.FrontierFive.uniformObservablesCostBound	PEPSProofs.FixedObservableUniformNorm	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	2	PEPSProofs.FrontierFive.fixedReadoutConstant	PEPSProofs.FrontierFive.uniformObservablesCostBound	PEPSProofs.FixedObservableUniform	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	2	PEPSProofs.LowCorner.exponent	PEPSProofs.LowCorner.paperExponent	PEPSProofs.LowCornerReadout	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	2	PEPSProofs.LowCorner.Pair	PEPSProofs.LowCorner.paperExponent	PEPSProofs.LowCornerTypes	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	2	PEPSProofs.FrontierFive.fullExteriorExponent	PEPSProofs.LowCorner.paperExponent	PEPSProofs.FullObservables	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	2	PEPSProofs.LowCorner.fullObservables	PEPSProofs.Flagship.fullObservables	PEPSProofs.LowCornerTheorem	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	3	PEPSProofs.prefixRadiusFactor	PEPSProofs.FrontierFive.torusProjectorCostBound	PEPSProofs.PrefixRadius	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	3	PEPSProofs.FrontierFive.outcomeCap	PEPSProofs.FrontierFive.torusObservableCostBound	PEPSProofs.FiveFullObservable	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	3	PEPSProofs.FrontierFive.Cut.readoutHalfBound	PEPSProofs.FrontierFive.fixedReadoutConstant	PEPSProofs.FixedObservableConstants	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	3	PEPSProofs.FrontierFive.fullExteriorRate	PEPSProofs.FrontierFive.fullExteriorExponent	PEPSProofs.FullObservables	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	3	PEPSProofs.LowCorner.all_outputs	PEPSProofs.LowCorner.fullObservables	PEPSProofs.LowCornerAlgorithms	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	3	PEPSProofs.LowCorner.lowCorner	PEPSProofs.LowCorner.fullObservables	PEPSProofs.LowCornerTheorem	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	4	PEPSProofs.FrontierFive.Cut.gaussianHalfBound	PEPSProofs.FrontierFive.Cut.readoutHalfBound	PEPSProofs.ProjectedFillLaw	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	4	PEPSProofs.UniformFrontier.Reference.two	PEPSProofs.FrontierFive.fullExteriorRate	PEPSProofs.UniformFrontierCertificate	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	4	PEPSProofs.LargeBondFrontier.rate	PEPSProofs.FrontierFive.fullExteriorRate	PEPSProofs.LargeBondFrontierCertificate	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	4	PEPSProofs.LowCorner.observables_of_exterior	PEPSProofs.LowCorner.all_outputs	PEPSProofs.LowCornerAlgorithms	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	4	PEPSProofs.FrontierFive.fullObservables_fixedExteriorDecay	PEPSProofs.LowCorner.all_outputs	PEPSProofs.FullObservables	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	4	PEPSProofs.torus_degree_four	PEPSProofs.LowCorner.all_outputs	PEPSProofs.FiveFullTorusBridge	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	4	PEPSProofs.LowCorner.Guarantees	PEPSProofs.LowCorner.all_outputs	PEPSProofs.LowCornerAlgorithms	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	4	PEPSProofs.LowCorner.sectors	PEPSProofs.LowCorner.lowCorner	PEPSProofs.LowCornerTheorem	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	4	PEPSProofs.LowCorner.of_sectors	PEPSProofs.LowCorner.lowCorner	PEPSProofs.LowCornerAlgorithms	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	5	PEPSProofs.gaussianColumnMean	PEPSProofs.FrontierFive.Cut.gaussianHalfBound	PEPSProofs.GaussianLogProbe	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	5	PEPSProofs.FrontierFive.fullObservables_of_exteriorDecay	PEPSProofs.LowCorner.observables_of_exterior	PEPSProofs.FixedObservableUniformTheorem	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	5	PEPSProofs.FrontierFive.fixedExteriorDecay_of_gaussianSectorDecay	PEPSProofs.FrontierFive.fullObservables_fixedExteriorDecay	PEPSProofs.FrontierUniformTrace	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	5	PEPSProofs.LargeBondFrontier.gaussianErrorMean_le	PEPSProofs.FrontierFive.fullObservables_fixedExteriorDecay	PEPSProofs.LargeBondFrontierRecursion	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	5	PEPSProofs.FrontierFive.Cut.gaussianErrorMean	PEPSProofs.FrontierFive.fullObservables_fixedExteriorDecay	PEPSProofs.FrontierGaussianReadout	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	5	PEPSProofs.FrontierFive.Cut.gaussian_localSectorBounds	PEPSProofs.FrontierFive.fullObservables_fixedExteriorDecay	PEPSProofs.FrontierGaussianLocalBounds	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	5	PEPSProofs.UniformFrontier.Reference.actualFixedExteriorDecay	PEPSProofs.FrontierFive.fullObservables_fixedExteriorDecay	PEPSProofs.UniformFrontierActual	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	5	PEPSProofs.LowCorner.Guarantees.mk	PEPSProofs.LowCorner.Guarantees	PEPSProofs.LowCornerAlgorithms	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	5	PEPSProofs.LowCorner.sector_of_contact	PEPSProofs.LowCorner.sectors	PEPSProofs.LowCornerStepSector	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	5	PEPSProofs.LowCorner.active_contact	PEPSProofs.LowCorner.sectors	PEPSProofs.LowCornerContact	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	5	PEPSProofs.LowCorner.response	PEPSProofs.LowCorner.of_sectors	PEPSProofs.LowCornerReadout	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	5	PEPSProofs.FrontierFive.norm_of_exteriorDecay	PEPSProofs.LowCorner.of_sectors	PEPSProofs.FixedObservableUniformNorm	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	6	PEPSProofs.FrontierFive.torusObservables_of_exteriorDecay	PEPSProofs.FrontierFive.fullObservables_of_exteriorDecay	PEPSProofs.FixedObservableUniformTheorem	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	6	PEPSProofs.FrontierFive.torusConnectedCorrelation_ofReal	PEPSProofs.FrontierFive.fullObservables_of_exteriorDecay	PEPSProofs.FixedObservableUniformCorrelation	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	6	PEPSProofs.FrontierFive.gaussian_exterior_trace_of_projected	PEPSProofs.FrontierFive.fixedExteriorDecay_of_gaussianSectorDecay	PEPSProofs.FrontierUniformTrace	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	6	PEPSProofs.LargeBondFrontier.Regime.gaussianErrorMean_le	PEPSProofs.LargeBondFrontier.gaussianErrorMean_le	PEPSProofs.LargeBondFrontierRecursion	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	6	PEPSProofs.FrontierFive.Cut.observedErrorAt	PEPSProofs.FrontierFive.Cut.gaussianErrorMean	PEPSProofs.FrontierActualReadout	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	6	PEPSProofs.FrontierFive.Cut.contactScalarEnergy.eq_1	PEPSProofs.FrontierFive.Cut.gaussian_localSectorBounds	PEPSProofs.FrontierContactWiring	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	6	PEPSProofs.FrontierFive.Cut.observedProfileEnergy	PEPSProofs.FrontierFive.Cut.gaussian_localSectorBounds	PEPSProofs.FrontierInitialBound	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	6	PEPSProofs.FrontierFive.matrixChargeAt	PEPSProofs.FrontierFive.Cut.gaussian_localSectorBounds	PEPSProofs.FrontierCharges	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	6	PEPSProofs.FrontierFive.Cut.gaussianCut_trace_ne_zero_ae	PEPSProofs.FrontierFive.Cut.gaussian_localSectorBounds	PEPSProofs.FrontierCutPositivity	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	6	PEPSProofs.FrontierFive.Cut.localSectorBounds_of_active_contact	PEPSProofs.FrontierFive.Cut.gaussian_localSectorBounds	PEPSProofs.FrontierActualLocalBounds	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	6	PEPSProofs.FrontierFive.haar	PEPSProofs.FrontierFive.Cut.gaussian_localSectorBounds	PEPSProofs.FrontierFive	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	6	PEPSProofs.FrontierFive.Cut.integral_actual_contact_scalar_charge	PEPSProofs.FrontierFive.Cut.gaussian_localSectorBounds	PEPSProofs.FrontierContactScalar	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	6	PEPSProofs.FrontierFive.Cut.contactScalarEnergy	PEPSProofs.FrontierFive.Cut.gaussian_localSectorBounds	PEPSProofs.FrontierContactDifference	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	6	PEPSProofs.FrontierFive.Cut.fullDeletion	PEPSProofs.FrontierFive.Cut.gaussian_localSectorBounds	PEPSProofs.FrontierGraphChannel	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	6	PEPSProofs.FrontierFive.Cut.observedProfileEnergy_inactive	PEPSProofs.FrontierFive.Cut.gaussian_localSectorBounds	PEPSProofs.FrontierInitialBound	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	6	PEPSProofs.FrontierFive.Cut.observedErrorMean_nonneg	PEPSProofs.FrontierFive.Cut.gaussian_localSectorBounds	PEPSProofs.FrontierLocalReduction	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	6	PEPSProofs.FrontierFive.Cut.observedErrorMean_active_contact_of_scalar	PEPSProofs.FrontierFive.Cut.gaussian_localSectorBounds	PEPSProofs.FrontierContactWiring	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	6	PEPSProofs.UniformFrontier.projected_frontier_decay	PEPSProofs.UniformFrontier.Reference.actualFixedExteriorDecay	PEPSProofs.UniformFrontierRecursion	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	6	PEPSProofs.UniformFrontier.Reference.actualLocalBounds	PEPSProofs.UniformFrontier.Reference.actualFixedExteriorDecay	PEPSProofs.UniformFrontierActual	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	6	PEPSProofs.Circuit.NormEval	PEPSProofs.LowCorner.Guarantees.mk	PEPSProofs.CircuitNorm	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	6	PEPSProofs.LowCorner.active_bounds	PEPSProofs.LowCorner.sector_of_contact	PEPSProofs.LowCornerStepActive	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	6	_private.PEPSProofs.LowCornerStepSector.0.PEPSProofs.LowCorner.saturate	PEPSProofs.LowCorner.sector_of_contact	PEPSProofs.LowCornerStepSector	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	6	PEPSProofs.LowCorner.LocalBounds	PEPSProofs.LowCorner.sector_of_contact	PEPSProofs.LowCornerStepBounds	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	6	PEPSProofs.LowCorner.projected_frontier_decay	PEPSProofs.LowCorner.sector_of_contact	PEPSProofs.LowCornerStep	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	6	PEPSProofs.LowCorner.torus_grid	PEPSProofs.LowCorner.sector_of_contact	PEPSProofs.LowCornerGeometryTorus	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	6	PEPSProofs.LowCorner.charge	PEPSProofs.LowCorner.active_contact	PEPSProofs.LowCornerCost	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	6	PEPSProofs.ReadoutBorn.checkerboardSpectatorCut_endpoints	PEPSProofs.LowCorner.active_contact	PEPSProofs.CheckerboardSpectatorGeometry	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	6	PEPSProofs.LowCorner.SpectProfile	PEPSProofs.LowCorner.active_contact	PEPSProofs.LowCornerPurityTransport	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	6	PEPSProofs.LowCorner.deletion_bound	PEPSProofs.LowCorner.active_contact	PEPSProofs.LowCornerContact	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	6	PEPSProofs.integrable_gaussianCavityDistance	PEPSProofs.LowCorner.response	PEPSProofs.TorusGaussianPrefix	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	6	PEPSProofs.LowCorner.probe_max	PEPSProofs.LowCorner.response	PEPSProofs.LowCornerReadout	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	6	PEPSProofs.gaussianGraphCrossRatio	PEPSProofs.LowCorner.response	PEPSProofs.FiveFullReadout	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	6	PEPSProofs.FrontierFive.singleSite_le_of_exteriorDecay	PEPSProofs.LowCorner.response	PEPSProofs.FullFrontier	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	6	PEPSProofs.FrontierFive.prefixLocality_of_exteriorDecay	PEPSProofs.FrontierFive.norm_of_exteriorDecay	PEPSProofs.FixedObservableUniformNorm	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	6	PEPSProofs.thmA_regular_torus	PEPSProofs.FrontierFive.norm_of_exteriorDecay	PEPSProofs.CircuitNorm	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	7	PEPSProofs.FrontierFive.torusObservableEstimate_count	PEPSProofs.FrontierFive.torusObservables_of_exteriorDecay	PEPSProofs.FixedObservableUniformObservable	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	7	PEPSProofs.Circuit.observable	PEPSProofs.FrontierFive.torusObservables_of_exteriorDecay	PEPSProofs.CircuitObservable	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	7	PEPSProofs.FrontierFive.torusObservableEstimate_probability	PEPSProofs.FrontierFive.torusObservables_of_exteriorDecay	PEPSProofs.FixedObservableUniformObservable	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	7	PEPSProofs.FrontierFive.torusObservableEstimate	PEPSProofs.FrontierFive.torusObservables_of_exteriorDecay	PEPSProofs.FixedObservableUniformObservable	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	7	PEPSProofs.FrontierFive.projectedNorm_of_exteriorDecay	PEPSProofs.FrontierFive.torusObservables_of_exteriorDecay	PEPSProofs.FixedObservableUniformProjectedNorm	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	7	PEPSProofs.Circuit.PairEval	PEPSProofs.FrontierFive.torusObservables_of_exteriorDecay	PEPSProofs.CircuitCertificate	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	7	PEPSProofs.FrontierFive.exteriorRegisterMatrix	PEPSProofs.FrontierFive.gaussian_exterior_trace_of_projected	PEPSProofs.FrontierExteriorCoordinates	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	7	PEPSProofs.FrontierFive.Cut.numberedExteriorState	PEPSProofs.FrontierFive.gaussian_exterior_trace_of_projected	PEPSProofs.FrontierExteriorCoordinates	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	7	PEPSProofs.FrontierMatrixSectors.projectedMarginalSquared	PEPSProofs.FrontierFive.gaussian_exterior_trace_of_projected	PEPSProofs.FrontierMatrixSectors	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	7	_private.PEPSProofs.FrontierUniformTrace.0.PEPSProofs.FrontierFive.exterior_traceNorm_eq	PEPSProofs.FrontierFive.gaussian_exterior_trace_of_projected	PEPSProofs.FrontierUniformTrace	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	7	PEPSProofs.FrontierFive.uniform_mean_trace_of_sectors	PEPSProofs.FrontierFive.gaussian_exterior_trace_of_projected	PEPSProofs.FrontierUniformTrace	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	7	_private.PEPSProofs.LargeBondFrontierRecursion.0.PEPSProofs.LargeBondFrontier.Regime.gaussianLocalBounds	PEPSProofs.LargeBondFrontier.Regime.gaussianErrorMean_le	PEPSProofs.LargeBondFrontierRecursion	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	7	PEPSProofs.FrontierTracelessBasis.Upper	PEPSProofs.FrontierFive.Cut.observedErrorAt	PEPSProofs.FrontierTracelessBasis	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	7	PEPSProofs.FrontierFive.Cut.cutGram_trace_ne_zero_of_partialContraction_pos	PEPSProofs.FrontierFive.Cut.gaussianCut_trace_ne_zero_ae	PEPSProofs.FrontierCutPositivity	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	7	PEPSProofs.gaussianGraph_partialContraction_ae_pos	PEPSProofs.FrontierFive.Cut.gaussianCut_trace_ne_zero_ae	PEPSProofs.GraphGaussian	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	7	PEPSProofs.FrontierFive.Cut.observedErrorMean_initial	PEPSProofs.FrontierFive.Cut.localSectorBounds_of_active_contact	PEPSProofs.FrontierInitialObservable	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	7	PEPSProofs.FrontierFive.Cut.observedErrorMean_active_detached	PEPSProofs.FrontierFive.Cut.localSectorBounds_of_active_contact	PEPSProofs.FrontierActualLocalBounds	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	7	PEPSProofs.FrontierHaar.boundaryFactor_nonneg	PEPSProofs.FrontierFive.Cut.integral_actual_contact_scalar_charge	PEPSProofs.FrontierHaarBoundary	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	7	PEPSProofs.FrontierFive.Cut.cutHaarList_factor_le_root_spectators	PEPSProofs.FrontierFive.Cut.integral_actual_contact_scalar_charge	PEPSProofs.FrontierContactFactor	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	7	PEPSProofs.FrontierFive.Cut.contactScalarWeight_rotateSeries	PEPSProofs.FrontierFive.Cut.integral_actual_contact_scalar_charge	PEPSProofs.FrontierContactScalar	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	7	PEPSProofs.FrontierFive.Cut.weighted_observedProfileEnergy_le	PEPSProofs.FrontierFive.Cut.integral_actual_contact_scalar_charge	PEPSProofs.FrontierContactHaar	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	7	_private.PEPSProofs.FrontierContactScalar.0.PEPSProofs.FrontierFive.Cut.contactScalarWeight_le_children	PEPSProofs.FrontierFive.Cut.integral_actual_contact_scalar_charge	PEPSProofs.FrontierContactScalar	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	7	PEPSProofs.FrontierFive.Cut.instFintypeProdForallRootSelectedEdgeFinForallOtherSelectedEdge	PEPSProofs.FrontierFive.Cut.integral_actual_contact_scalar_charge	PEPSProofs.FrontierSelectedChannel	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	7	PEPSProofs.FrontierFive.Cut.selectedCoordinate_inactive_zero	PEPSProofs.FrontierFive.Cut.observedProfileEnergy_inactive	PEPSProofs.FrontierInactiveReadout	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	7	PEPSProofs.FrontierFive.Cut.contactMatrixEnergy	PEPSProofs.FrontierFive.Cut.observedErrorMean_active_contact_of_scalar	PEPSProofs.FrontierContactMatrix	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	7	PEPSProofs.FrontierFive.Cut.observedErrorAt_eq_contactCoordinates	PEPSProofs.FrontierFive.Cut.observedErrorMean_active_contact_of_scalar	PEPSProofs.FrontierContactCoordinates	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	7	PEPSProofs.FrontierFive.Cut.contactDifferenceCoordinates_ae_sub	PEPSProofs.FrontierFive.Cut.observedErrorMean_active_contact_of_scalar	PEPSProofs.FrontierContactWiring	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	7	PEPSProofs.FrontierFive.Cut.integral_actual_contact_matrix_charge	PEPSProofs.FrontierFive.Cut.observedErrorMean_active_contact_of_scalar	PEPSProofs.FrontierContactMatrix	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	7	PEPSProofs.FrontierFive.Cut.measurable_contactScalarCoordinates	PEPSProofs.FrontierFive.Cut.observedErrorMean_active_contact_of_scalar	PEPSProofs.FrontierContactWiring	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	7	PEPSProofs.FrontierFive.Cut.integral_coordinate_sub_energy_le	PEPSProofs.FrontierFive.Cut.observedErrorMean_active_contact_of_scalar	PEPSProofs.FrontierContactDifference	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	7	_private.PEPSProofs.UniformFrontierRecursion.0.PEPSProofs.UniformFrontier.Reference.contact_step	PEPSProofs.UniformFrontier.projected_frontier_decay	PEPSProofs.UniformFrontierRecursion	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	7	PEPSProofs.FrontierFive.Cut.selected_card_eq_spectator_add_root	PEPSProofs.UniformFrontier.projected_frontier_decay	PEPSProofs.UniformFrontierGeometry	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	7	PEPSProofs.UniformFrontier.haar_nonneg	PEPSProofs.UniformFrontier.Reference.actualLocalBounds	PEPSProofs.UniformFrontierCharges	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	7	PEPSProofs.FrontierFive.Cut.gaussianErrorMean_active_detached_at	PEPSProofs.UniformFrontier.Reference.actualLocalBounds	PEPSProofs.FrontierDetachedHaar	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	7	PEPSProofs.FrontierFive.Cut.gaussianErrorMean_initial_reference	PEPSProofs.UniformFrontier.Reference.actualLocalBounds	PEPSProofs.FrontierUniformInitial	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	7	PEPSProofs.torusPrefixArithmetic	PEPSProofs.Circuit.NormEval	PEPSProofs.TorusPrefixTheorem	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	7	PEPSProofs.LowCorner.matrixCoeff	PEPSProofs.LowCorner.active_bounds	PEPSProofs.LowCornerTableTypes	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	7	PEPSProofs.LowCorner.Grid	PEPSProofs.LowCorner.active_bounds	PEPSProofs.LowCornerGeometry	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	7	PEPSProofs.LowCorner.active_branch_nonneg	PEPSProofs.LowCorner.active_bounds	PEPSProofs.LowCornerStepActive	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	7	PEPSProofs.LowCorner.coeff_nonneg	PEPSProofs.LowCorner.active_bounds	PEPSProofs.LowCornerTableLemmas	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	7	PEPSProofs.LowCorner.local_bounds	PEPSProofs.LowCorner.active_bounds	PEPSProofs.LowCornerStepWeights	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	7	PEPSProofs.LowCorner.inactive_mean_eq	_private.PEPSProofs.LowCornerStepSector.0.PEPSProofs.LowCorner.saturate	PEPSProofs.LowCornerStepInactive	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	7	PEPSProofs.LowCorner.projected_weight_decay	PEPSProofs.LowCorner.projected_frontier_decay	PEPSProofs.LowCornerStep	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	7	PEPSProofs.LowCorner.conditional_bound	PEPSProofs.LowCorner.deletion_bound	PEPSProofs.LowCornerContact	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	7	PEPSProofs.LowCorner.profileExpense_bound	PEPSProofs.LowCorner.deletion_bound	PEPSProofs.LowCornerContact	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	7	PEPSProofs.LowCorner.error_resampling	PEPSProofs.LowCorner.deletion_bound	PEPSProofs.LowCornerResample	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	7	_private.PEPSProofs.TorusGaussianPrefix.0.PEPSProofs.traceNorm_sub_le_two	PEPSProofs.integrable_gaussianCavityDistance	PEPSProofs.TorusGaussianPrefix	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	7	PEPSProofs.log_cross_ratio	PEPSProofs.LowCorner.probe_max	PEPSProofs.Cavity	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	7	PEPSProofs.torusMultiBall	PEPSProofs.FrontierFive.prefixLocality_of_exteriorDecay	PEPSProofs.TorusMultiBall	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	7	PEPSProofs.rowMajorPrefix	PEPSProofs.FrontierFive.prefixLocality_of_exteriorDecay	PEPSProofs.TorusPrefixGeometry	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	7	PEPSProofs.TorusArithmetic.torusActivityCount	PEPSProofs.thmA_regular_torus	PEPSProofs.TorusPrefixCost	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	7	PEPSProofs.torusFullWeight_eq_graphSquaredNorm	PEPSProofs.thmA_regular_torus	PEPSProofs.TorusPrefixEstimator	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	7	PEPSProofs.Circuit.normEval	PEPSProofs.thmA_regular_torus	PEPSProofs.CircuitNorm	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	7	PEPSProofs.run_torusPrefixArithmetic	PEPSProofs.thmA_regular_torus	PEPSProofs.TorusPrefixTheorem	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	8	PEPSProofs.TorusArithmetic.fixedClusterBornCount	PEPSProofs.FrontierFive.torusObservableEstimate_count	PEPSProofs.TorusMultiBallCost	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	8	_private.PEPSProofs.CircuitObservable.0.PEPSProofs.Circuit.observableOfEntries	PEPSProofs.Circuit.observable	PEPSProofs.CircuitObservable	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	8	PEPSProofs.FrontierFive.torusProjectorEstimate_probability_of_exteriorDecay	PEPSProofs.FrontierFive.torusObservableEstimate_probability	PEPSProofs.FiveFullProjector	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	8	PEPSProofs.TorusArithmetic.dot	PEPSProofs.FrontierFive.torusObservableEstimate	PEPSProofs.TorusArithmeticCost	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	8	PEPSProofs.Circuit.projectorEval	PEPSProofs.FrontierFive.projectedNorm_of_exteriorDecay	PEPSProofs.CircuitPair	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	8	PEPSProofs.FrontierFive.Cut.numberedExteriorIndex	PEPSProofs.FrontierFive.Cut.numberedExteriorState	PEPSProofs.FrontierExteriorCoordinates	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	8	_private.PEPSProofs.FrontierUniformTrace.0.PEPSProofs.FrontierFive.exteriorLabels	_private.PEPSProofs.FrontierUniformTrace.0.PEPSProofs.FrontierFive.exterior_traceNorm_eq	PEPSProofs.FrontierUniformTrace	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	8	PEPSProofs.integral_traceNorm_le_sqrt_second_moment	PEPSProofs.FrontierFive.uniform_mean_trace_of_sectors	PEPSProofs.FrontierReadout	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	8	PEPSProofs.FrontierFive.Cut.gaussianErrorMean_common_active_contact_at	_private.PEPSProofs.LargeBondFrontierRecursion.0.PEPSProofs.LargeBondFrontier.Regime.gaussianLocalBounds	PEPSProofs.FrontierContactUniform	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	8	PEPSProofs.FrontierFive.Cut.cutGram_glue	PEPSProofs.FrontierFive.Cut.cutGram_trace_ne_zero_of_partialContraction_pos	PEPSProofs.FrontierGraphDeletion	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	8	PEPSProofs.gaussianGraphSplit	PEPSProofs.gaussianGraph_partialContraction_ae_pos	PEPSProofs.GraphGaussian	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	8	PEPSProofs.gaussianGraph_readout_split_fresh	PEPSProofs.gaussianGraph_partialContraction_ae_pos	PEPSProofs.GraphGaussian	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	8	PEPSProofs.FrontierFive.Cut.observedProfileEnergy_le_of_boundary_identity	PEPSProofs.FrontierFive.Cut.observedErrorMean_initial	PEPSProofs.FrontierInitialIndex	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	8	PEPSProofs.FrontierFive.Cut.observedErrorMean_detached_eq	PEPSProofs.FrontierFive.Cut.observedErrorMean_active_detached	PEPSProofs.FrontierDetachedEnergy	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	8	PEPSProofs.FrontierFive.Cut.AugmentedSite	PEPSProofs.FrontierFive.Cut.cutHaarList_factor_le_root_spectators	PEPSProofs.FrontierAugmentedCut	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	8	PEPSProofs.FrontierFive.Cut.EndpointOperations	PEPSProofs.FrontierFive.Cut.contactScalarWeight_rotateSeries	PEPSProofs.FrontierHaarGraphProduct	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	8	PEPSProofs.FrontierFive.Cut.rotateGraphSeries	PEPSProofs.FrontierFive.Cut.contactScalarWeight_rotateSeries	PEPSProofs.FrontierHaarGraphProduct	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	8	_private.PEPSProofs.FrontierContactScalar.0.PEPSProofs.FrontierFive.Cut.contactOutputTrace_rotateSeries	PEPSProofs.FrontierFive.Cut.contactScalarWeight_rotateSeries	PEPSProofs.FrontierContactScalar	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	8	PEPSProofs.FrontierFive.Cut.instDecidableEqFreshEdge	_private.PEPSProofs.FrontierContactScalar.0.PEPSProofs.FrontierFive.Cut.contactScalarWeight_le_children	PEPSProofs.FrontierContactScalarMass	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	8	PEPSProofs.FrontierFive.Cut.integral_contactScalarWeight_le	_private.PEPSProofs.FrontierContactScalar.0.PEPSProofs.FrontierFive.Cut.contactScalarWeight_le_children	PEPSProofs.FrontierContactScalarConditional	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	8	PEPSProofs.FrontierFive.Cut.rootSelectedNumberingAt	PEPSProofs.FrontierFive.Cut.contactMatrixEnergy	PEPSProofs.FrontierRootNumbering	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	8	PEPSProofs.FrontierFive.Cut.normalizedCoordinate_sub	PEPSProofs.FrontierFive.Cut.contactDifferenceCoordinates_ae_sub	PEPSProofs.FrontierContactDifference	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	8	PEPSProofs.FrontierFive.Cut.integral_actual_contact_matrix_charge_at	PEPSProofs.FrontierFive.Cut.integral_actual_contact_matrix_charge	PEPSProofs.FrontierContactMatrix	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	8	PEPSProofs.FrontierFive.Cut.measurable_gaussianSelectedState	PEPSProofs.FrontierFive.Cut.measurable_contactScalarCoordinates	PEPSProofs.FrontierCutLaw	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	8	PEPSProofs.integral_sq_norm_from_two_terms	PEPSProofs.FrontierFive.Cut.integral_coordinate_sub_energy_le	PEPSProofs.FrontierEnergyIntegral	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	8	PEPSProofs.UniformFrontier.Reference.spectatorHaar_product_le	_private.PEPSProofs.UniformFrontierRecursion.0.PEPSProofs.UniformFrontier.Reference.contact_step	PEPSProofs.UniformFrontierGeometry	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	8	PEPSProofs.FrontierFive.Cut.gaussianDetachedRootEnergy_integral_le_at	PEPSProofs.FrontierFive.Cut.gaussianErrorMean_active_detached_at	PEPSProofs.FrontierDetachedHaar	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	8	_private.PEPSProofs.TorusPrefixTheorem.0.PEPSProofs.torusLocalRatioArithmetic	PEPSProofs.torusPrefixArithmetic	PEPSProofs.TorusPrefixTheorem	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	8	PEPSProofs.LowCorner.fresh_mass_nonneg	PEPSProofs.LowCorner.active_branch_nonneg	PEPSProofs.LowCornerStepPrice	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	8	PEPSProofs.LowCorner.distance_induction	PEPSProofs.LowCorner.projected_weight_decay	PEPSProofs.LowCornerStep	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	8	PEPSProofs.LowCorner.trial_integral	PEPSProofs.LowCorner.conditional_bound	PEPSProofs.LowCornerGraph	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	8	PEPSProofs.LowCorner.expense	PEPSProofs.LowCorner.conditional_bound	PEPSProofs.LowCornerDerivative	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	8	PEPSProofs.LowCorner.trial	PEPSProofs.LowCorner.conditional_bound	PEPSProofs.LowCornerGraph	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	8	PEPSProofs.ReadoutBorn.instMeasurableSpaceCheckerboardMixedSpectatorUnitary	PEPSProofs.LowCorner.conditional_bound	PEPSProofs.CheckerboardSpectatorMixedHaar	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	8	PEPSProofs.LowCorner.lifted_density	PEPSProofs.LowCorner.conditional_bound	PEPSProofs.LowCornerGraph	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	8	PEPSProofs.LowCorner.row_size_eq	PEPSProofs.LowCorner.conditional_bound	PEPSProofs.LowCornerFactors	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	8	PEPSProofs.LowCorner.reading	PEPSProofs.LowCorner.conditional_bound	PEPSProofs.LowCornerRoot	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	8	PEPSProofs.LowCorner.reading_price	PEPSProofs.LowCorner.conditional_bound	PEPSProofs.LowCornerDerivative	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	8	PEPSProofs.LowCorner.Joint	PEPSProofs.LowCorner.conditional_bound	PEPSProofs.LowCornerMixedHaar	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	8	PEPSProofs.LowCorner.liftedInput	PEPSProofs.LowCorner.conditional_bound	PEPSProofs.LowCornerGraph	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	8	PEPSProofs.ReadoutBorn.checkerboardMixedHaarList	PEPSProofs.LowCorner.conditional_bound	PEPSProofs.CheckerboardMixedSpectatorNumbering	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	8	PEPSProofs.ReadoutBorn.checkerboardMixedSpectatorUnitary	PEPSProofs.LowCorner.conditional_bound	PEPSProofs.CheckerboardSpectatorMixedRotation	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	8	PEPSProofs.LowCorner.charge_weighted	PEPSProofs.LowCorner.profileExpense_bound	PEPSProofs.LowCornerPurityCharge	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	8	PEPSProofs.LowCorner.spectator_factor	PEPSProofs.LowCorner.profileExpense_bound	PEPSProofs.LowCornerFactors	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	8	PEPSProofs.LowCorner.trial_measurable	PEPSProofs.LowCorner.error_resampling	PEPSProofs.LowCornerGraph	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	8	PEPSProofs.LowCorner.trial_preserving	PEPSProofs.LowCorner.error_resampling	PEPSProofs.LowCornerResample	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	8	PEPSProofs.ReadoutBorn.cbSigned_nested_average	PEPSProofs.LowCorner.error_resampling	PEPSProofs.CheckerboardSignedFubini	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	8	_private.PEPSProofs.TorusGaussianPrefix.0.PEPSProofs.traceNorm_eq_one_of_density	_private.PEPSProofs.TorusGaussianPrefix.0.PEPSProofs.traceNorm_sub_le_two	PEPSProofs.TorusGaussianPrefix	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	8	PEPSProofs.graphSquaredNorm_eq_partialContraction	PEPSProofs.torusFullWeight_eq_graphSquaredNorm	PEPSProofs.GraphPartial	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	8	PEPSProofs.Circuit.prefixCircuit	PEPSProofs.Circuit.normEval	PEPSProofs.CircuitNorm	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	8	PEPSProofs.TorusArithmetic.run_torusEstimateArithmetic	PEPSProofs.run_torusPrefixArithmetic	PEPSProofs.TorusPrefixCost	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	9	PEPSProofs.Circuit.projector	_private.PEPSProofs.CircuitObservable.0.PEPSProofs.Circuit.observableOfEntries	PEPSProofs.CircuitProjector	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	9	PEPSProofs.FrontierFive.gaussianFixedReadout_ratio_probability_of_exteriorDecay	PEPSProofs.FrontierFive.torusProjectorEstimate_probability_of_exteriorDecay	PEPSProofs.FixedObservableUniform	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	9	PEPSProofs.FrontierParseval.registerLabels	PEPSProofs.FrontierFive.Cut.numberedExteriorIndex	PEPSProofs.FrontierParseval	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	9	PEPSProofs.FrontierFive.exteriorCut_isSelected	_private.PEPSProofs.FrontierUniformTrace.0.PEPSProofs.FrontierFive.exteriorLabels	PEPSProofs.FrontierExteriorFull	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	9	PEPSProofs.splitFreshVertex	PEPSProofs.gaussianGraphSplit	PEPSProofs.FreshSiteIntegral	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	9	PEPSProofs.gaussianGraph_readout_eq_cavityTrace	PEPSProofs.gaussianGraph_readout_split_fresh	PEPSProofs.GraphGaussian	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	9	PEPSProofs.FrontierHaar.boundaryIdentity	PEPSProofs.FrontierFive.Cut.observedProfileEnergy_le_of_boundary_identity	PEPSProofs.FrontierBoundaryBasis	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	9	PEPSProofs.FrontierFive.Cut.EndpointRows	PEPSProofs.FrontierFive.Cut.EndpointOperations	PEPSProofs.FrontierEndpointGaussian	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	9	PEPSProofs.FrontierFive.Cut.rotateGraphSeries._f	PEPSProofs.FrontierFive.Cut.rotateGraphSeries	PEPSProofs.FrontierHaarGraphProduct	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	9	PEPSProofs.FrontierFive.Cut.contactOutput_trace_eq_cutGram_div	_private.PEPSProofs.FrontierContactScalar.0.PEPSProofs.FrontierFive.Cut.contactOutputTrace_rotateSeries	PEPSProofs.FrontierContactTrace	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	9	PEPSProofs.FrontierFive.Cut.cutTraces_rotateSeries	_private.PEPSProofs.FrontierContactScalar.0.PEPSProofs.FrontierFive.Cut.contactOutputTrace_rotateSeries	PEPSProofs.FrontierContactTrace	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	9	PEPSProofs.deletionNormalize	PEPSProofs.FrontierFive.Cut.normalizedCoordinate_sub	PEPSProofs.GaussianDeletion	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	9	PEPSProofs.FrontierFive.Cut.gaussianBathRows	PEPSProofs.FrontierFive.Cut.integral_actual_contact_matrix_charge_at	PEPSProofs.FrontierContactMatrix	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	9	PEPSProofs.UniformFrontier.Reference.spectatorProduct_le_bound	PEPSProofs.UniformFrontier.Reference.spectatorHaar_product_le	PEPSProofs.UniformFrontierEnvelope	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	9	PEPSProofs.FrontierFive.Cut.freshEdge_isEmpty_of_freshNeighbors_empty	PEPSProofs.FrontierFive.Cut.gaussianDetachedRootEnergy_integral_le_at	PEPSProofs.FrontierDetached	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	9	PEPSProofs.FrontierHaar.integral_detachedGaussianOutput_energy_le_at	PEPSProofs.FrontierFive.Cut.gaussianDetachedRootEnergy_integral_le_at	PEPSProofs.FrontierDetachedHaar	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	9	_private.PEPSProofs.TorusPrefixTheorem.0.PEPSProofs.guardedArithmetic	_private.PEPSProofs.TorusPrefixTheorem.0.PEPSProofs.torusLocalRatioArithmetic	PEPSProofs.TorusPrefixTheorem	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	9	PEPSProofs.LowCorner.checkGrade_eq	PEPSProofs.LowCorner.distance_induction	PEPSProofs.LowCornerTableCheck	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	9	PEPSProofs.LowCorner.trial_eq	PEPSProofs.LowCorner.trial_integral	PEPSProofs.LowCornerGraph	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	9	PEPSProofs.LowCorner.numberTrial	PEPSProofs.LowCorner.trial_integral	PEPSProofs.LowCornerGraph	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	9	PEPSProofs.LowCorner.energy	PEPSProofs.LowCorner.expense	PEPSProofs.LowCornerSquares	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	9	PEPSProofs.LowCorner.excess	PEPSProofs.LowCorner.expense	PEPSProofs.LowCornerChord	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	9	PEPSProofs.FrontierHaar.bathLift	PEPSProofs.LowCorner.trial	PEPSProofs.FrontierHaar	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	9	PEPSProofs.ReadoutBorn.cbSigned_graph_density	PEPSProofs.LowCorner.lifted_density	PEPSProofs.CheckerboardSignedGraphNumerator	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	9	PEPSProofs.ReadoutBorn.bornDefectRows	PEPSProofs.LowCorner.lifted_density	PEPSProofs.BornTiltSymmetry	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	9	PEPSProofs.ReadoutBorn.emptySpectatorHistory	PEPSProofs.LowCorner.lifted_density	PEPSProofs.CheckerboardReferenceLift	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	9	PEPSProofs.LowCorner.centered	PEPSProofs.LowCorner.reading_price	PEPSProofs.LowCornerRoot	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	9	PEPSProofs.LowCorner.centered_bound	PEPSProofs.LowCorner.reading_price	PEPSProofs.LowCornerDerivative	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	9	PEPSProofs.LowCorner.reading_bound	PEPSProofs.LowCorner.reading_price	PEPSProofs.LowCornerRoot	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	9	PEPSProofs.ReadoutBorn.checkerboardNumberedMixedBornMarginal	PEPSProofs.LowCorner.liftedInput	PEPSProofs.CheckerboardMixedSpectatorReadout	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	9	_private.PEPSProofs.FrontierSpectatorRotation.0.PEPSProofs.FrontierFive.Cut.instDecidableEqEndpointRows	PEPSProofs.ReadoutBorn.checkerboardMixedSpectatorUnitary	PEPSProofs.FrontierSpectatorRotation	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	9	PEPSProofs.LowCorner.numberedState	PEPSProofs.LowCorner.charge_weighted	PEPSProofs.LowCornerPurityCost	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	9	PEPSProofs.LowCorner.spectatorEnergy_nonneg	PEPSProofs.LowCorner.charge_weighted	PEPSProofs.LowCornerMixedHaar	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	9	PEPSProofs.LowCorner.scalar_weighted	PEPSProofs.LowCorner.charge_weighted	PEPSProofs.LowCornerPurityCost	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	9	PEPSProofs.LowCorner.spectator_weighted	PEPSProofs.LowCorner.charge_weighted	PEPSProofs.LowCornerPurityCost	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	9	PEPSProofs.ReadoutBorn.checkerboardMixedHaarList.eq_1	PEPSProofs.LowCorner.spectator_factor	PEPSProofs.CheckerboardSignedSpectator	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	9	PEPSProofs.ReadoutBorn.checkerboardMixedHaarEndpointAt.eq_1	PEPSProofs.LowCorner.spectator_factor	PEPSProofs.CheckerboardScaledHaar	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	9	PEPSProofs.ReadoutBorn.checkerboardSharpHaarEndpointAt	PEPSProofs.LowCorner.spectator_factor	PEPSProofs.CheckerboardSharpSpectatorProduct	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	9	PEPSProofs.LowCorner.trialRows_measurable	PEPSProofs.LowCorner.trial_measurable	PEPSProofs.LowCornerGraph	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	9	_private.PEPSProofs.CheckerboardMixedSpectatorActualWickBound.0.PEPSProofs.ReadoutBorn.Spectator	PEPSProofs.LowCorner.trial_preserving	PEPSProofs.CheckerboardMixedSpectatorActualWickBound	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	9	PEPSProofs.ReadoutBorn.checkerboardMixedRotatedReferenceMarginal	PEPSProofs.LowCorner.trial_preserving	PEPSProofs.CheckerboardReferenceLift	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	9	PEPSProofs.ReadoutBorn.cbWardReplace	PEPSProofs.LowCorner.trial_preserving	PEPSProofs.CheckerboardWardResample	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	9	PEPSProofs.LowCorner.observedErrorAt_eq_parentRows	PEPSProofs.LowCorner.trial_preserving	PEPSProofs.LowCornerStepParent	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	9	PEPSProofs.ReadoutBorn.checkerboardChildMarginal	PEPSProofs.LowCorner.trial_preserving	PEPSProofs.CheckerboardDeletionRectangular	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	9	PEPSProofs.LowCorner.empty_transport	PEPSProofs.LowCorner.trial_preserving	PEPSProofs.LowCornerPurityTransport	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	9	PEPSProofs.traceNorm_eq_sum_abs_eigenvalues	_private.PEPSProofs.TorusGaussianPrefix.0.PEPSProofs.traceNorm_eq_one_of_density	PEPSProofs.LogProbeTrace	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	9	PEPSProofs.bornWeight	PEPSProofs.graphSquaredNorm_eq_partialContraction	PEPSProofs.TensorBridge	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	9	PEPSProofs.Circuit.activity	PEPSProofs.Circuit.prefixCircuit	PEPSProofs.CircuitActivity	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	9	PEPSProofs.TorusArithmetic.run_torusActivityContraction	PEPSProofs.TorusArithmetic.run_torusEstimateArithmetic	PEPSProofs.TorusPrefixCost	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	10	PEPSProofs.Circuit.multiBall	PEPSProofs.Circuit.projector	PEPSProofs.CircuitProjector	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	10	PEPSProofs.fixedSupportRatio_at_radius	PEPSProofs.FrontierFive.gaussianFixedReadout_ratio_probability_of_exteriorDecay	PEPSProofs.FixedObservableRadius	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	10	PEPSProofs.FrontierFive.gaussianCutFillReadout_restore_log_of_exteriorDecay	PEPSProofs.FrontierFive.gaussianFixedReadout_ratio_probability_of_exteriorDecay	PEPSProofs.FixedObservableUniform	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	10	PEPSProofs.FrontierFive.Cut.gaussianCutFillReadout_inverse_half	PEPSProofs.FrontierFive.gaussianFixedReadout_ratio_probability_of_exteriorDecay	PEPSProofs.ProjectedFillLaw	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	10	_private.PEPSProofs.GraphGaussian.0.PEPSProofs.gaussianGraphRows_gram_reindex	PEPSProofs.gaussianGraph_readout_eq_cavityTrace	PEPSProofs.GraphGaussian	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	10	PEPSProofs.FrontierFive.Cut.rotateGraphEndpoint	PEPSProofs.FrontierFive.Cut.rotateGraphSeries._f	PEPSProofs.FrontierEndpointRotationLaw	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	10	PEPSProofs.FrontierFive.Cut.rotatedEndpointRows	PEPSProofs.FrontierFive.Cut.cutTraces_rotateSeries	PEPSProofs.FrontierAugmentedRotation	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	10	PEPSProofs.deletionGaussianRows	PEPSProofs.FrontierFive.Cut.gaussianBathRows	PEPSProofs.GaussianDeletionScalar	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	10	PEPSProofs.FrontierHaar.Endpoint.ofBasis.eq_1	PEPSProofs.FrontierHaar.integral_detachedGaussianOutput_energy_le_at	PEPSProofs.CheckerboardStartingEndpoint	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	10	PEPSProofs.guardedTorusSupportIso	_private.PEPSProofs.TorusPrefixTheorem.0.PEPSProofs.guardedArithmetic	PEPSProofs.TorusGuardBox	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	10	PEPSProofs.SupportIncidenceIso.transportRows	_private.PEPSProofs.TorusPrefixTheorem.0.PEPSProofs.guardedArithmetic	PEPSProofs.GraphSupport	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	10	PEPSProofs.ReadoutBorn.checkerboardRootHaarReadout	PEPSProofs.LowCorner.trial_eq	PEPSProofs.CheckerboardRootHaarSigned	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	10	PEPSProofs.ReadoutBorn.checkerboardMixedWickDirection	PEPSProofs.LowCorner.trial_eq	PEPSProofs.CheckerboardMixedSpectatorWickRotation	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	10	PEPSProofs.LowCorner.trialRows_eq	PEPSProofs.LowCorner.trial_eq	PEPSProofs.LowCornerGraph	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	10	PEPSProofs.ReadoutBorn.checkerboardBoundarySampleInv	PEPSProofs.LowCorner.numberTrial	PEPSProofs.CheckerboardMixedSpectatorProbe	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	10	PEPSProofs.deletionRowOutput	PEPSProofs.LowCorner.centered	PEPSProofs.GaussianDeletionMatrix	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	10	PEPSProofs.LowCorner.discrepancy	PEPSProofs.LowCorner.centered	PEPSProofs.LowCornerProjection	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	10	PEPSProofs.LowCorner.centered_ae	PEPSProofs.LowCorner.centered_bound	PEPSProofs.LowCornerDerivative	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	10	PEPSProofs.LowCorner.endpoint_bound	PEPSProofs.LowCorner.centered_bound	PEPSProofs.LowCornerDerivative	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	10	PEPSProofs.ReadoutBorn.cbSigned_measurable_trace	PEPSProofs.LowCorner.centered_bound	PEPSProofs.CheckerboardSignedSpectralPrice	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	10	PEPSProofs.LowCorner.row_bounds	PEPSProofs.LowCorner.centered_bound	PEPSProofs.LowCornerRows	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	10	PEPSProofs.LowCorner.root_mean	PEPSProofs.LowCorner.reading_bound	PEPSProofs.LowCornerRoot	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	10	PEPSProofs.ReadoutBorn.checkerboardSpectatorCoefficient	PEPSProofs.LowCorner.spectatorEnergy_nonneg	PEPSProofs.CheckerboardSpectatorBound	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	10	PEPSProofs.LowCorner.inputDensity	PEPSProofs.LowCorner.scalar_weighted	PEPSProofs.LowCornerPurityChild	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	10	_private.PEPSProofs.CheckerboardGraphSignedTilt.0.PEPSProofs.ReadoutBorn.RootInput	PEPSProofs.LowCorner.scalar_weighted	PEPSProofs.CheckerboardGraphSignedTilt	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	10	PEPSProofs.LowCorner.branch_weighted	PEPSProofs.LowCorner.scalar_weighted	PEPSProofs.LowCornerPurityBranch	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	10	PEPSProofs.LowCorner.spectator_identity	PEPSProofs.LowCorner.spectator_weighted	PEPSProofs.LowCornerPurityCost	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	10	PEPSProofs.LowCorner.measurable_mixed_born	PEPSProofs.LowCorner.trialRows_measurable	PEPSProofs.LowCornerPurityNative	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	10	_private.PEPSProofs.CheckerboardRootHaarSpectatorTrace.0.PEPSProofs.ReadoutBorn.MixedParameter	PEPSProofs.ReadoutBorn.checkerboardMixedRotatedReferenceMarginal	PEPSProofs.CheckerboardRootHaarSpectatorTrace	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	10	PEPSProofs.LowCorner.coordinate_eq_parentRows	PEPSProofs.LowCorner.observedErrorAt_eq_parentRows	PEPSProofs.LowCornerStepParent	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	10	PEPSProofs.LowCorner.observedErrorAt_comm	PEPSProofs.LowCorner.observedErrorAt_eq_parentRows	PEPSProofs.LowCornerStepMass	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	10	PEPSProofs.LowCorner.mixed_transport	PEPSProofs.LowCorner.empty_transport	PEPSProofs.LowCornerPurityTransport	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	10	PEPSProofs.Circuit.periodic	PEPSProofs.Circuit.activity	PEPSProofs.CircuitTransfer	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	10	PEPSProofs.TorusSlice	PEPSProofs.Circuit.activity	PEPSProofs.TorusRowTransfer	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	10	PEPSProofs.squareTorus_edge_card	PEPSProofs.TorusArithmetic.run_torusActivityContraction	PEPSProofs.TorusContraction	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	11	PEPSProofs.Circuit.transport	PEPSProofs.Circuit.multiBall	PEPSProofs.CircuitTransport	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	11	PEPSProofs.normalized_readout_ratio_probability	PEPSProofs.fixedSupportRatio_at_radius	PEPSProofs.ProjectedLogReadout	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	11	PEPSProofs.FrontierFive.Cut.gaussianCutFillReadout_log_bound	PEPSProofs.FrontierFive.gaussianCutFillReadout_restore_log_of_exteriorDecay	PEPSProofs.FixedObservableGaussian	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	11	PEPSProofs.FrontierFive.Cut.projectedGaussianPartialContraction_ae_pos	PEPSProofs.FrontierFive.Cut.gaussianCutFillReadout_inverse_half	PEPSProofs.ProjectedFillLaw	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	11	PEPSProofs.gaussianSiteEntry	_private.PEPSProofs.GraphGaussian.0.PEPSProofs.gaussianGraphRows_gram_reindex	PEPSProofs.GaussianSite	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	11	PEPSProofs.ReadoutBorn.CheckerboardOldSpectator	PEPSProofs.ReadoutBorn.checkerboardMixedWickDirection	PEPSProofs.CheckerboardMixedSpectatorProductTransport	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	11	PEPSProofs.ReadoutBorn.checkerboardMixedRotatedBorn_readRight_eq_coefficient	PEPSProofs.LowCorner.trialRows_eq	PEPSProofs.CheckerboardMixedSpectatorWickRotation	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	11	PEPSProofs.ReadoutBorn.checkerboardMixedRotatedBorn_freshMarginal_eq	PEPSProofs.LowCorner.trialRows_eq	PEPSProofs.CheckerboardMixedSpectatorFreshMarginal	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	11	PEPSProofs.LowCorner.positive_read	PEPSProofs.LowCorner.centered_ae	PEPSProofs.LowCornerDerivative	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	11	PEPSProofs.ReadoutBorn.cbCurveRead	PEPSProofs.LowCorner.centered_ae	PEPSProofs.CheckerboardCurveLaplace	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	11	PEPSProofs.LowCorner.RowBounds	PEPSProofs.LowCorner.endpoint_bound	PEPSProofs.LowCornerRowsSpec	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	11	PEPSProofs.LowCorner.mixed_haar_inverse	PEPSProofs.LowCorner.endpoint_bound	PEPSProofs.LowCornerMixed	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	11	PEPSProofs.LowCorner.second_average	PEPSProofs.LowCorner.endpoint_bound	PEPSProofs.LowCornerSquares	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	11	PEPSProofs.LowCorner.signed_average	PEPSProofs.LowCorner.endpoint_bound	PEPSProofs.LowCornerSquares	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	11	PEPSProofs.LowCorner.inverse_bound	PEPSProofs.LowCorner.row_bounds	PEPSProofs.LowCornerRows	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	11	PEPSProofs.LowCorner.matrix_bound	PEPSProofs.LowCorner.row_bounds	PEPSProofs.LowCornerRows	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	11	PEPSProofs.LowCorner.projected_sub	PEPSProofs.LowCorner.root_mean	PEPSProofs.LowCornerEndpoint	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	11	_private.PEPSProofs.LowCornerPurityBranch.0.PEPSProofs.LowCorner.single_weighted	PEPSProofs.LowCorner.branch_weighted	PEPSProofs.LowCornerPurityBranch	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	11	PEPSProofs.LowCorner.measurable_inputPurity	PEPSProofs.LowCorner.spectator_identity	PEPSProofs.LowCornerPurityGaussian	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	11	PEPSProofs.ReadoutBorn.checkerboardBath_trace_eq_rowOutput	PEPSProofs.LowCorner.coordinate_eq_parentRows	PEPSProofs.CheckerboardSignedCavityBridge	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	11	PEPSProofs.ReadoutBorn.partialContraction_ratio_eq_cutGram_trace_ratio	PEPSProofs.LowCorner.mixed_transport	PEPSProofs.CheckerboardDeletionIdentity	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	12	PEPSProofs.FrontierFive.Cut.projectedGaussianInsertion_conditional	PEPSProofs.FrontierFive.Cut.projectedGaussianPartialContraction_ae_pos	PEPSProofs.ProjectedFillLaw	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	12	PEPSProofs.ReadoutBorn.checkerboardSpectatorCoefficient_trace_pairing	PEPSProofs.ReadoutBorn.checkerboardMixedRotatedBorn_readRight_eq_coefficient	PEPSProofs.CheckerboardMixedSpectatorWickTransport	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	12	PEPSProofs.ReadoutBorn.cbCurve_read_pos	PEPSProofs.LowCorner.positive_read	PEPSProofs.CheckerboardCurveLaplace	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	12	PEPSProofs.LowCorner.MixedSpectrum	PEPSProofs.LowCorner.mixed_haar_inverse	PEPSProofs.LowCornerMixedRadial	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	12	PEPSProofs.ReadoutBorn.checkerboardSignedSpectatorBasisInput	PEPSProofs.LowCorner.mixed_haar_inverse	PEPSProofs.CheckerboardSignedRayTransport	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	12	PEPSProofs.ReadoutBorn.cbWardConjugate	PEPSProofs.LowCorner.mixed_haar_inverse	PEPSProofs.CheckerboardWardSlice	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	12	PEPSProofs.ReadoutBorn.cbCurve_eigenbasis	PEPSProofs.LowCorner.mixed_haar_inverse	PEPSProofs.CheckerboardCurveGaussian	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	12	PEPSProofs.ReadoutBorn.cbCurve_conjugate	PEPSProofs.LowCorner.mixed_haar_inverse	PEPSProofs.CheckerboardCurveTransport	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	12	PEPSProofs.LowCorner.MixedSpectrum.read	PEPSProofs.LowCorner.mixed_haar_inverse	PEPSProofs.LowCornerMixedInverse	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	12	PEPSProofs.LowCorner.MixedSpectrum.spectral_inverse	PEPSProofs.LowCorner.mixed_haar_inverse	PEPSProofs.LowCornerMixedInverse	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	12	PEPSProofs.LowCorner.mixed_second_bound	PEPSProofs.LowCorner.second_average	PEPSProofs.LowCornerMixedSecond	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	12	PEPSProofs.LowCorner.numerator_measurable	PEPSProofs.LowCorner.signed_average	PEPSProofs.LowCornerProjection	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	12	_private.PEPSProofs.LowCornerRows.0.PEPSProofs.LowCorner.row_spectral_data	PEPSProofs.LowCorner.inverse_bound	PEPSProofs.LowCornerRows	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	12	_private.PEPSProofs.LowCornerRows.0.PEPSProofs.LowCorner.row_inverse	PEPSProofs.LowCorner.inverse_bound	PEPSProofs.LowCornerRows	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	12	PEPSProofs.ReadoutBorn.checkerboardGaussianRayReadout	PEPSProofs.LowCorner.inverse_bound	PEPSProofs.CheckerboardLaplaceConditional	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	12	_private.PEPSProofs.LowCornerRows.0.PEPSProofs.LowCorner.row_test	PEPSProofs.LowCorner.matrix_bound	PEPSProofs.LowCornerRows	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	12	PEPSProofs.LowCorner.gaussian_weighted	_private.PEPSProofs.LowCornerPurityBranch.0.PEPSProofs.LowCorner.single_weighted	PEPSProofs.LowCornerPurityGaussian	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	12	PEPSProofs.LowCorner.gain	_private.PEPSProofs.LowCornerPurityBranch.0.PEPSProofs.LowCorner.single_weighted	PEPSProofs.LowCornerPurityIteration	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	12	PEPSProofs.ReadoutBorn.seedInactive_cutGram_trace	PEPSProofs.ReadoutBorn.partialContraction_ratio_eq_cutGram_trace_ratio	PEPSProofs.ReadoutSeedInactiveTrace	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	13	PEPSProofs.FrontierFive.Cut.projectedGaussianFreshProbe_inverse_half	PEPSProofs.FrontierFive.Cut.projectedGaussianInsertion_conditional	PEPSProofs.ProjectedFillLaw	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	13	PEPSProofs.ReadoutBorn.cbCurve_probe	PEPSProofs.ReadoutBorn.cbCurve_read_pos	PEPSProofs.CheckerboardCurveFinite	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	13	PEPSProofs.LowCorner.MixedSpectrum.haar_tilt	PEPSProofs.LowCorner.MixedSpectrum.spectral_inverse	PEPSProofs.LowCornerMixedTilt	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	13	PEPSProofs.LowCorner.MixedSpectrum.read_mass	PEPSProofs.LowCorner.MixedSpectrum.spectral_inverse	PEPSProofs.LowCornerMixedInverse	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	13	PEPSProofs.LowCorner.MixedSpectrum.perturbationDiag	PEPSProofs.LowCorner.MixedSpectrum.spectral_inverse	PEPSProofs.LowCornerMixedWick	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	13	PEPSProofs.ReadoutBorn.cbCurve_read_diagonal	PEPSProofs.LowCorner.MixedSpectrum.spectral_inverse	PEPSProofs.CheckerboardCurveGaussian	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	13	PEPSProofs.LowCorner.MixedSpectrum.integral_bound	PEPSProofs.LowCorner.MixedSpectrum.spectral_inverse	PEPSProofs.LowCornerMixedRadial	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	13	PEPSProofs.LowCorner.numerator_eq	PEPSProofs.LowCorner.numerator_measurable	PEPSProofs.LowCornerProjection	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	13	PEPSProofs.ReadoutBorn.cbCurve_repeat	_private.PEPSProofs.LowCornerRows.0.PEPSProofs.LowCorner.row_spectral_data	PEPSProofs.CheckerboardCurveRadial	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	13	PEPSProofs.ReadoutBorn.cbWard_inverse_second	_private.PEPSProofs.LowCornerRows.0.PEPSProofs.LowCorner.row_inverse	PEPSProofs.CheckerboardWardInverse	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	13	PEPSProofs.LowCorner.rowPair	_private.PEPSProofs.LowCornerRows.0.PEPSProofs.LowCorner.row_test	PEPSProofs.LowCornerProbe	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	13	PEPSProofs.LowCorner.probe_gram	_private.PEPSProofs.LowCornerRows.0.PEPSProofs.LowCorner.row_test	PEPSProofs.LowCornerProbe	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	13	PEPSProofs.ReadoutBorn.cbWardSignal	_private.PEPSProofs.LowCornerRows.0.PEPSProofs.LowCorner.row_test	PEPSProofs.CheckerboardWardJointGram	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	13	PEPSProofs.ReadoutBorn.cbWardSize	_private.PEPSProofs.LowCornerRows.0.PEPSProofs.LowCorner.row_test	PEPSProofs.CheckerboardWardDeficit	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	13	PEPSProofs.LowCorner.wireKOld	PEPSProofs.LowCorner.gaussian_weighted	PEPSProofs.LowCornerPurityRotation	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	13	PEPSProofs.LowCorner.FreshJoint	PEPSProofs.LowCorner.gaussian_weighted	PEPSProofs.LowCornerPurityFrames	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	13	PEPSProofs.LowCorner.rotation_sum	PEPSProofs.LowCorner.gaussian_weighted	PEPSProofs.LowCornerPurityIteration	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	13	PEPSProofs.LowCorner.purity_conjugate	PEPSProofs.LowCorner.gaussian_weighted	PEPSProofs.LowCornerPurityGaussian	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	13	PEPSProofs.LowCorner.error_conjugate	PEPSProofs.LowCorner.gaussian_weighted	PEPSProofs.LowCornerPurityGaussian	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	13	PEPSProofs.LowCorner.Operator	PEPSProofs.LowCorner.gaussian_weighted	PEPSProofs.LowCornerHaar	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	13	PEPSProofs.LowCorner.spin	PEPSProofs.LowCorner.gaussian_weighted	PEPSProofs.LowCornerPuritySite	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	13	PEPSProofs.LowCorner.Leg	PEPSProofs.LowCorner.gaussian_weighted	PEPSProofs.LowCornerHaarGram	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	14	PEPSProofs.gaussianProbeTrace_inverse_half_bound	PEPSProofs.FrontierFive.Cut.projectedGaussianFreshProbe_inverse_half	PEPSProofs.ProjectedGaussianMoments	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	14	PEPSProofs.LowCorner.MixedSpectrum.numerator_tilt	PEPSProofs.LowCorner.MixedSpectrum.haar_tilt	PEPSProofs.LowCornerMixedTilt	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	14	PEPSProofs.LowCorner.mixedRow	PEPSProofs.LowCorner.MixedSpectrum.haar_tilt	PEPSProofs.LowCornerMixedOperator	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	14	PEPSProofs.ReadoutBorn.cbCurve_ratio_lower	PEPSProofs.LowCorner.MixedSpectrum.read_mass	PEPSProofs.CheckerboardCurveLaplace	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	14	PEPSProofs.ReadoutBorn.checkerboardGaussianRayReadout.eq_1	PEPSProofs.ReadoutBorn.cbCurve_read_diagonal	PEPSProofs.CheckerboardRaySpectrum	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	14	PEPSProofs.LowCorner.MixedSpectrum.integral_defect_zero	PEPSProofs.LowCorner.MixedSpectrum.integral_bound	PEPSProofs.LowCornerMixedRadial	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	14	PEPSProofs.LowCorner.MixedSpectrum.defect_measurable	PEPSProofs.LowCorner.MixedSpectrum.integral_bound	PEPSProofs.LowCornerMixedRadial	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	14	PEPSProofs.ReadoutBorn.cbSigned_numerator.eq_1	PEPSProofs.LowCorner.numerator_eq	PEPSProofs.CheckerboardSignedBlockPrice	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	14	PEPSProofs.ReadoutBorn.cbWard_density_nonneg	PEPSProofs.LowCorner.probe_gram	PEPSProofs.CheckerboardWardBoundary	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	14	PEPSProofs.LowCorner.rotation_bound	PEPSProofs.LowCorner.rotation_sum	PEPSProofs.LowCornerPurityIteration	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	14	PEPSProofs.LowCorner.child_purity	PEPSProofs.LowCorner.purity_conjugate	PEPSProofs.LowCornerPurityChild	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	14	PEPSProofs.LowCorner.childSignals.eq_1	PEPSProofs.LowCorner.error_conjugate	PEPSProofs.LowCornerPurityReadout	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	15	PEPSProofs.ReadoutBorn.checkerboard_signedWick_integrable_and_eq	PEPSProofs.LowCorner.MixedSpectrum.numerator_tilt	PEPSProofs.CheckerboardSignedWick	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	15	PEPSProofs.ReadoutBorn.checkerboardWhitenedInput	PEPSProofs.LowCorner.MixedSpectrum.numerator_tilt	PEPSProofs.CheckerboardSignedOperator	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	15	PEPSProofs.ReadoutBorn.cbCurve_ratio_integrable	PEPSProofs.ReadoutBorn.cbCurve_ratio_lower	PEPSProofs.CheckerboardCurveFinite	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	15	PEPSProofs.BiasConstant.AllMoments	PEPSProofs.ReadoutBorn.cbCurve_ratio_lower	PEPSProofs.BiasConstantMoments	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	15	PEPSProofs.ReadoutBorn.measurable_cbCurveOutput	PEPSProofs.ReadoutBorn.cbCurve_ratio_lower	PEPSProofs.CheckerboardCurveCenter	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	15	PEPSProofs.ReadoutBorn.measurable_cbTrace	PEPSProofs.ReadoutBorn.cbCurve_ratio_lower	PEPSProofs.CheckerboardTraceRatio	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	15	PEPSProofs.LowCorner.MixedSpectrum.primitive_tail	PEPSProofs.LowCorner.MixedSpectrum.integral_defect_zero	PEPSProofs.LowCornerMixedRadial	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	15	PEPSProofs.LowCorner.mixedMean	PEPSProofs.LowCorner.MixedSpectrum.defect_measurable	PEPSProofs.LowCornerSpectral	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	15	PEPSProofs.LowCorner.joint_iteration	PEPSProofs.LowCorner.rotation_bound	PEPSProofs.LowCornerPurityIteration	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	15	PEPSProofs.LowCorner.child_input	PEPSProofs.LowCorner.child_purity	PEPSProofs.LowCornerPurityChild	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	16	_private.PEPSProofs.CheckerboardSignedWick.0.PEPSProofs.ReadoutBorn.trace_rowDiagonal_moment	PEPSProofs.ReadoutBorn.checkerboard_signedWick_integrable_and_eq	PEPSProofs.CheckerboardSignedWick	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	16	PEPSProofs.ReadoutBorn.gaussianProbeTrace_inverse_fourth	PEPSProofs.ReadoutBorn.cbCurve_ratio_integrable	PEPSProofs.ReadoutCavityMoment	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	16	PEPSProofs.ReadoutBorn.inverseFourth	PEPSProofs.ReadoutBorn.cbCurve_ratio_integrable	PEPSProofs.ReadoutRate	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	16	PEPSProofs.LowCorner.MixedSpectrum.normalizer_tail	PEPSProofs.LowCorner.MixedSpectrum.primitive_tail	PEPSProofs.LowCornerMixedRadial	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	16	PEPSProofs.LowCorner.joint_step	PEPSProofs.LowCorner.joint_iteration	PEPSProofs.LowCornerPurityIteration	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	16	PEPSProofs.LowCorner.price_split	PEPSProofs.LowCorner.joint_iteration	PEPSProofs.LowCornerPurity	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	16	PEPSProofs.LowCorner.child_physical	PEPSProofs.LowCorner.child_input	PEPSProofs.LowCornerPurityChild	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	17	_private.PEPSProofs.CheckerboardSignedWick.0.PEPSProofs.ReadoutBorn.rowTriple_moment	_private.PEPSProofs.CheckerboardSignedWick.0.PEPSProofs.ReadoutBorn.trace_rowDiagonal_moment	PEPSProofs.CheckerboardSignedWick	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	17	PEPSProofs.ReadoutBorn.gaussianColumn_mixture_inverse_fourth	PEPSProofs.ReadoutBorn.gaussianProbeTrace_inverse_fourth	PEPSProofs.ReadoutGamma	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	17	PEPSProofs.ReadoutBorn.checkerboardGaussianRayNormalizer_le_four	PEPSProofs.LowCorner.MixedSpectrum.normalizer_tail	PEPSProofs.CheckerboardRayIntegrability	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	17	PEPSProofs.LowCorner.turn_comparison	PEPSProofs.LowCorner.joint_step	PEPSProofs.LowCornerPuritySite	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	17	PEPSProofs.ReadoutBorn.checkerboardChildAugmentedMarginal.congr_simp	PEPSProofs.LowCorner.child_physical	PEPSProofs.CheckerboardWardChild	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	18	_private.PEPSProofs.CheckerboardSignedWick.0.PEPSProofs.ReadoutBorn.mixedRowForm_centered	_private.PEPSProofs.CheckerboardSignedWick.0.PEPSProofs.ReadoutBorn.rowTriple_moment	PEPSProofs.CheckerboardSignedWick	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	18	_private.PEPSProofs.CheckerboardSignedWick.0.PEPSProofs.ReadoutBorn.mixedRowForm_moment	_private.PEPSProofs.CheckerboardSignedWick.0.PEPSProofs.ReadoutBorn.rowTriple_moment	PEPSProofs.CheckerboardSignedWick	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	18	PEPSProofs.LowCorner.weighted_unselected	PEPSProofs.LowCorner.turn_comparison	PEPSProofs.LowCornerPurity	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	18	PEPSProofs.LowCorner.weighted_selected	PEPSProofs.LowCorner.turn_comparison	PEPSProofs.LowCornerPurity	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	19	PEPSProofs.ReadoutBorn.wickCenteredPair	_private.PEPSProofs.CheckerboardSignedWick.0.PEPSProofs.ReadoutBorn.mixedRowForm_centered	PEPSProofs.ReadoutWickCentered	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	19	_private.PEPSProofs.CheckerboardSignedWick.0.PEPSProofs.ReadoutBorn.mixedRowPair_integrable	_private.PEPSProofs.CheckerboardSignedWick.0.PEPSProofs.ReadoutBorn.mixedRowForm_moment	PEPSProofs.CheckerboardSignedWick	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	19	PEPSProofs.LowCorner.unselected_pair	PEPSProofs.LowCorner.weighted_unselected	PEPSProofs.LowCornerPurity	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	19	PEPSProofs.LowCorner.selected_pair	PEPSProofs.LowCorner.weighted_selected	PEPSProofs.LowCornerPurity	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	20	PEPSProofs.ReadoutBorn.wickCenteredProduct_integrable	_private.PEPSProofs.CheckerboardSignedWick.0.PEPSProofs.ReadoutBorn.mixedRowPair_integrable	PEPSProofs.ReadoutWickCentered	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	20	PEPSProofs.LowCorner.local_second	PEPSProofs.LowCorner.unselected_pair	PEPSProofs.LowCornerHaar	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	20	PEPSProofs.LowCorner.local_cross	PEPSProofs.LowCorner.selected_pair	PEPSProofs.LowCornerPurity	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	21	_private.PEPSProofs.ReadoutWickCentered.0.PEPSProofs.ReadoutBorn.wickCenteringTerm_integrable	PEPSProofs.ReadoutBorn.wickCenteredProduct_integrable	PEPSProofs.ReadoutWickCentered	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	21	PEPSProofs.LowCorner.two_twirl	PEPSProofs.LowCorner.local_second	PEPSProofs.LowCornerHaarGram	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	21	PEPSProofs.LowCorner.trace_two	PEPSProofs.LowCorner.local_second	PEPSProofs.LowCornerHaarTrace	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	21	PEPSProofs.ReadoutBorn.cbWardPair	PEPSProofs.LowCorner.local_second	PEPSProofs.CheckerboardWardCycleSearch	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	21	PEPSProofs.ReadoutBorn.cbWardLegOperator	PEPSProofs.LowCorner.local_second	PEPSProofs.CheckerboardWardCycles	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	21	PEPSProofs.LowCorner.local_fourth_le	PEPSProofs.LowCorner.local_cross	PEPSProofs.LowCornerHaar	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	22	_private.PEPSProofs.ReadoutWickCentered.0.PEPSProofs.ReadoutBorn.wickPartial_integrable	_private.PEPSProofs.ReadoutWickCentered.0.PEPSProofs.ReadoutBorn.wickCenteringTerm_integrable	PEPSProofs.ReadoutWickCentered	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	22	PEPSProofs.ReadoutBorn.cbWard_twirl_iff	PEPSProofs.LowCorner.two_twirl	PEPSProofs.CheckerboardWardTwirl	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	22	PEPSProofs.LowCorner.local_fourth	PEPSProofs.LowCorner.local_fourth_le	PEPSProofs.LowCornerHaar	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	23	PEPSProofs.ReadoutBorn.wickCoordinate_permutation_integrable	_private.PEPSProofs.ReadoutWickCentered.0.PEPSProofs.ReadoutBorn.wickPartial_integrable	PEPSProofs.ReadoutWickPermutation	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	23	PEPSProofs.ReadoutBorn.cbWardAll4	PEPSProofs.LowCorner.local_fourth	PEPSProofs.CheckerboardWardFour	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	24	PEPSProofs.ReadoutBorn.wickCoordinate_matching_integrable	PEPSProofs.ReadoutBorn.wickCoordinate_permutation_integrable	PEPSProofs.ReadoutWickPermutation	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	25	PEPSProofs.ReadoutBorn.wickCoordinate_joint_integrable	PEPSProofs.ReadoutBorn.wickCoordinate_matching_integrable	PEPSProofs.ReadoutWickMoments	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	26	PEPSProofs.GaugeGrouping.pairSample_coordinate	PEPSProofs.ReadoutBorn.wickCoordinate_joint_integrable	PEPSProofs.GaugeGroupingGaussianCoords	theorem
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	26	PEPSProofs.GaugeGrouping.rectanglePairLaw	PEPSProofs.ReadoutBorn.wickCoordinate_joint_integrable	PEPSProofs.GaugeGroupingGaussianRects	constant
+PEPS_LINK	PEPSProofs.Flagship.Paper.fullObservables	26	PEPSProofs.GaugeGrouping.pairComplex	PEPSProofs.ReadoutBorn.wickCoordinate_joint_integrable	PEPSProofs.GaugeGroupingGaussianDisk	constant
+PEPS_REACHED	PEPSProofs.Flagship.Paper.fullObservables	4980	239	401

@@ -9,7 +9,8 @@ directories contain only two integer tables and eleven check programs or
 data files needed by the extra D=7 comparisons.
 
 The reference manuscript is separate from this proof distribution. The
-[theorem index](theorem_index.tsv) contains labels and line numbers only.
+[flagship index](flagship/theorem_index.tsv) and the [archived core index](theorem_index.tsv)
+contain labels and line numbers only.
 The authors retain their rights in the manuscript.
 
 ## External software

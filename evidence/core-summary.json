@@ -1,0 +1,14 @@
+{
+  "checkerboard_audits": 358,
+  "declarations": 1017897,
+  "direct_uses": 994,
+  "main_entries": 66,
+  "modules": 4236,
+  "parameter_pairs": 105,
+  "private_theorems": 11318,
+  "source_scan": 4628,
+  "statement_tests": 47,
+  "supplemental_theorems": 28,
+  "theorem_labels": 14,
+  "theorems": 613199
+}

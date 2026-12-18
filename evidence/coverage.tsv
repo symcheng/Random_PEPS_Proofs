@@ -1,0 +1,16 @@
+label	audited_entries	reachable_modules	axioms
+thm:A	4	31	Classical.choice, Quot.sound, propext
+fd:thm:toruscontours	1	108	Classical.choice, Quot.sound, propext
+fd:thm:fivefull	1	112	Classical.choice, Quot.sound, propext
+fd:thm:lowcorner	1	239	Classical.choice, Quot.sound, propext
+fd:thm:fullfrontier	1	101	Classical.choice, Quot.sound, propext
+ext:thm:fullobservables	6	240	Classical.choice, Quot.sound, propext
+ext:thm:sampler	12	106	Classical.choice, Quot.sound, propext
+ext:thm:densebath	6	171	Classical.choice, Quot.sound, propext
+ext:thm:checkerboardsixqubits	5	3512	Classical.choice, Quot.sound, propext
+bias:thm:constant	2	120	Classical.choice, Quot.sound, propext
+thm:phase	3	11	Classical.choice, Quot.sound, propext
+thm:invertiblegrouping	20	144	Classical.choice, Quot.sound, propext
+amp:thm:finitepowers	1	93	Classical.choice, Quot.sound, propext
+thm:striplog	3	25	Classical.choice, Quot.sound, propext
+thm:signedlocalproducts	1	65	Classical.choice, Quot.sound, propext

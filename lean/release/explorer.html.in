@@ -4,13 +4,16 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
-<title>PEPS · Lean proof references · v1.0</title>
+<title>PEPS · Lean proof references · v1.1</title>
 <style>
 :root{color-scheme:light;--ink:#17364a;--navy:#112f44;--sub:#476174;--teal:#006b62;--sea:#daf1ec;--line:#cfdee4;--ice:#f1f6f8}
 *{box-sizing:border-box}
-body{margin:0;font:16px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC",sans-serif;color:var(--ink);background:#f9fbfc}
+body.support{--teal:#51458f;--sea:#efedf9}
+body{margin:0;font:16px/1.5 "Avenir Next","Segoe UI","PingFang SC","Noto Sans CJK SC",sans-serif;color:var(--ink);background:#f9fbfc}
 code,pre,select,input[type="search"]{font:14px/1.55 Menlo,Consolas,"DejaVu Sans Mono",monospace}
 code,pre,small,summary,h2,h3{overflow-wrap:anywhere}
+a{color:var(--teal);text-underline-offset:.2em;overflow-wrap:anywhere}
+a:hover{text-decoration-thickness:2px}
 button,input,select{font:inherit;border-radius:7px;color:inherit}
 button,select,summary{cursor:pointer}
 button{border:1px solid var(--line);padding:.43rem .74rem;background:white}
@@ -20,48 +23,70 @@ header{background:var(--navy);color:white;border-top:5px solid #6cd5c3}
 .top,.layout{max-width:1536px;margin:auto;padding:1.5rem 3vw}
 .top,.row,.stats,.links{display:flex;align-items:center;gap:.55rem;flex-wrap:wrap}
 .top,.row{justify-content:space-between}
-.kicker{font-size:.81rem;letter-spacing:.12em;font-weight:700;text-transform:uppercase;color:#8ee4d0}
+.kicker{font-size:.81rem;letter-spacing:.12em;font-weight:700;color:#8ee4d0}
 h1,h2,h3,p{margin:.3rem 0}
-h1{font-size:clamp(1.45rem,2.8vw,2rem);font-weight:650}
+h1{font-size:clamp(1.45rem,2.8vw,2rem);line-height:1.2;font-weight:700}
+#inventory{color:#cce1e9;font-size:.86rem}
+#inventory span{display:inline-block}
+#inventory span+span::before{content:" · ";white-space:pre;color:#8ee4d0}
+#review{font-size:.87rem;display:flex;flex-wrap:wrap;gap:.35rem 1.2rem}
+#name{display:none}
+#entry:disabled{color:var(--ink);opacity:1;appearance:none;cursor:text}
+#scope{background:var(--sea);border-width:0 0 0 4px;border-color:var(--teal);border-radius:0;padding:.75rem 1rem}
+#scope strong{color:var(--teal)}
+#scope .note{color:var(--ink)}
+#scope .pairs{display:flex;flex-wrap:wrap;gap:.5rem 1.25rem;margin:.55rem 0}
+#scope .pairs span{display:flex;align-items:baseline;gap:.5rem}
+#scope .pairs code{color:var(--teal)}
+#scope .links{margin-top:.6rem}
 h2{font-size:1.5rem;line-height:1.3}
 h3{font-size:1.08rem}
-#lang{margin-left:auto;background:transparent;color:white;font-weight:600}
+#lang{align-self:flex-start;margin-left:auto;background:transparent;color:white;font-weight:600}
 #lang:hover{background:#21506a}
-.layout{display:grid;grid-template-columns:minmax(258px,24%) minmax(0,1fr);gap:2.8vw}
+.layout{display:grid;grid-template-columns:minmax(265px,25%) minmax(0,1fr);gap:2.8vw}
 aside,.panel{min-width:0}
+aside{position:sticky;top:1rem;max-height:calc(100vh - 2rem);overflow:auto;align-self:start;padding:3px 6px 3px 3px}
+#nav button span:nth-child(2){overflow-wrap:anywhere}
+#nav button[aria-current="true"] small{border-color:currentColor}
+#nav button:hover:not([aria-current="true"]){background:var(--sea)}
+#heading{margin-bottom:.5rem}
+#stats span{font-variant-numeric:tabular-nums}
 aside h2,.label,section label,.step{font-size:.81rem;letter-spacing:.06em;font-weight:700;color:var(--sub);text-transform:uppercase}
 aside h2{margin:0 0 .65rem .2rem}
-#mode{width:100%;color:var(--teal);border-color:#90bdb7;font-size:.94rem;margin-bottom:.85rem;font-weight:600}
+#mode{width:100%;color:var(--teal);border-color:currentColor;font-size:.94rem;margin-bottom:.85rem;font-weight:600}
 #mode:hover{background:var(--sea)}
 #nav{display:grid;gap:3px}
-#nav button{display:flex;align-items:center;width:100%;border:1px solid transparent;border-radius:7px;gap:.63rem;text-align:left;background:transparent;font-size:.92rem;padding:.49rem}
+#nav button{display:flex;line-height:1.35;align-items:center;width:100%;border:1px solid transparent;border-radius:7px;gap:.63rem;text-align:left;background:transparent;font-size:.91rem;padding:.43rem}
 #nav button:hover{border-color:var(--line)}
 #nav .num{font:13px/1.3 Menlo,monospace;color:var(--sub)}
 #nav [aria-current="true"]{background:var(--teal);color:white}
 #nav [aria-current="true"] .num{color:white}
 #nav button small{margin-left:auto;font-size:.75rem;border:1px solid #839fab77;border-radius:4px;min-width:1.5rem;text-align:center}
-#nav [aria-current="true"] small{border-color:#9edde0}
 aside p,.note,.muted,dd{font-size:.88rem;color:var(--sub)}
 aside p{margin:.8rem .2rem}
 #pick{display:none}
-#key{color:var(--teal);font-weight:bold}
+#key{font-size:.85rem;color:var(--teal);font-weight:bold}
 select,input[type="search"]{width:100%;padding:.57rem .65rem;border:1px solid #a9c0cc;background:white;max-width:100%;text-overflow:ellipsis}
-section,details{background:white;border:1px solid var(--line);border-radius:11px;margin:1rem 0;padding:1.1rem 1.25rem}
-details{padding:.85rem 1.25rem}
+section,details{background:white;border:1px solid var(--line);border-radius:8px;margin:.85rem 0;padding:1.1rem 1.25rem}
+details{padding:.78rem 1.25rem}
 summary{font-weight:650}
 #choose{display:block;margin-top:1.1rem}
 #entry{font-family:Menlo,Consolas,monospace;font-size:.95rem;margin-top:.4rem}
 .stats{margin:.75rem 0 .5rem}
 .stats span{border-radius:5px;background:#e7eff4;font-size:.86rem;padding:.25rem .55rem}
 .stats span:first-child{background:var(--sea);color:var(--teal)}
-#statement,#locations{white-space:pre-wrap;margin-bottom:.2rem;background:var(--ice);padding:.9rem;border-radius:7px}
+#statement,#locations{white-space:pre-wrap;max-height:min(54vh,36rem);overflow:auto;margin-bottom:.2rem;background:var(--ice);padding:.9rem;border-radius:7px}
 #file{font-size:.82rem;color:var(--sub);display:block;margin-top:.7rem}
-#direct{list-style:none;margin:.7rem 0 0;padding:0}
-#direct li{display:grid;grid-template-columns:6.5rem minmax(0,1fr);border-top:1px solid #e3ecee;gap:.4rem;padding:.47rem 0}
+#direct{max-height:19rem;overflow:auto;list-style:none;margin:.7rem 0 0;padding:0}
+#direct li{display:grid;grid-template-columns:6.5rem minmax(0,1fr);border-top:1px solid #e3ecee;gap:.4rem;padding:.47rem .36rem}
 .badge{font-size:.8rem;color:var(--teal);font-weight:700}
 .badge.other{color:var(--sub);font-weight:500}
+#direct li.muted{display:block}
+#direct .chosen{background:var(--sea)}
 #direct .chosen code{font-weight:700;color:var(--teal)}
-#all{font-size:.88rem}
+#direct .chosen .badge::before{content:"→ ";font-weight:700}
+#direct .chosen .badge{color:var(--teal)}
+#all{font-size:.82rem;text-transform:none;letter-spacing:normal;cursor:pointer}
 #only{accent-color:var(--teal)}
 #cert details{background:none;margin:.5rem 0;padding:.35rem 0;border:none}
 #cert summary{font-size:.93rem}
@@ -72,37 +97,58 @@ summary{font-weight:650}
 #filter{display:block;margin-top:.9rem}
 #paths{display:grid;grid-template-columns:minmax(13rem,36%) minmax(0,1fr);gap:1.2rem;margin-top:.7rem}
 #results{max-height:31rem;overflow:auto;display:flex;flex-direction:column;gap:4px}
-#results button{display:block;font-size:13px;overflow-wrap:anywhere;text-align:left}
-#results button[aria-pressed="true"]{background:var(--sea);border-color:var(--teal);color:#074e49}
+#results button{display:block;flex-shrink:0;font-size:13px;overflow-wrap:anywhere;text-align:left}
+#results button[aria-pressed="true"]{background:var(--sea);border-color:var(--teal);color:var(--teal)}
 #trace{padding:0;margin:0;list-style:none}
 #trace li{margin:0 0 1.08rem;position:relative;border:1px solid var(--line);border-radius:7px;padding:.5rem .72rem}
 #trace li:first-child{background:var(--navy);color:#fff}
 #trace li:first-child .step,#trace li:first-child small{color:#b6e1e1}
-#trace li:last-child:not(:first-child){background:#eff9f6;border-color:#7eb4aa}
+#trace li:last-child:not(:first-child){background:var(--sea);border-color:var(--teal)}
 #trace li+li:before{content:"↓";line-height:1rem;position:absolute;top:-1.1rem;left:1rem;font-size:1.06rem;color:var(--teal)}
 #trace code,#trace small{display:block}
 #trace small{font-size:.78rem;color:var(--sub)}
 .step{font-size:.71rem}
 #cases{max-height:14rem;overflow:auto}
 table{border-collapse:collapse;font-size:.82rem;width:100%;text-align:left}
-th,td{padding:.25rem .36rem;border-bottom:1px solid var(--line)}
+th,td{padding:.25rem .36rem;border-bottom:1px solid var(--line);overflow-wrap:anywhere}
+th{position:sticky;top:0;background:var(--ice)}
+th:first-child,th:nth-child(2){width:3rem}
+#search{scroll-margin-top:.8rem}
+#paths>*{min-width:0}
+#ax{overflow-wrap:anywhere}
 footer{font-size:.84rem;color:var(--sub);padding:.4rem .15rem 2rem}
 [hidden]{display:none!important}
-@media(max-width:980px){.layout{grid-template-columns:1fr;gap:.9rem}#nav,aside p{display:none}#pick{display:block}aside h2{margin-bottom:.4rem}}
-@media(max-width:690px){#paths{grid-template-columns:1fr}#results{max-height:11.5rem}section,details{padding:.8rem}#direct li{grid-template-columns:1fr;gap:0}#entry,code,pre{font-size:.79rem}.top{padding:1rem 3vw}#lang{font-size:.82rem}h1{font-size:1.25rem}}
-@media print{aside,#mode,#lang,#results,#filter,#query,#count,.links,#all{display:none}.layout,#paths{display:block}body{background:white}li,summary{break-inside:avoid}#trace li:first-child,.top{background:#fff;color:#112f44}#trace li:first-child .step,#trace li:first-child small,.kicker{color:var(--sub)}}
+@media(max-width:980px){.layout{grid-template-columns:minmax(0,1fr);gap:.9rem}aside{position:static;overflow:visible;max-height:none;padding:0}#nav,aside p{display:none}#pick{display:block}aside h2{margin-bottom:.4rem}}
+@media(max-width:690px){
+.top{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:start}
+.top>div{display:contents}
+.top h1,#inventory{grid-column:1/-1;margin:0}
+#lang{grid-column:2;grid-row:1}
+.kicker{align-self:center;letter-spacing:.04em;font-size:.76rem}
+#inventory{font-size:.79rem}
+h2{font-size:1.3rem}
+#name{display:block;font-weight:600;margin-top:.5rem}
+#entry:disabled{display:none}
+#paths{grid-template-columns:minmax(0,1fr)}#results{max-height:11.5rem}section,details{padding:.8rem}#direct li{grid-template-columns:1fr;gap:0}#entry,code,pre{font-size:.79rem}.top{padding:1rem 3vw}#lang{font-size:.82rem}h1{font-size:1.25rem}}
+@media print{aside,#mode,#lang,#results,#filter,#query,#count,.links,#all,#entry{display:none}
+#name{display:block}
+#direct,#statement,#locations,#cases{max-height:none;overflow:visible}
+#inventory,#trace li:first-child .step,#trace li:first-child small,.kicker{color:var(--sub)}
+.layout,#paths{display:block}body{background:white}li,summary{break-inside:avoid}
+#trace li:first-child,.top{background:#fff;color:#112f44}}
 </style>
 </head>
 <body>
 <header><div class="top"><div>
-<div class="kicker">PEPS &nbsp;/&nbsp; LEAN 4 &nbsp;·&nbsp; v1.0</div>
+<div class="kicker">PEPS &nbsp;/&nbsp; LEAN 4 &nbsp;·&nbsp; v1.1</div>
 <h1 id="title">Main-text theorem dependencies</h1>
+<p id="inventory"></p>
 </div><button id="lang" type="button">中文</button></div></header>
-<noscript>Use the accompanying SVG and evidence/joint/paths.tsv without JavaScript.</noscript>
+<noscript>Open <a href="DEPENDENCIES.svg">the English map</a> or <a href="DEPENDENCIES-zh.svg" lang="zh-CN">中文依赖图</a> without JavaScript.</noscript>
 <div class="layout">
 <aside>
 <button id="mode" type="button"></button>
-<h2 id="index">14 theorems</h2>
+<h2 id="index">15 theorems</h2>
 <nav id="nav" aria-labelledby="index"></nav>
 <select id="pick" aria-labelledby="index"></select>
 <p id="guide"></p>
@@ -110,12 +156,15 @@ footer{font-size:.84rem;color:var(--sub);padding:.4rem .15rem 2rem}
 <main class="panel">
 <code id="key"></code>
 <h2 id="heading"></h2>
+<div id="review"></div>
 <label id="choose" class="label" for="entry"></label>
 <select id="entry"></select>
+<code id="name"></code>
 <div class="stats" id="stats"></div>
 <p id="ax" class="muted"></p>
-<details><summary id="locationsLabel"></summary><pre id="locations"></pre></details>
 <details><summary id="stmtLabel"></summary><code id="file"></code><pre id="statement"></pre></details>
+<details><summary id="locationsLabel"></summary><pre id="locations"></pre></details>
+<section id="scope" hidden></section>
 <section id="cert" hidden>
 <h3 id="checkTitle"></h3>
 <p class="note" id="checkNote"></p>
@@ -123,7 +172,7 @@ footer{font-size:.84rem;color:var(--sub);padding:.4rem .15rem 2rem}
 <details><summary id="caseLabel"></summary><div id="cases"></div></details>
 </section>
 <section>
-<div class="row"><h3 id="refs"></h3><label id="all"><input type="checkbox" id="only" checked> <span id="onlyLabel"></span></label></div>
+<div class="row"><h3 id="refs"></h3><label id="all"><input type="checkbox" id="only"> <span id="onlyLabel"></span></label></div>
 <p class="note" id="directNote"></p>
 <ul id="direct"></ul>
 </section>
@@ -134,7 +183,7 @@ footer{font-size:.84rem;color:var(--sub);padding:.4rem .15rem 2rem}
 <input id="query" type="search" autocomplete="off" spellcheck="false" placeholder="e.g. Torus">
 <span role="status" id="count" class="note"></span>
 <div id="paths">
-<div id="results"></div>
+<div id="results" role="group" aria-labelledby="filter"></div>
 <ol id="trace" aria-live="polite"></ol>
 </div>
 </section>
@@ -154,53 +203,71 @@ const el = (tag, txt, cls) => {
   return node;
 };
 let zh = navigator.language.toLowerCase().startsWith("zh");
-let label, entry, modules, current = -1, support = false;
+let label, entry, modules, example, current = -1, support = false;
 const active = () => support ? data.support : data.labels;
 const last = [data.labels[0], data.support[0]].map(item => [item, item.sample]);
 const t = (a, b) => zh ? b : a;
-const number = n => String(n + 1).padStart(2, "0");
+const number = n => support ? String.fromCharCode(65 + n) : String(n + 1).padStart(2, "0");
+const pretty = n => Number(n).toLocaleString("en-US");
 const kind = isThm => isThm ? t("Theorem", "定理") : t("Constant", "常量");
+const audited = new Map();
+for (const group of [...data.labels, ...data.support]) {
+  for (const e of group.entries) audited.set(e.n, group.key);
+}
+function link(text, href) {
+  const a = el("a", text);
+  a.href = href;
+  return a;
+}
+function sourceLink(e) {
+  const path = e.source.join("#L");
+  return link(path, path);
+}
 function localize() {
   document.documentElement.lang = zh ? "zh-CN" : "en";
-  $("title").textContent = t("Main-text theorem dependencies", "正文定理依赖图");
-  $("index").textContent = t("14 theorems   ·   66 entries", "14 条定理   ·   66 个入口");
+  document.body.classList.toggle("support", support);
+  $("title").textContent = support ? t("Supporting proofs", "辅助证明与依赖路径") :
+    t("Main-text theorem dependencies", "正文定理依赖图");
+  document.title = "PEPS · " + $("title").textContent + " · v1.1";
+  const inv = data.inventory;
+  const stats = [
+    audited.size + t(" audited entries", " 个核验入口"),
+    pretty(inv.modules) + t(" project modules", " 个项目模块"),
+    pretty(inv.declarations) + t(" declarations", " 个声明"),
+    pretty(inv.theorems) + t(" theorems, including ", " 条定理，其中 ") +
+      pretty(inv.private_theorems) + t(" private", " 条为私有定理")];
+  $("inventory").replaceChildren(...stats.map(x => el("span", x)));
+  const count = active().reduce((sum, g) => sum + g.entries.length, 0);
+  $("index").textContent = active().length + (support ? t(" files", " 个文件") : t(" theorems", " 条定理")) +
+    "   ·   " + count + (support ? t(" results", " 条辅助结论") : t(" entries", " 个正文入口"));
   $("lang").textContent = t("中文", "English");
-  $("guide").textContent = t(
-    "Counts include supporting lemmas and regression checks. Select an entry to see exactly which project declarations it references.",
-    "右侧数字包含辅助引理和回归测试。选择具体入口即可查看它所引用的项目声明。");
-  $("choose").textContent = t("Lean entry", "Lean 入口");
-  $("stmtLabel").textContent = t("Statement printed by Lean", "Lean 输出的原始陈述");
+  $("lang").lang = t("zh-CN", "en");
+  $("guide").textContent = support ? t(
+    "Select a file and a result to read its Lean type or the entire source file. Supporting results are indexed separately.",
+    "按文件和定理查看 Lean 类型或完整源码。辅助结论单独编入索引。") : t(
+    "The counts include auxiliary lemmas and regression checks. Select an entry to inspect its references.",
+    "右侧数字包含辅助引理和回归检查。选择具体入口即可查看它所引用的项目声明。");
+  $("stmtLabel").textContent = t("Type printed by Lean", "Lean 打印的类型");
   $("onlyLabel").textContent = t("Theorems only", "只看定理");
-  $("directNote").textContent = t(
-    "The type or proof mentions each listed name directly. The highlighted example matches the static map.",
-    "以下名称直接出现在该入口的类型或证明中。高亮项与静态图示例相同。");
   $("route").textContent = t("Paths to project modules", "通往项目模块的路径");
   $("explain").textContent = t(
-    "Select a module for a shortest chain of project references. Imports alone create no edge. Check the last declaration. Several modules may generate the same equation lemma, such as eq_1.",
-    "选择模块查看最短引用链。只追踪项目声明的实际引用，单纯导入不会连边。请看末尾的声明名，多个模块可能生成同一条 eq_1 等式引理。");
+    "Select a module to see one shortest chain of project references. Imports alone create no edge. Check the final declaration, as different modules can generate the same equation lemma, such as eq_1.",
+    "选择模块查看一条最短引用链。只追踪项目声明的实际引用，单纯导入不会连边。请留意末尾的声明名，多个模块可能生成同一条 eq_1 等式引理。");
   $("filter").textContent = t("Search reached modules", "搜索此入口可达的模块");
   $("query").placeholder = t("Module name or ^prefix", "部分模块名，或用 ^ 指定开头");
   $("checkTitle").textContent = t("Checkerboard certificates", "棋盘格数值证书");
   $("checkNote").textContent = t(
-    "The universal proof covers D ≥ 6 and p ≥ 2. Select a family to see a path. Each D = 6 button gives its integer row count for p = 2.",
-    "全称证明覆盖 D ≥ 6 且 p ≥ 2。点选证书可查看引用路径。D = 6 的八组按钮附有 p = 2 时的整数数据行数。");
-  $("caseLabel").textContent = t("105 additional parameter specializations", "另行核查的 105 组参数特化");
-  $("footer").textContent = t(
-    "Offline index of evidence/joint. See lean/MAIN_THEOREMS.md for assumptions and scope. Theorem 01 assumes actual-prefix locality.",
-    "本页离线读取内嵌的 evidence/joint 索引。适用范围见 lean/MAIN_THEOREMS.md。第 01 条以实际前缀局部性为假设。");
+    "The theorem covers D ≥ 6, p ≥ 2 and even L ≥ 4. Select a family to see a path. The first " + data.tables.length + " buttons show integer row counts for D = 6, p = 2.",
+    "全称定理覆盖 D ≥ 6、p ≥ 2、偶数 L ≥ 4。点选证书可查看引用路径。前 " + data.tables.length + " 个按钮列出 D = 6、p = 2 时的整数数据行数。");
+  $("caseLabel").textContent = t(data.pars.length + " additional parameter checks", "另行核查的 " + data.pars.length + " 组参数特化");
+  $("footer").replaceChildren(
+    t("Offline audit records", "离线审计记录") + "   ·   ",
+    link(t("Inventory", "项目清单"), "evidence/summary.json"), "   ·   ",
+    link(t("Direct references", "直接引用"), "evidence/direct-uses.tsv"), "   ·   ",
+    link(t("Statement review", "逐条核对表"), "lean/MAIN_THEOREMS.md"), "   ·   ",
+    link(t("Dependency map", "依赖图"), t("DEPENDENCIES.svg", "DEPENDENCIES-zh.svg")));
   $("mode").textContent = support ? t("Back to main theorems", "返回正文定理") :
     t("View supporting results", "查看辅助结论");
-  if (support) {
-    $("title").textContent = t("Supporting proofs", "辅助证明与依赖路径");
-    $("index").textContent = t("7 files   ·   60 results", "7 份文件   ·   60 条辅助结论");
-    $("guide").textContent = t("Select a file and a theorem to read its proof. These supporting results do not add new paper labels.",
-      "按文件和定理查看证明。这里的 60 条辅助结论不增加正文定理数。");
-    $("stmtLabel").textContent = t("Selected theorem and proof", "所选定理的陈述和证明");
-    $("directNote").textContent = t("These examples start the retained shortest paths to other modules. The list omits other direct references.",
-      "这里只显示通往其他模块的最短路径中保留的首步，不代表全部直接引用。");
-    $("footer").textContent = t("Sources and paths from evidence/refinements. Each entry is a separate root of the extended audit.",
-      "源码位置与路径来自扩展审计 evidence/refinements，每个辅助结论都是单独核验的入口。");
-  }
   $("nav").replaceChildren();
   $("pick").replaceChildren();
   active().forEach((item, i) => {
@@ -223,27 +290,39 @@ function localize() {
   $("cases").replaceChildren(table);
 }
 function showDirect() {
-  const all = [...entry.direct].sort((a, b) => b[1] - a[1]);
+  const chosen = id => entry.n === label.sample && str(id) === label.lemma;
+  const all = [...entry.direct].sort(([a, ta], [b, tb]) => Number(chosen(b)) - Number(chosen(a)) || tb - ta);
   const items = all.filter(([id, thm]) => !$("only").checked || thm);
-  $("refs").textContent = (support ? t("First steps on the paths", "路径首步示例") :
-    t("Direct project references", "项目内的直接引用")) + "  ·  " + items.length + " / " + all.length;
+  $("refs").textContent = t("Direct project references", "项目内的直接引用") + "  ·  " +
+    (items.length === all.length ? all.length : items.length + " / " + all.length);
+  $("all").hidden = !all.length;
   $("direct").replaceChildren();
+  $("direct").hidden = !all.length;
+  if (!all.length) {
+    $("directNote").textContent = t(
+      "This type and proof reference no other project declarations. The path consists of the entry itself.",
+      "该入口的类型和证明均未引用其他项目声明。路径中只有入口本身。");
+    return;
+  }
+  $("directNote").textContent = t("Each name occurs directly in the type or proof.", "以下名称直接出现在该入口的类型或证明中。") +
+    (items.some(([id]) => chosen(id)) ? t(" The arrow marks the example in the static map.", "箭头标出静态图中的示例。") : "");
   if (!items.length) {
-    $("direct").append(el("p", support ? (all.length ?
-      t("Clear the theorem filter to see constants.", "取消定理筛选可查看常量。") :
-      t("The retained path stays within this file.", "保留的路径仅涉及本文件。")) : t("No directly named project theorem. Show constants to see all references.",
-                                 "没有直接引用的项目定理。取消勾选可查看其他引用。"), "muted"));
+    const msg = t("Clear the theorem filter to see constants.", "取消定理筛选可查看常量。");
+    $("direct").append(el("li", msg, "muted"));
   }
   for (const [id, thm] of items) {
-    const chosen = entry.n === label.sample && str(id) === label.lemma;
-    const item = el("li", "", chosen ? "chosen" : "");
-    item.append(el("span", kind(thm), thm ? "badge" : "badge other"), el("code", str(id)));
+    const n = str(id);
+    const item = el("li", "", chosen(id) ? "chosen" : "");
+    const name = el("code", n);
+    if (audited.has(n)) name.replaceChildren(link(n, "#" + audited.get(n) + "/" + n));
+    item.append(el("span", kind(thm), thm ? "badge" : "badge other"), name);
     $("direct").append(item);
   }
+  $("direct").scrollTop = 0;
 }
 function showPath(n) {
   current = n;
-  for (const b of $("results").children) b.setAttribute("aria-pressed", String(Number(b.value) === n));
+  for (const b of $("results").querySelectorAll("button")) b.setAttribute("aria-pressed", String(Number(b.value) === n));
   const path = [];
   while (n !== -1) {
     const [id, mod, parent, depth, thm] = entry.nodes[n];
@@ -261,10 +340,10 @@ function search(keep = false) {
     ? mod.toLowerCase().startsWith(s.slice(1)) : mod.toLowerCase().includes(s));
   const box = $("results");
   box.replaceChildren();
-  const example = support ? (list.find(([, i]) => i !== 0)?.[1] ?? 0) : label.example;
-  const initial = !s && (support || entry.n === label.sample) ? example : (list.length ? list[0][1] : -1);
+  const initial = !s ? example : (list.length ? list[0][1] : -1);
   const chosen = keep && list.some(x => x[1] === current) ? current : initial;
-  $("count").textContent = list.length + " / " + modules.length + t(" reached modules", " 个可达模块");
+  $("count").textContent = list.length + " / " + modules.length + t(modules.length === 1 ? " reached module" : " reached modules", " 个可达模块");
+  current = chosen;
   // The full theorem has thousands of modules. Render in pages to keep
   // searches responsive even on a phone.
   let i = 0;
@@ -276,7 +355,7 @@ function search(keep = false) {
       b.title = mod;
       b.value = String(n);
       b.onclick = () => showPath(n);
-      b.setAttribute("aria-pressed", String(n === chosen));
+      b.setAttribute("aria-pressed", String(n === current));
       box.append(b);
     }
   }
@@ -292,24 +371,61 @@ function search(keep = false) {
     if (active) box.scrollTop = active.offsetTop - box.firstElementChild.offsetTop;
   }
 }
+function routeButton(title, term) {
+  const b = el("button", title);
+  b.title = term;
+  b.onclick = () => {
+    $("query").value = "^" + term;
+    search();
+    $("search").scrollIntoView({block:"start"});
+    $("query").focus({preventScroll:true});
+  };
+  return b;
+}
+function scope() {
+  const box = $("scope");
+  box.replaceChildren();
+  box.hidden = true;
+  if (entry.n !== label.sample) return;
+  if (label.key === "thm:A") {
+    box.hidden = false;
+    box.append(el("strong", t("Conditional result", "条件性结论")), el("p", t(
+      "This theorem assumes actual-prefix locality. The D = 5 theorem proves its local estimates under the Gaussian law.",
+      "本条以实际前缀局部性为假设。D = 5 的定理在原始高斯分布下证明了所需的局部估计。"), "note"));
+    return;
+  }
+  const low = label.key === "fd:thm:lowcorner";
+  if (!low && label.key !== "ext:thm:fullobservables") return;
+  box.hidden = false;
+  if (low) {
+    box.append(el("strong", t("665 exact comparisons checked by Lean’s kernel", "Lean 内核核验了 665 个精确比较")),
+      el("p", t("The three pairs are in (D, p) order. The theorem applies to square tori with L ≥ 3.",
+                "以下参数按 (D, p) 排列。定理适用于 L ≥ 3 的正方形环面。"), "note"));
+    const pairs = el("div", "", "pairs");
+    for (const [pair, n] of [["(3, 2)", 509], ["(4, 2)", 78], ["(2, 3)", 78]]) {
+      const cell = el("span", "");
+      cell.append(el("code", pair), el("strong", n + t(" checks", " 个比较")));
+      pairs.append(cell);
+    }
+    box.append(pairs);
+  } else {
+    box.append(el("strong", t("All p, D ≥ 2 except (2, 2)", "覆盖 p、D ≥ 2 且 (p, D) ≠ (2, 2)")),
+      el("p", t("For L ≥ 3 and a fixed support bound m ≥ 1, one evaluator estimates the Born probability, projected squared norm, Hermitian expectation and connected correlation on the same success event.",
+                "对 L ≥ 3 和任意固定支撑上界 m ≥ 1，同一算法在同一成功事件上估计 Born 概率、投影范数平方、厄米算符期望值和连通关联。"), "note"));
+  }
+  const links = el("div", "", "links");
+  links.append(routeButton(t("Path to the comparison proof", "查看精确比较的证明路径"), "PEPSProofs.LowCornerTableCheck"));
+  if (!low) links.append(routeButton(t("Path to exterior decay", "查看外部衰减的证明路径"), "PEPSProofs.UniformFrontierActual"));
+  box.append(links);
+}
 function certificates() {
   $("cert").hidden = entry.n !== data.checker;
   if ($("cert").hidden) return;
-  $("families").replaceChildren();
   const titles = [
-    ...data.tables.map(r => r.star + " · " + Number(r.rows).toLocaleString("en-US")),
+    ...data.tables.map(r => r.star + " · " + pretty(r.rows)),
     t("D = 7 · blocks", "D = 7 · 块"), t("D = 7 · spin", "D = 7 · 自旋"),
     t("D = 7 · polygons", "D = 7 · 多边形"), "ThroughEight", "D ≥ 8 · p = 2"];
-  for (const [i, term] of data.patterns.entries()) {
-    const b = el("button", titles[i]);
-    b.title = term;
-    b.onclick = () => {
-      $("query").value = "^" + term;
-      search();
-      $("search").scrollIntoView({block:"start"});
-    };
-    $("families").append(b);
-  }
+  $("families").replaceChildren(...data.patterns.map((term, i) => routeButton(titles[i], term)));
 }
 function draw(item, n, keep = false) {
   label = item;
@@ -324,17 +440,27 @@ function draw(item, n, keep = false) {
   for (const x of label.entries) $("entry").add(new Option(x.n, x.n));
   $("entry").value = entry.n;
   $("entry").title = entry.n;
+  $("entry").disabled = item.entries.length === 1;
+  $("name").textContent = entry.n;
+  $("choose").textContent = t("Lean entry", "Lean 入口") + "  ·  " +
+    (item.entries.indexOf(entry) + 1) + " / " + item.entries.length;
+  $("review").replaceChildren();
   $("locationsLabel").textContent = support ? t("Full Lean source file", "完整 Lean 源码") :
     t("Lean source locations", "Lean 入口与源码位置") + "  ·  " + item.entries.length;
-  $("locations").textContent = support ? item.source :
-    t("Statement review", "逐条核对表") + "  ·  lean/MAIN_THEOREMS.md#" + item.review + "\n\n" +
-    item.entries.map(x => x.n + "\n" + x.source.join("#")).join("\n\n");
-  const file = $("file");
-  file.replaceChildren();
-  const parts = entry.source[0].split("/");
-  const leaf = parts.pop();
-  for (const part of parts) file.append(part + "/", document.createElement("wbr"));
-  file.append(leaf, document.createElement("wbr"), "#" + entry.source[1]);
+  $("locations").replaceChildren();
+  if (support) {
+    $("locations").textContent = item.source;
+    $("review").append(sourceLink(entry));
+  } else {
+    $("review").append(
+      link(t("Statement review", "逐条核对表"), "lean/MAIN_THEOREMS.md#L" + item.review),
+      link(t("Manuscript lines ", "论文行号 ") + item.lines.join("–"), "lean/flagship/theorem_index.tsv#L" + (idx + 2)));
+    item.entries.forEach((e, i) => {
+      if (i) $("locations").append("\n\n");
+      $("locations").append(e.n + "\n", sourceLink(e));
+    });
+  }
+  $("file").replaceChildren(sourceLink(entry));
   $("statement").textContent = entry.type;
   if (!keep) $("locations").scrollTop = $("statement").scrollTop = 0;
   $("ax").textContent = t("Axioms", "公理") + "  ·  " + (entry.axioms || t("None", "无"));
@@ -344,26 +470,50 @@ function draw(item, n, keep = false) {
     if (!first.has(name)) first.set(name, ix);
   });
   modules = [...first].sort((a,b) => entry.nodes[a[1]][3] - entry.nodes[b[1]][3] || a[0].localeCompare(b[0]));
-  const stats = [entry.direct.length + (support ? t(" first steps", " 个首步示例") :
-      t(" direct references", " 个直接引用")),
-    modules.length.toLocaleString("en-US") + t(" modules reached", " 个可达模块"),
-    entry.count.toLocaleString("en-US") + t(" project declarations reached", " 个可达项目声明")];
+  // Match the first step in the static map, even when the selected
+  // supporting reference is not the first declaration in its module.
+  example = modules.find(([, i]) => i !== 0)?.[1] ?? 0;
+  if (entry.n === label.sample) {
+    if (!support) example = label.example;
+    else {
+      const match = modules.find(([, i]) => {
+        while (entry.nodes[i][3] > 1) i = entry.nodes[i][2];
+        return str(entry.nodes[i][0]) === label.lemma;
+      });
+      if (match) example = match[1];
+    }
+  }
+  const stats = [pretty(entry.direct.length) +
+      t(entry.direct.length === 1 ? " direct reference" : " direct references", " 个直接引用"),
+    pretty(modules.length) + t(modules.length === 1 ? " module reached" : " modules reached", " 个可达模块"),
+    pretty(entry.count) + t(entry.count === 1 ? " project declaration reached" : " project declarations reached", " 个可达项目声明")];
   $("stats").replaceChildren(...stats.map(x => el("span", x)));
+  scope();
   certificates();
   showDirect();
   if (!keep) $("query").value = "";
   search(keep);
 }
 function fromHash() {
-  const [key, n] = location.hash.substring(1).split("/");
+  let hash = location.hash.slice(1);
+  try { hash = decodeURIComponent(hash); } catch { /* Ignore malformed URL escapes. */ }
+  const [key, n] = hash.split("/");
   const mode = data.support.some(x => x.key === key);
   if (mode !== support) {
     support = mode;
     localize();
     $("locations").parentElement.open = false;
-    $("statement").parentElement.open = support;
+    $("statement").parentElement.open = false;
   }
   draw(active().find(x => x.key === key) || data.labels[0], n);
+  const button = $("nav").querySelector('[aria-current="true"]');
+  const aside = $("nav").parentElement;
+  if (button && button.offsetHeight && aside.scrollHeight > aside.clientHeight) {
+    const y = button.offsetTop;
+    if (y < aside.scrollTop || y + button.offsetHeight > aside.scrollTop + aside.clientHeight)
+      aside.scrollTop = y - aside.clientHeight / 2;
+  }
+  window.scrollTo(0, 0);
 }
 function navigate(item, n) {
   const hash = "#" + item.key + "/" + n;

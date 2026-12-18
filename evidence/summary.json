@@ -1,14 +1,16 @@
 {
-  "checkerboard_audits": 358,
-  "declarations": 1017897,
-  "direct_uses": 994,
-  "main_entries": 66,
-  "modules": 4236,
-  "parameter_pairs": 105,
-  "private_theorems": 11318,
-  "source_scan": 4628,
-  "statement_tests": 47,
-  "supplemental_theorems": 28,
-  "theorem_labels": 14,
-  "theorems": 613199
+  "checkerboard_cases": 105,
+  "commands": 71,
+  "compiled_sha256": "4af9ef95de19e8d53ec19f6223c23efd8b575b2a00597a92e311ee680d661442",
+  "declarations": 1019521,
+  "joint_audit_sha256": "682a604f8ab68cfe94cffdb60bbb117c436c5e26eef39de990adcb49bf246223",
+  "labels": 15,
+  "lean": "Lean (version 4.36.0-rc1, x86_64-unknown-linux-gnu, commit c9afcddf514a6772bd4d649f7cfc04eff0b9f15e, Release)",
+  "main_entries": 67,
+  "modules": 4303,
+  "parameter_audit_sha256": "24fbba29b621770ff35810018a53bf459cbc59ee1d457462408b0b6de5ec9dc1",
+  "private_theorems": 11439,
+  "sources_sha256": "7503c4e96682474d6cc16f8acac1c35c8ec10de335ada3de2fa56d86cc1cdccc",
+  "supporting_entries": 60,
+  "theorems": 614362
 }

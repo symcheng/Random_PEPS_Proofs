@@ -1,62 +1,48 @@
 # Random PEPS Proofs
 
-**Lean 4 · v1.0** · [中文](README.zh-CN.md) · [Statement review](lean/MAIN_THEOREMS.md) · [Proof paths](PROOF_PATHS.md) · [Dependency map](DEPENDENCIES.svg)
+**v1.1 · Lean 4** · [中文](README.zh-CN.md) · [Statement review](lean/MAIN_THEOREMS.md) · [Dependency map](DEPENDENCIES.svg) · [Audit records](evidence/README.md)
 
-Lean proofs for Song Cheng’s *Bath-induced locality in random projected entangled pair states* (10 December 2026). The manuscript studies classical simulation, sampling and the sign problem for random PEPS.
+Formal proofs for Song Cheng’s *Bath-induced locality in random projected entangled pair states: classical simulability, sampling, and the sign problem*.
 
-The [statement review](lean/MAIN_THEOREMS.md) covers **all 14 theorem labels in the main text**. It compares the manuscript with the formal hypotheses and conclusions. Lean checks the proofs of the formal statements. The count excludes the Supplemental Material.
+**All 15 main-text theorems** in the manuscript identified by the [v1.1 index](lean/flagship/theorem_index.tsv) have Lean proofs. The [review](lean/MAIN_THEOREMS.md) compares the hypotheses, quantifiers and conclusions of each result with its Lean statements. The count excludes the supplement. All checks work without the manuscript.
 
-The [theorem index](lean/theorem_index.tsv) contains only labels and line ranges. The manuscript is separate. Verification works without it.
+## What changed
+
+| Result | Scope | Lean entry |
+| --- | --- | --- |
+| **04** · [Three low-dimensional cases](lean/MAIN_THEOREMS.md#4-three-low-dimensional-cases) | With bond dimension first, $(D,p)=(3,2),(4,2),(2,3)$. Response bounds, squared norm and four local outputs on every square torus of side $L\ge3$. | [`lowCorner`](lean/flagship/FlagshipPaper.lean#L121) |
+| **06** · [Four simultaneous outputs](lean/MAIN_THEOREMS.md#6-four-simultaneous-local-outputs) | All $p,D\ge2$ except $(2,2)$. A single measurable success event covers the four estimates for a fixed query. | [`fullObservables`](lean/flagship/FlagshipPaper.lean#L93) |
+
+The [proof guide](lean/flagship/README.md) follows the new arguments to their Gaussian estimates and 665 exact comparisons. The [arithmetic model](lean/MAIN_THEOREMS.md#arithmetic-model-and-exclusions) counts execution of nonuniform arithmetic circuits. It excludes circuit construction, bit complexity and numerical stability.
 
 ## Follow a proof
 
-| Result | Label and review | Lean entry point |
-| --- | --- | --- |
-| Relative approximation of the squared norm for D, p ≥ 2 assuming actual-prefix locality | [`thm:A`](lean/MAIN_THEOREMS.md#1-actual-prefix-locality-implies-efficient-norm-approximation) | [`thmA`](lean/PEPSProofs/TorusNativeTheorem.lean#L130) |
-| Full torus at D = 5, p ≥ 2, L ≥ 3, with the local estimates proved for the Gaussian law | [`fd:thm:fivefull`](lean/MAIN_THEOREMS.md#3-full-torus-at-bond-dimension-five) | [`fiveFullTorus`](lean/PEPSProofs/FiveFullTorusTheorem.lean#L86) |
-| Joint Born sampling on one checkerboard color for D ≥ 6, p ≥ 2 and even L ≥ 4 | [`ext:thm:checkerboardsixqubits`](lean/MAIN_THEOREMS.md#8-fixed-and-adaptive-checkerboard-sampling) | [`checkerboard_joint_paper`](lean/StarCertificate/ThroughSeven.lean#L35) |
+Open [DEPENDENCIES.html](DEPENDENCIES.html) **locally in a browser** to see Lean’s printed types, axiom lists and actual references. The page works offline in English and Chinese. Both [English](DEPENDENCIES.svg) and [Chinese](DEPENDENCIES-zh.svg) SVGs link to the explorer when opened beside it. GitHub readers can follow [15 selected proof paths](PROOF_PATHS.md) directly to source lines.
 
-For checkerboard sampling, fix the protocol before drawing the Gaussian tensors. The protocol may adapt to earlier measurement outcomes. The proof covers the full parameter range above. The [105 individual pairs](evidence/joint/paper/parameters.tsv) are additional checks.
+The [67 main entries](ENTRY_POINTS.tsv) include formal clauses and regression tests. The [60 supporting results](SUPPORTING.tsv) have separate proofs. For example, [Theorem 1](lean/MAIN_THEOREMS.md#1-actual-prefix-locality-implies-efficient-norm-approximation) assumes actual-prefix locality. [Theorem 3](lean/MAIN_THEOREMS.md#3-full-torus-at-bond-dimension-five) proves the required local estimates at $D=5$ under the Gaussian law.
 
-The [66 entries](ENTRY_POINTS.tsv) include auxiliary statements and regression checks. The [60 supporting results](SUPPORTING.tsv) have a separate audit.
+The [joint audit](evidence/summary.json) covers 4,303 modules and 1,019,521 project declarations, including 614,362 theorems. It rejects project axioms and any axiom outside `propext`, `Classical.choice` and `Quot.sound`. All 15 proofs pass without `sorry`. The [105 checkerboard cases](evidence/joint/paper/parameters.tsv) test specializations of the [quantified result](lean/StarCertificate/ThroughSeven.lean#L35).
 
-Open [DEPENDENCIES.html](DEPENDENCIES.html) **locally in a browser** to see source locations, Lean statements and reference paths offline. To trace the D = 5 proof to its local estimates from the repository root, run
+## Check the evidence offline
 
-```sh
-python3 -B lean/release/routes.py fd:thm:fivefull FrontierGaussianLocalBounds
-```
-
-## Check the recorded results
-
-From the repository root on Linux or macOS, use Python 3.9 or later. This check needs only the standard library. On Windows, use WSL with LF line endings.
+From the project root, use Python 3.9 or later with its standard library.
 
 ```sh
 python3 -B verify.py
 ```
 
-The check verifies the [source and evidence hashes](SHA256SUMS), compares the two [recorded runs](evidence/runs.json) and recreates the maps and indexes. The [main](evidence/joint/paper/theorems.tsv) and [supporting](evidence/refinements/theorems.tsv) axiom lists use only `propext`, `Classical.choice` and `Quot.sound`. The audits also scan the sources for proof placeholders.
-
-In a full copy, `generated/` sits alongside `lean/` and `evidence/`. If present, the same command checks all 2,170 files in `generated/`. Git tracks the source, generators and audit records. The generated files ship in **PEPSProofs-v1.0.zip**.
-
-If you have the ZIP in the repository root, this command extracts and checks it in a temporary directory.
+This checks hashes, reconstructs the audit logs and regenerates the maps. Git contains the sources, generators and evidence. **PEPSProofs-v1.1.zip** adds 2,170 generated files. The same command checks them in an extracted copy. To compare the full ZIP with a checkout, place the ZIP in the checkout root and run
 
 ```sh
-python3 -B verify.py --archive PEPSProofs-v1.0.zip
+python3 -B verify.py --archive PEPSProofs-v1.1.zip
 ```
 
-The [ZIP checksum](PEPSProofs-v1.0.zip.sha256) applies only to the full release asset. GitHub’s automatic source archives contain the Git files. Both offline checks read saved Lean output. The two recorded audits extracted labels from the manuscript. This edition reads those labels from the index. All Lean sources and original audit records are unchanged.
+## Run Lean again
 
-## Rebuild with Lean
-
-For a fresh check, run both commands from the repository root on Linux. The first command creates a new sibling directory and regenerates the numerical certificates. The second checks the supporting proofs against that build.
+A fresh build requires a Linux server and a new destination. Read the [build guide](lean/release/README.md) for prerequisites, resource use and the option to reuse a verified core. The [toolchain](lean/lean-toolchain) fixes Lean 4.36.0-rc1 and the [Lake lockfile](lean/lake-manifest.json) pins mathlib, TNLean and the other dependencies.
 
 ```sh
-python3 -B lean/release/replay.py ../PEPSProofs-fresh --jobs 4 --threads 8
-python3 -B lean/release/refinements.py ../PEPSProofs-fresh
+python3 -B lean/flagship/rebuild.py ../PEPSProofs-fresh --jobs 4 --threads 8
 ```
 
-Use a new destination each time. This is a server-scale computation. Read the [rebuild instructions](lean/release/README.md#2-rebuild-the-entire-proof) for prerequisites and resource use. The [toolchain](lean/lean-toolchain) pins Lean 4.36.0-rc1 and the [Lake manifest](lean/lake-manifest.json) pins mathlib, TNLean and the other dependencies.
-
-## Citation and license
-
-[Citation metadata](CITATION.cff) identifies the software version. The project’s code and certificate generators use [Apache-2.0](LICENSE). The manuscript and external dependencies retain their [respective rights and licenses](lean/THIRD_PARTY.md).
+[Version history](CHANGELOG.md) · [Citation metadata](CITATION.cff) · [Apache-2.0](LICENSE) · [Third-party notices and manuscript rights](lean/THIRD_PARTY.md)

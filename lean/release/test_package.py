@@ -3,8 +3,11 @@
 from __future__ import annotations
 
 import copy
+import hashlib
+import importlib.util
 import json
 from pathlib import Path
+import stat
 import tempfile
 import unittest
 from unittest.mock import patch
@@ -88,7 +91,7 @@ class PackageTest(unittest.TestCase):
 
     def overview_data(self):
         """Use the reviewed entry lists and small synthetic paths, without a replay."""
-        mapping = common.main_map()
+        mapping = diagram.main_map()
         self.assertEqual(list(mapping), list(diagram.SELECTION))
         owners = refinements.names()
         self.assertEqual(set(owners.values()), set(diagram.SUPPORT))
@@ -107,7 +110,7 @@ class PackageTest(unittest.TestCase):
         labels, support = [], []
         for key, (en, zh, n, dep, _) in diagram.SELECTION.items():
             sample = "PEPSProofs." + n
-            lemma = sample.rsplit(".", 1)[0] + "." + dep
+            lemma = "PEPSProofs." + dep if dep.startswith("Flagship.") else sample.rsplit(".", 1)[0] + "." + dep
             labels.append({"key": key, "title": [en, zh], "sample": sample, "lemma": lemma,
                            "entries": entries(mapping[key], sample, lemma, 1)})
         for stem, (en, zh, short) in diagram.SUPPORT.items():
@@ -116,7 +119,7 @@ class PackageTest(unittest.TestCase):
             ref, kind = diagram.SUPPORT_REFERENCES[stem]
             self.assertEqual(kind, int(stem not in ("Registers", "CostBounds")), stem)
             support.append({"key": "support:" + stem, "title": [en, zh], "sample": sample,
-                            "entries": entries(group, sample, ref, kind)})
+                            "lemma": ref, "entries": entries(group, sample, ref, kind)})
         counts = (36796, 7064, 11835, 19460, 21245, 29692, 40342, 44847)
         tables = [{"star": k, "rows": str(n)} for k, n in zip(common.star.STARS, counts)]
         pars = [(d, p, axioms) for d, p in common.coverage.parameter_cases()]
@@ -126,15 +129,15 @@ class PackageTest(unittest.TestCase):
         data = self.overview_data()
         ranges = diagram.review_positions()
         self.assertEqual([row["key"] for row in data["labels"]], list(ranges))
-        self.assertEqual(ranges["thm:A"][:2], (1178, 1185))
-        self.assertEqual(ranges["bias:thm:constant"][:2], (1734, 1750))
+        self.assertEqual(ranges["thm:A"][:2], (1090, 1097))
+        self.assertEqual(ranges["bias:thm:constant"][:2], (1687, 1703))
         review = package.read(common.LEAN / "MAIN_THEOREMS.md").splitlines()
         for key, (start, end, row) in ranges.items():
             self.assertIn(key, review[row - 1])
             self.assertIn(f"lines {start}–{end}", review[row - 1])
         self.assertEqual(diagram.source_location(diagram.CHECKER, "ThroughSeven"),
                          ("lean/StarCertificate/ThroughSeven.lean", 35))
-        for section, groups, total in (("labels", 14, 66), ("support", 7, 60)):
+        for section, groups, total in (("labels", 15, 67), ("support", 7, 60)):
             self.assertEqual(len(data[section]), groups)
             self.assertEqual(sum(len(g["entries"]) for g in data[section]), total)
         rows = data["labels"] + data["support"]
@@ -148,7 +151,7 @@ class PackageTest(unittest.TestCase):
                 self.assertIn("2026-12-18", visible)
                 groups = root.findall(svg + "g[@data-key]")
                 self.assertEqual([g.get("data-key") for g in groups], [r["key"] for r in rows])
-                self.assertEqual(len(list(root.iter(svg + "a"))), 126)
+                self.assertEqual(len(list(root.iter(svg + "a"))), 127)
                 # A numerical certificate should not make its theorem look like a warning.
                 # Compare like-numbered stripes while allowing different entry counts.
                 for i, group in enumerate(groups[:len(data["labels"])]):
@@ -165,7 +168,7 @@ class PackageTest(unittest.TestCase):
                     with self.subTest(key=key):
                         self.assertIn(row["title"][int(zh)], "".join(group.itertext()))
                         self.assertEqual(group.get("data-count"), str(len(row["entries"])))
-                        if "lemma" in row:
+                        if not key.startswith("support:"):
                             reference, theorem = row["lemma"], 1
                         else:
                             reference, theorem = diagram.SUPPORT_REFERENCES[key.removeprefix("support:")]
@@ -388,6 +391,47 @@ class PackageTest(unittest.TestCase):
             package.copy_files({"other": link}, out)
         with self.assertRaises(ValueError):
             package.write_zip(out, self.tmp / "test.zip")
+
+    def test_archive_reader_rejects_changed_or_extra_members(self):
+        spec = importlib.util.spec_from_file_location("verify_v11", common.ROOT / "verify.py")
+        public = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(public)
+        name = "generated/small.lean"
+        expected = {name: hashlib.sha256(b"test").hexdigest()}
+        path = self.tmp / "fixture.zip"
+        def create(entries):
+            with zipfile.ZipFile(path, "w") as archive:
+                for rel, kind, data in entries:
+                    item = zipfile.ZipInfo("test/" + rel)
+                    item.external_attr = ((kind | 0o644) << 16)
+                    item.compress_type = zipfile.ZIP_DEFLATED
+                    archive.writestr(item, data)
+        normal = (name, stat.S_IFREG, b"test")
+        create([normal])
+        public.read_zip(path, "test", expected, self.tmp / "ok")
+        self.assertEqual((self.tmp / "ok" / name).read_bytes(), b"test")
+        for i, entries in enumerate(([], [normal, ("extra", stat.S_IFREG, b"x")],
+                                     [("../other", stat.S_IFREG, b"test")],
+                                     [(name, stat.S_IFLNK, b"test")],
+                                     [(name, stat.S_IFREG, b"forged")])):
+            create(entries)
+            with self.subTest(mutation=i), self.assertRaises(ValueError):
+                public.read_zip(path, "test", expected, self.tmp / str(i))
+        self.assertFalse((self.tmp / "other").exists())
+
+    def test_publication_contract(self):
+        files = package.publication()
+        self.assertEqual(package.NAME, "PEPSProofs-v1.1")
+        self.assertEqual(len([k for k in files if k.startswith("lean/PEPSProofs/LowCorner")]), 57)
+        self.assertTrue({"evidence/summary.json", "evidence/core-summary.json",
+                         "evidence/worker-logs.sha256", "lean/flagship/CountComparisons.lean",
+                         "lean/flagship/rebuild.py", "lean/flagship/Report.lean",
+                         "lean/flagship/FlagshipPaper.lean", "lean/flagship/theorem_index.tsv",
+                         "evidence/Report.log", "evidence/direct-uses.tsv",
+                         "GENERATED.sha256", *package.MAPS} <= files.keys())
+        self.assertFalse(any(k.endswith((".tex", ".bbl", ".bib", ".zip", ".pyc", ".pdf"))
+                             or ".lake/" in k for k in files))
+        self.assertEqual(len(common.read_hashes(common.ROOT / "GENERATED.sha256")), 2170)
 
     def test_reject_wrong_document_line(self):
         for path in ("README.md", "PROOF_PATHS.md", "lean/release/README.md", "lean/MAIN_THEOREMS.md",
