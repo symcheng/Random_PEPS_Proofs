@@ -1,0 +1,8 @@
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.contract_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.det_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.expand_at_label' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.det_expand' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.sum_root_masks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.det_survivors' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked axioms for 1629 PEPSProofs theorem declarations
+Checked 23 direct dependencies for D = 7 coefficient determinant grouped by surviving supports

@@ -1,0 +1,7 @@
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.outside_dark_table' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.joint_pair_table' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.Fits.dark' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.Fits.dimer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.nonsensitive_fits' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked axioms for 53769 PEPSProofs theorem declarations
+Checked 19 direct dependencies for the product comparison and classification of sensitive receipts.

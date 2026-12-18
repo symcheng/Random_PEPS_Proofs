@@ -1,0 +1,7 @@
+'PEPSProofs.ReadoutBorn.SevenBoundary.route_site' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.route_sites' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.move_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.route_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.shared_by_route' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked axioms for 55280 PEPSProofs theorem declarations
+Checked 15 direct dependencies for Induction over every checkerboard route with the nine mixed dimer estimates as input

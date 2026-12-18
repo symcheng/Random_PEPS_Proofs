@@ -1,0 +1,8 @@
+'PEPSProofs.ReadoutBorn.CheckerboardEight.log_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardEight.area_margin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardEight.margin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardEight.polygon_log' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardEight.law_log' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardEight.law_decay' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked axioms for 50672 PEPSProofs theorem declarations
+Checked 16 direct dependencies for D = 8: transfer the two polygon logarithms and absorb all losses.

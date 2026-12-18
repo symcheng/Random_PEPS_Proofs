@@ -1,0 +1,9 @@
+'PEPSProofs.ReadoutBorn.SevenBoundary.readBond_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.delivered_relabel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.exchange_overlay' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.frontier_measurable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.frontier_relabel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.frontier_same' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.frontier_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked axioms for 2452 PEPSProofs theorem declarations
+Checked 17 direct dependencies for transport of the residual graph with old inputs and one marked direction

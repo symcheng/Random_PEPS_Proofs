@@ -1,0 +1,10 @@
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.trace_covers_single' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.both_traced' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.trace_joined' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.joined_block' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.afterSeed_weaken' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.donor_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked axioms for 53711 PEPSProofs theorem declarations
+Checked 15 direct dependencies for conditional inverse moments on original two-site cuts.

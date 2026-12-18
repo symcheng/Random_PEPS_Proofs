@@ -1,0 +1,9 @@
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.deleteSlot_symm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.deleteSlot_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.deleteSlot_fixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.deleteSlot_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.deleteSlot_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.loops_delete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.loops_delete_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked axioms for 52445 PEPSProofs theorem declarations
+Checked 18 direct dependencies for Audit the deletion of one uncrossed label at each end of a bond.

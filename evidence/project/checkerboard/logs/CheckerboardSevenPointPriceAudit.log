@@ -1,0 +1,7 @@
+'PEPSProofs.ReadoutBorn.SevenBoundary.point_tariffs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.point_capacity' depends on axioms: [propext, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.point_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.traced_point_price' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.mixed_point_price' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked axioms for 54831 PEPSProofs theorem declarations
+Checked 11 direct dependencies for the singleton tariff in both sharp and traced branches, with or without an observation

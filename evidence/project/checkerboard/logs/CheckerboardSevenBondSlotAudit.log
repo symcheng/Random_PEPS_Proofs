@@ -1,0 +1,13 @@
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.slot_inactive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.slot_active' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.entries_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.slotProduct_expand' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.entries_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.slotProduct_integrable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.slotProduct_integral' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Checked axioms for 1814 PEPSProofs theorem declarations
+Checked 21 direct dependencies for Centered Gram slots and the native site integral at fixed bond labels.

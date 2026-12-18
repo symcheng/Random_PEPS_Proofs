@@ -1,0 +1,8 @@
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.initialMass_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.initialMass_free' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.exists_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.KernelBudget.mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.chain_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.realize_strip' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked axioms for 53749 PEPSProofs theorem declarations
+Checked 20 direct dependencies for The initial mass and alternating transfer produce a common path for a weighted family of strips.

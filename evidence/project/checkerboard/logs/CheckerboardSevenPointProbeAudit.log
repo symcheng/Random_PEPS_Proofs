@@ -1,0 +1,6 @@
+'PEPSProofs.ReadoutBorn.SevenBoundary.probe_matrix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.probe_gram' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.point_probe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.probe_average' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked axioms for 3057 PEPSProofs theorem declarations
+Checked 15 direct dependencies for the singleton probe for arbitrary incoming purifications with trace one almost surely

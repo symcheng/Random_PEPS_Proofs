@@ -1,0 +1,35 @@
+'PEPSProofs.ReadoutBorn.SevenGiftCertificate.TracedDimer.energy_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenGiftCertificate.TracedDimer.energy_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenGiftCertificate.TracedDimer.moment_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenGiftCertificate.TracedDimer.gift_trace' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenGiftCertificate.TracedDimer.pair_measurable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenGiftCertificate.TracedDimer.pair_psd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenGiftCertificate.TracedDimer.pair_trace' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenGiftCertificate.TracedDimer.one_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenGiftCertificate.TracedDimer.two_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenGiftCertificate.TracedDimer.one_mono' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenGiftCertificate.TracedDimer.two_mono' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Checked axioms for 976 PEPSProofs theorem declarations
+Checked 35 direct dependencies for row monotonicity for both original Gaussian laws.

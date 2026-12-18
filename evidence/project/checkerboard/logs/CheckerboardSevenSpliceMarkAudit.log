@@ -1,0 +1,6 @@
+'PEPSProofs.ReadoutBorn.SevenBoundary.mem_others' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.sorted_mark' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.sorted_other' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.overlay_sorted' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked axioms for 2526 PEPSProofs theorem declarations
+Checked 10 direct dependencies for one marked edge among the actual joining bonds

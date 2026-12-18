@@ -1,0 +1,16 @@
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.leftSpin_conj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.sector_conj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.kernel_comm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.kernelNumerator_comm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.gaugeData_bounded' does not depend on any axioms
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.sevenGauge_le_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.massNumerator_parent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.massNumerator_balance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Checked axioms for 52391 PEPSProofs theorem declarations
+Checked 31 direct dependencies for Endpoint reversal, upper gauge bounds and detailed balance for exact orbit masses.

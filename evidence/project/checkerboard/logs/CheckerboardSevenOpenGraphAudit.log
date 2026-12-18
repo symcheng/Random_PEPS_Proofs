@@ -1,0 +1,5 @@
+'PEPSProofs.ReadoutBorn.SevenBoundary.kernel_measurable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.at_endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.inactive_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked axioms for 1962 PEPSProofs theorem declarations
+Checked 8 direct dependencies for graph cut labels, measurability and identity support

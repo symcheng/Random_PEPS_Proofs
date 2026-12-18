@@ -1,0 +1,32 @@
+'PEPSProofs.ReadoutBorn.SevenGiftCertificate.Retained.continuous_rows' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenGiftCertificate.Retained.rows_rotate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenGiftCertificate.Retained.continuous_dataGram' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenGiftCertificate.Retained.dataGram_rotate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenGiftCertificate.Retained.block_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenGiftCertificate.Retained.block_rotate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenGiftCertificate.Retained.block_trace' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenGiftCertificate.Retained.measurable_contraction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenGiftCertificate.Retained.measurable_block' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenGiftCertificate.Retained.gaussian_block' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Checked axioms for 638 PEPSProofs theorem declarations
+Checked 28 direct dependencies for Gram-conditioned Gaussian transfer

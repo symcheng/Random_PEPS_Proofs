@@ -1,0 +1,7 @@
+'PEPSProofs.ReadoutBorn.TenReturnData.packedShiftMemo_cert' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.TenReturnData.packedPlusMemo_cert' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.closingBatch_verified' depends on axioms: [propext]
+'PEPSProofs.ReadoutBorn.closingCenters_verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.closingStrips_verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.polygonSeries_seven' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked 48 direct dependencies for all directional profiles and the final series

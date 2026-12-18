@@ -1,0 +1,6 @@
+'PEPSProofs.ReadoutBorn.SevenBoundary.receiving_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.receiving_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.receiving_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.drop_block' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked axioms for 2507 PEPSProofs theorem declarations
+Checked 17 direct dependencies for the unmarked transfer with arbitrary correlated spectators

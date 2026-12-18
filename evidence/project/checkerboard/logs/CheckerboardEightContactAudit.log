@@ -1,0 +1,6 @@
+'PEPSProofs.ReadoutBorn.CheckerboardEight.fourth_eight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardEight.conditional_fourth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardEight.fourth_closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardEight.fourth_single' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked axioms for 3423 PEPSProofs theorem declarations
+Checked 12 direct dependencies for D = 8 fourth moment for a closed leg

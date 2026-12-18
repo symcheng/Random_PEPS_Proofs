@@ -1,0 +1,7 @@
+'PEPSProofs.ReadoutBorn.SevenBoundary.moment_le_columns' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.integrate_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.by_output' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.moment_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.by_site' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked axioms for 295 PEPSProofs theorem declarations
+Checked 12 direct dependencies for integration over independent sites and finite open assignments

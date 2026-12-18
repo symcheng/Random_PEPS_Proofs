@@ -1,0 +1,10 @@
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.effects_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.weightsEight_slot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.effects_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.effects_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.coeff_price' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.price_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.physical_price' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.masks_price' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked axioms for 52042 PEPSProofs theorem declarations
+Checked 27 direct dependencies for Physical weights with sharp history and the exact trace factor at unreported nonroot sites.

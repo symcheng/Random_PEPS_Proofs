@@ -1,0 +1,7 @@
+'PEPSProofs.ReadoutBorn.SevenBoundary.siteCoeff_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.site_expand' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.residual_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.coefficient_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.kernel_expand' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked axioms for 1973 PEPSProofs theorem declarations
+Checked 14 direct dependencies for active coordinate support and exact Gaussian expansion

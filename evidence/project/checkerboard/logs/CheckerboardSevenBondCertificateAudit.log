@@ -1,0 +1,13 @@
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.driftPrices_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.driftIndex_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.sevenPotential_free' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.seven_window_budget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.joint_of_certificate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Checked axioms for 53843 PEPSProofs theorem declarations
+Checked 17 direct dependencies for The fixed D=7 laws and potentials leave three finite checks and the routed Gaussian bounds.

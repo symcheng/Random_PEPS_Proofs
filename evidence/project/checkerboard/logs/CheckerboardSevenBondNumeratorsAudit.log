@@ -1,0 +1,7 @@
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.freeValue_empty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.freeNumerator_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.sectorNumerator_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.kernelNumerator_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.massNumerator_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked axioms for 52341 PEPSProofs theorem declarations
+Checked 17 direct dependencies for Integer numerators in the paired-edge kernel and the orbit masses at dimension seven.

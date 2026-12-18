@@ -1,0 +1,9 @@
+'PEPSProofs.ReadoutBorn.SevenBoundary.array_reindex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.array_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.array_family_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.array_vacuum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.array_link' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.array_links' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.count_arrays' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked axioms for 54857 PEPSProofs theorem declarations
+Checked 26 direct dependencies for invariance under reordering independent incoming edges at the black endpoint

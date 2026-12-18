@@ -1,0 +1,10 @@
+'PEPSProofs.ReadoutBorn.CheckerboardDirect.weight_rpow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardDirect.weighted_second' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardDirect.holder_le_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardDirect.holder' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardDirect.cancellation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardDirect.term_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardDirect.deletion_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardDirect.support' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked axioms for 3398 PEPSProofs theorem declarations
+Checked 19 direct dependencies for direct binary contributions under the actual exterior law

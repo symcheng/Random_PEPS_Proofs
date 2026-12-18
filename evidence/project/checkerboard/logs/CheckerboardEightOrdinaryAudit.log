@@ -1,0 +1,6 @@
+'PEPSProofs.ReadoutBorn.CheckerboardEight.paid_empty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardEight.ordinary_block' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardEight.ordinary_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardEight.core_price' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked axioms for 3579 PEPSProofs theorem declarations
+Checked 12 direct dependencies for D = 8 ordinary deletion order and induced-edge charges

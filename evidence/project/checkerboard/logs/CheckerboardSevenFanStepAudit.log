@@ -1,0 +1,9 @@
+'PEPSProofs.ReadoutBorn.SevenBoundary.next_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.next_measurable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.send_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.attach_joint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.advance_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.next_weighted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.send_pending' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked axioms for 2733 PEPSProofs theorem declarations
+Checked 22 direct dependencies for carry old weights and append the independent marked input to the pending law

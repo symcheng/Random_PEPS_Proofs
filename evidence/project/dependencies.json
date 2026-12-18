@@ -1,0 +1,16 @@
+{
+  "Cli": "34d2efffcb6dc8d5f3537cf6a7f88bfaa999ec49",
+  "Gametheory": "439aaeb9caa7a7f943f9e72afc77751cbc5b0098",
+  "LeanSearchClient": "9d39f9bb0c30aa2f6200808805ff16e6ce950890",
+  "Qq": "6d26f8bb4b2bb78f929ad160feac508866821316",
+  "TNLean": "d9dca2ed9ef2f1804fbd7eb192560d54fa144c2c",
+  "aesop": "cbdde3aa2665915fb286c48bcd4cdf885c629511",
+  "batteries": "4453b52d2468f4c346a8711d728c0742e7483c9b",
+  "checkdecls": "3d425859e73fcfbef85b9638c2a91708ef4a22d4",
+  "cslib": "acab13b776722f5efa897c780d6fa1a3069d709e",
+  "importGraph": "b3cc36c295aa5e3e3c0197b09a6556298e710447",
+  "mathlib": "625d8914199bc567cca9b91f90e8e5afafa5ae51",
+  "plausible": "c2d7840c65673533e15b499f25beecdc6227f7d8",
+  "proofwidgets": "17137fad38a2cc782ff00b323a13c3a991d085ab",
+  "qiclean": "75609ecbfc3bc5617cdaaafbb3520ca3512c6a9e"
+}

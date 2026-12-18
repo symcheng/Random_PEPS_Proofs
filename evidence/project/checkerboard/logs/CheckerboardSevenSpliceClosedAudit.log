@@ -1,0 +1,7 @@
+'PEPSProofs.ReadoutBorn.SevenBoundary.labels_closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.start_labels' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.vacuum_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.start_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.charge_initial' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked axioms for 2100 PEPSProofs theorem declarations
+Checked 16 direct dependencies for the original closed labels at the all-zero external input

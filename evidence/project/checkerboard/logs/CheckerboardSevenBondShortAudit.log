@@ -1,0 +1,7 @@
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.move_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.empty_of_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.paid_recipient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.single_sender' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.short_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked axioms for 53742 PEPSProofs theorem declarations
+Checked 19 direct dependencies for all segments of at most two vertices ending in a positive receipt.

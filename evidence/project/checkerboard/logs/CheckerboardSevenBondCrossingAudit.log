@@ -1,0 +1,9 @@
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.crossedSlots' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.crossing_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.crossing_cycles' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.fill_crossing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.crossing_disjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.loops_fill' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.loops_full' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked axioms for 52417 PEPSProofs theorem declarations
+Checked 18 direct dependencies for Audit fixed labels and the distance formula for all eight crossings.

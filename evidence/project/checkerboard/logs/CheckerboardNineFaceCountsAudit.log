@@ -1,0 +1,12 @@
+'PEPSProofs.ReadoutBorn.CheckerboardNine.face_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardNine.color_compatible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardNine.edge_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardNine.sum_square_edges' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardNine.corner_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardNine.sum_touches' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardNine.sum_hits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardNine.square_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardNine.sum_turn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardNine.sum_outside' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked axioms for 2755 PEPSProofs theorem declarations
+Checked 20 direct dependencies for D = 9 exact turn and exterior edge sums in every orientation

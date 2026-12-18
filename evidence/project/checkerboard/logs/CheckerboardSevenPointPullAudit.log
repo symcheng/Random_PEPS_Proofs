@@ -1,0 +1,6 @@
+'PEPSProofs.ReadoutBorn.SevenBoundary.slots_coord' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.slots_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.point_measurable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.point_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked axioms for 2643 PEPSProofs theorem declarations
+Checked 14 direct dependencies for the independent row matrix and the active point moment under the actual graph law

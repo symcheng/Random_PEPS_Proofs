@@ -1,0 +1,3 @@
+'PEPSProofs.ReadoutBorn.sparse_with_circuit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.dense_pair_with_circuit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.dense_sampler_with_circuit' depends on axioms: [propext, Classical.choice, Quot.sound]

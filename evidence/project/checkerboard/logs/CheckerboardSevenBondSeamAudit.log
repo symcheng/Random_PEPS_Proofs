@@ -1,0 +1,12 @@
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.seamMax_ge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.seamWeight_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.seamWeight_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.cut_edges' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.seam_cancel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.field_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.field_sum_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.lifted_field_sum_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Checked axioms for 52527 PEPSProofs theorem declarations
+Checked 33 direct dependencies for Bound the opened interior bonds using four incident legs per vertex and the finite kernel maximum.

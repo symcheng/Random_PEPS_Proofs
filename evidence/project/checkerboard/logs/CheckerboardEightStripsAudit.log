@@ -1,0 +1,6 @@
+'PEPSProofs.ReadoutBorn.CheckerboardEight.strip_color' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardEight.strip_balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardEight.orbit_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardEight.total_difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked axioms for 2556 PEPSProofs theorem declarations
+Checked 8 direct dependencies for D = 8: joint translation of the word and its checkerboard color.

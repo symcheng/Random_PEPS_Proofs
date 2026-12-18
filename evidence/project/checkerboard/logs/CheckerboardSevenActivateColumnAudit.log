@@ -1,0 +1,6 @@
+'PEPSProofs.ReadoutBorn.SevenBoundary.column_gram' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.column_insert_mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.column_insert_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.column_insert' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked axioms for 1997 PEPSProofs theorem declarations
+Checked 13 direct dependencies for conditional Jensen on one site of the genuine graph column

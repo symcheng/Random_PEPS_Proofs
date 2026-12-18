@@ -1,0 +1,5 @@
+'PEPSProofs.ReadoutBorn.SevenBoundary.pair_exchange' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.pair_reindex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.pair_replace' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked axioms for 2155 PEPSProofs theorem declarations
+Checked 10 direct dependencies for exchanging and renumbering a contracted bond while retaining the full input

@@ -1,0 +1,5 @@
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.shape_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.momentTail_uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.joint_of_checks' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked axioms for 52878 PEPSProofs theorem declarations
+Checked 18 direct dependencies for uniform exterior tails and joint sampling from the four D=7 checks

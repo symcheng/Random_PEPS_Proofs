@@ -1,0 +1,13 @@
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.leg_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.leg_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.entry_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.coefficients_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.coefficients_congr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.coefficients_update' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.coefficients_restrict' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Checked axioms for 1671 PEPSProofs theorem declarations
+Checked 22 direct dependencies for Identity background and transposed bond coordinates on a general finite graph

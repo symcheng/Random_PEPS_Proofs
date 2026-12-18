@@ -1,0 +1,6 @@
+'PEPSProofs.ReadoutBorn.SevenBoundary.earlier_closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.piece_charge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.mixed_charge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.traced_charge' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked axioms for 2034 PEPSProofs theorem declarations
+Checked 10 direct dependencies for mixed and fully traced conditional estimates for one common D=7 segment

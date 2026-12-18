@@ -1,0 +1,4 @@
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.certifiedSpinChecks' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Checked 148 spin parents, 11026 direct pairs, 1975004 terms, 247296 blocks

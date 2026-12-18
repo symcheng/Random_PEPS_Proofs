@@ -1,0 +1,7 @@
+'PEPSProofs.ReadoutBorn.CheckerboardEight.beta_fifteen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardEight.inverse_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardEight.angle_fourth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardEight.small_price' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardEight.small_dimer' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked axioms for 2427 PEPSProofs theorem declarations
+Checked 16 direct dependencies for angular remainder and the (8,16) and (16,16) fourth moments

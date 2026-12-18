@@ -1,0 +1,6 @@
+'PEPSProofs.ReadoutBorn.SevenBoundary.vacant_entry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.vacant_stock' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.budget_empty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.budget_begin' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked axioms for 55250 PEPSProofs theorem declarations
+Checked 10 direct dependencies for Start the route with no labels and finish on the empty open region

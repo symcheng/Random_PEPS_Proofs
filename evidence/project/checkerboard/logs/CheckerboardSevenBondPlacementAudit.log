@@ -1,0 +1,10 @@
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.strip_pixel' depends on axioms: [propext]
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.observe_pixel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.strip_observe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.strip_alternates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.strip_coords' depends on axioms: [propext, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.strip_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.strips_match' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.strips_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked axioms for 53772 PEPSProofs theorem declarations
+Checked 22 direct dependencies for Both strip orientations cover the torus and identify each connected support with its root fixed.

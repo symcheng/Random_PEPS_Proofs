@@ -1,0 +1,12 @@
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.pair_network' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.delta_network' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.group_legs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.sum_legs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.contract_coefficients' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.normalized_coefficients' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Checked axioms for 1679 PEPSProofs theorem declarations
+Checked 22 direct dependencies for Change of basis on a finite graph and normalization per edge

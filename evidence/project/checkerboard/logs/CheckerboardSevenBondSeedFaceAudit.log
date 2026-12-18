@@ -1,0 +1,6 @@
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.seedFace_sites' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.shiftFace_sites' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.orient_seed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.seed_face_moments' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked axioms for 3915 PEPSProofs theorem declarations
+Checked 10 direct dependencies for Audit the actual seed moments on all orientations of a selected torus face.

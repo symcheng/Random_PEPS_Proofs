@@ -1,0 +1,8 @@
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.ballPairCost_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.sharp_enlarge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.outside_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.ball_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked axioms for 53631 PEPSProofs theorem declarations
+Checked 16 direct dependencies for Audit no-gift dimer reductions outside the approximation ball.

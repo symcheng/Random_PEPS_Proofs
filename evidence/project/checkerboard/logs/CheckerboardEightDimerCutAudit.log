@@ -1,0 +1,7 @@
+'PEPSProofs.ReadoutBorn.CheckerboardEight.mark_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardEight.dim_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardEight.active_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardEight.inactive_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardEight.dimer_of_active' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked axioms for 53325 PEPSProofs theorem declarations
+Checked 19 direct dependencies for D = 8 pair bound on both sides of the ball boundary

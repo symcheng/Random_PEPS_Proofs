@@ -1,0 +1,8 @@
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.shift_opposite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.strip_cancels' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.drift_cancels' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.stencil_indices' depends on axioms: [propext]
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.drift_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.drift_blank' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked axioms for 53664 PEPSProofs theorem declarations
+Checked 15 direct dependencies for horizontal and vertical cancellation for the two retained orientations

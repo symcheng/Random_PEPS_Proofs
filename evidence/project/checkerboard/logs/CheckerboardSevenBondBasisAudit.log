@@ -1,0 +1,15 @@
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.bondIndex_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.bondObservable_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.bondObservable_hermitian' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.bondObservable_trace' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.kernel_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.bond_resolution' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.kernel_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked axioms for 70 PEPSProofs theorem declarations
+Checked 17 direct dependencies for Hermitian bond basis and transposed endpoint resolution

@@ -1,0 +1,8 @@
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.gaugeData_size' depends on axioms: [propext]
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.gaugeData_positive' does not depend on any axioms
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.sevenGauge_pos' depends on axioms: [propext, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.sevenGauge_spin_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Checked axioms for 52376 PEPSProofs theorem declarations
+Checked 11 direct dependencies for Actual positive black and white gauges in the 148 representative order.

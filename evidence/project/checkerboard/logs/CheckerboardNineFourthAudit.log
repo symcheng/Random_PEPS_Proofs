@@ -1,0 +1,8 @@
+'PEPSProofs.ReadoutBorn.CheckerboardNine.Fourth.append' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardNine.fourth_contacts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardNine.fourth_inactive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardNine.trace_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardNine.fourth_path' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardNine.fourth_single' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked axioms for 2920 PEPSProofs theorem declarations
+Checked 13 direct dependencies for D = 9 composition and initial path

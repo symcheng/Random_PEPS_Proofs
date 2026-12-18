@@ -1,0 +1,11 @@
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.match_eliminate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.left_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.right_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.pairOf_index' depends on axioms: [propext, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.allowed_packed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.free_allowed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.pair_entry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.partial_resolution' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.free_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked axioms for 52155 PEPSProofs theorem declarations
+Checked 28 direct dependencies for Trace form of an arbitrary free subset of pairs and the slot matching equations.

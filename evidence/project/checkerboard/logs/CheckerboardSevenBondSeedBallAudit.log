@@ -1,0 +1,7 @@
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.seed_contact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.seed_ball_fourth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.ratio_fourth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.seed_power_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.seed_ball_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked axioms for 3843 PEPSProofs theorem declarations
+Checked 17 direct dependencies for Audit the sharp history conditional moment of the inactive-corner seed.

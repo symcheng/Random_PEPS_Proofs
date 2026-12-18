@@ -1,0 +1,6 @@
+'PEPSProofs.ReadoutBorn.CheckerboardNine.gamma_fourth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardNine.radial_fourth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardNine.beta_cancel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardNine.dimer_beta' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked axioms for 2369 PEPSProofs theorem declarations
+Checked 10 direct dependencies for fourth inverse moments of Gaussian dimers

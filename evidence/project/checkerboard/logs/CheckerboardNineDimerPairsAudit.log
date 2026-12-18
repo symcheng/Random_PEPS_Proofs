@@ -1,0 +1,6 @@
+'PEPSProofs.ReadoutBorn.CheckerboardNine.first_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardNine.pair_base' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardNine.pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardNine.pair_quarter' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked axioms for 2472 PEPSProofs theorem declarations
+Checked 7 direct dependencies for all 27 paired inverse charges in the independent D = 9 sampling profile

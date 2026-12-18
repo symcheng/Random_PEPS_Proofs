@@ -1,0 +1,9 @@
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.coreQ_cast' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.eulerQ_cast' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.driftQ_cast' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.spinQ_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.windowQ_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.costTest_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.cost_example' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked axioms for 53903 PEPSProofs theorem declarations
+Checked 20 direct dependencies for The rational test is sufficient for the exact signed window inequality, with the original slack.

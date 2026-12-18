@@ -1,0 +1,4 @@
+'PEPSProofs.ReadoutBorn.CheckerboardEight.checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardEight.spin_activity' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked axioms for 2524 PEPSProofs theorem declarations
+Checked 3 direct dependencies for all 294 D = 8 rows and the unconditional checkerboard spin estimate

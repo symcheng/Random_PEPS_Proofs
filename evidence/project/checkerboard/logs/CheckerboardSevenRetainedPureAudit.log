@@ -1,0 +1,20 @@
+'PEPSProofs.ReadoutBorn.SevenGiftCertificate.Retained.marginal_unit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenGiftCertificate.Retained.marginal_smul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenGiftCertificate.Retained.marginal_sample' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenGiftCertificate.Retained.continuous_partial' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenGiftCertificate.Retained.measurable_marginal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenGiftCertificate.Retained.haar_pure' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Checked axioms for 553 PEPSProofs theorem declarations
+Checked 19 direct dependencies for Haar law of a retained virtual marginal

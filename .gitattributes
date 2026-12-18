@@ -1,0 +1,11 @@
+* text=auto eol=lf
+# Preserve the exact release bytes even on checkouts with automatic CRLF conversion.
+lean/** -text
+notes/** -text
+evidence/** -text
+# A final tab marks an empty axiom list in column three of the audit table.
+evidence/project/checkerboard/checker-axioms.tsv whitespace=-blank-at-eol
+DEPENDENCIES* -text
+*.tsv -text
+PROOF_PATHS.md -text
+LICENSE -text

@@ -1,0 +1,8 @@
+'PEPSProofs.ReadoutBorn.SevenBoundary.mem_earlier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.earlier_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.denominator_powers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.powers_union' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.scaleAt_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.scaleAt_union' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked axioms for 2093 PEPSProofs theorem declarations
+Checked 16 direct dependencies for normalization of the actual earlier-closed column

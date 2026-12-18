@@ -1,0 +1,9 @@
+'PEPSProofs.ReadoutBorn.SevenBoundary.white_emission' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.white_gram' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.attach_density' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.array_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.array_measurable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.measurable_arrayMoment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.array_average' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked axioms for 3120 PEPSProofs theorem declarations
+Checked 23 direct dependencies for contraction with the white array and the full joint incoming Gram

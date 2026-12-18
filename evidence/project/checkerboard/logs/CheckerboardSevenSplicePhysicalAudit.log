@@ -1,0 +1,8 @@
+'PEPSProofs.ReadoutBorn.SevenBoundary.physical_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.active_vanish' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.launch_vanish' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.measurable_pivot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.pivot_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.pivot_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked axioms for 2547 PEPSProofs theorem declarations
+Checked 17 direct dependencies for the two physical rows of an active sender and the exact retained norm

@@ -1,0 +1,7 @@
+'PEPSProofs.ReadoutBorn.closingBudget_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.closingBudget_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.closingBudget_term' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.closingBudget_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.closingTailBudget_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.closingTailBudget_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked 10 direct dependencies for directional polygon prefix and tail budgets

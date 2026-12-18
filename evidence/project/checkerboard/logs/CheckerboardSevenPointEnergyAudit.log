@@ -1,0 +1,7 @@
+'PEPSProofs.ReadoutBorn.SevenBoundary.rows_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.point_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.scale_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.normalized_point' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.point_dim' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked axioms for 2622 PEPSProofs theorem declarations
+Checked 13 direct dependencies for the normalized singleton energy and actual row count

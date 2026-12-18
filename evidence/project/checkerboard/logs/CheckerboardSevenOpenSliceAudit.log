@@ -1,0 +1,10 @@
+'PEPSProofs.ReadoutBorn.SevenBoundary.weight_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.weight_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.slice_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.slice_scaled' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.slice_live' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.live_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.slice_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.split_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked axioms for 272 PEPSProofs theorem declarations
+Checked 19 direct dependencies for successive coordinate slices of a purified boundary

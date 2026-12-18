@@ -1,0 +1,9 @@
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.whiteSite_adj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.opened_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.torus_opening' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.fourth_opened' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.fourth_torus_opening' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Checked axioms for 52536 PEPSProofs theorem declarations
+Checked 20 direct dependencies for Open the actual torus. The same rooted lift bounds seam size and the marked fourth moment.

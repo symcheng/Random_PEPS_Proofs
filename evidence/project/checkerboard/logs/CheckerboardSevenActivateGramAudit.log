@@ -1,0 +1,5 @@
+'PEPSProofs.ReadoutBorn.SevenBoundary.away_insert' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.product_insert_mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.gram_insert_mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked axioms for 1982 PEPSProofs theorem declarations
+Checked 8 direct dependencies for conditional mean for cut Gram entries with all external labels fixed

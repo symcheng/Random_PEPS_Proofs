@@ -1,0 +1,9 @@
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.closure_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.final_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.middle_size' does not depend on any axioms
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.middle_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.middle_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.middle_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.prefix_of_counts' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked axioms for 47592 PEPSProofs theorem declarations
+Checked 16 direct dependencies for Isolate the 44 polygon count comparisons. The table arithmetic does not establish the count bounds.

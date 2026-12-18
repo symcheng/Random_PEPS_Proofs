@@ -1,0 +1,9 @@
+'PEPSProofs.ReadoutBorn.SevenBoundary.outer_sides' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.left_external' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.right_external' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.sides_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.plug_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.plug_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.field_union' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked axioms for 2024 PEPSProofs theorem declarations
+Checked 18 direct dependencies for actual TNLean gluing across a disjoint pair of regions

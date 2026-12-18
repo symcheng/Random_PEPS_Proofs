@@ -1,0 +1,5 @@
+'PEPSProofs.ReadoutBorn.SevenBoundary.purified_quotient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.trace_ne_of_deleted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.fixed_exterior' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked axioms for 2005 PEPSProofs theorem declarations
+Checked 10 direct dependencies for original contraction quotient for a fixed exterior and arbitrary refreshed graph

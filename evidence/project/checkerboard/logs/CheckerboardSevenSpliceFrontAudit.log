@@ -1,0 +1,7 @@
+'PEPSProofs.ReadoutBorn.SevenBoundary.carry_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.carry_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.carry_entry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.carry_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.marked_union' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked axioms for 2533 PEPSProofs theorem declarations
+Checked 13 direct dependencies for the actual marked frontier with one independent graph per side

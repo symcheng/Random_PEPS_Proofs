@@ -1,0 +1,7 @@
+'PEPSProofs.ReadoutBorn.SevenBoundary.sum_active' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.focus_entry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.focus_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.focus_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.measurable_focus' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked axioms for 2539 PEPSProofs theorem declarations
+Checked 15 direct dependencies for selecting the active row pair without changing the norm or energy

@@ -1,0 +1,6 @@
+'PEPSProofs.ReadoutBorn.CheckerboardNine.Fourth.weaken' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardNine.active_min' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardNine.dimer_of_active' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardNine.input_of_active' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked axioms for 53215 PEPSProofs theorem declarations
+Checked 12 direct dependencies for D = 9 reduction to the two active site fourth moment

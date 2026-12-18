@@ -1,0 +1,6 @@
+'PEPSProofs.ReadoutBorn.SevenBoundary.active_union' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.marked_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.initial_marked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.charge_marked' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked axioms for 2943 PEPSProofs theorem declarations
+Checked 14 direct dependencies for the marked transfer conditional on rotation covariance at one active site

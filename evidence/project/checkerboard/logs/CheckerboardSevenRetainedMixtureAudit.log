@@ -1,0 +1,29 @@
+'PEPSProofs.ReadoutBorn.SevenGiftCertificate.Retained.continuous_output' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenGiftCertificate.Retained.output_pure' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenGiftCertificate.Retained.output_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenGiftCertificate.Retained.spectral_weights' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenGiftCertificate.Retained.output_spectral' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenGiftCertificate.Retained.inverse_convex' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenGiftCertificate.Retained.output_jensen' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenGiftCertificate.Retained.haar_projector' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenGiftCertificate.Retained.haar_mixture' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Checked axioms for 616 PEPSProofs theorem declarations
+Checked 24 direct dependencies for mixed retained states and the independent donor inequality

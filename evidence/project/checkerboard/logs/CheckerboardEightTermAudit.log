@@ -1,0 +1,3 @@
+'PEPSProofs.ReadoutBorn.CheckerboardEight.term_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked axioms for 53134 PEPSProofs theorem declarations
+Checked 5 direct dependencies for D = 8 weighted term from two inverse ratios on one sample

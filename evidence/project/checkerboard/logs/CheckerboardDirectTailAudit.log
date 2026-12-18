@@ -1,0 +1,5 @@
+'PEPSProofs.ReadoutBorn.CheckerboardDirect.exterior_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardDirect.sum_price' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardDirect.summed' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked axioms for 3615 PEPSProofs theorem declarations
+Checked 10 direct dependencies for exterior sum with explicit polygon inputs

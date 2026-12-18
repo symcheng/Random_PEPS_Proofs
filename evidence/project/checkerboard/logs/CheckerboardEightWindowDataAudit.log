@@ -1,0 +1,5 @@
+'PEPSProofs.ReadoutBorn.CheckerboardEight.potential_free' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardEight.upper_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardEight.checked_of_batches' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked axioms for 53789 PEPSProofs theorem declarations
+Checked 7 direct dependencies for D = 8: colored potential and exhaustive word indexing.

@@ -1,0 +1,23 @@
+'PEPSProofs.ReadoutBorn.SevenGiftCertificate.TracedDimer.beta_six' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenGiftCertificate.TracedDimer.conditional_six' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenGiftCertificate.TracedDimer.one_psd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenGiftCertificate.TracedDimer.one_trace' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenGiftCertificate.TracedDimer.one_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenGiftCertificate.TracedDimer.one_six' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenGiftCertificate.TracedDimer.two_six' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Checked axioms for 905 PEPSProofs theorem declarations
+Checked 15 direct dependencies for both traced dimer beta bounds.

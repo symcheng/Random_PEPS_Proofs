@@ -1,0 +1,8 @@
+'PEPSProofs.ReadoutBorn.SevenBoundary.unsort_on' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.unsort_off' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.wire_on' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.wire_off' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.seam_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.wire_away' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked axioms for 2960 PEPSProofs theorem declarations
+Checked 12 direct dependencies for the sending endpoint and all other incident slots of the native region

@@ -1,0 +1,7 @@
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.turnsQ_cast' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.polygonQ_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.lawQ_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.lawWeightQ_cast' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.mixtureQ_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked axioms for 53892 PEPSProofs theorem declarations
+Checked 16 direct dependencies for A lower bound for the weighted log sum with signed turns and exact coefficients.

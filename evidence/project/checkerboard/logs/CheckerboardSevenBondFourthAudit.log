@@ -1,0 +1,8 @@
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.fourth_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.spinMoment_re' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.fourth_eq_spinMoment' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.supportCost_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked axioms for 52014 PEPSProofs theorem declarations
+Checked 14 direct dependencies for Exact equality between the sampling fourth moment and the finite signed permutation sum.

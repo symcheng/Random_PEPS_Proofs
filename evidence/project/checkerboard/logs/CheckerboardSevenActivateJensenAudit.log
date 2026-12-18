@@ -1,0 +1,5 @@
+'PEPSProofs.ReadoutBorn.SevenBoundary.inverse_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.ofReal_mean_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.inverse_mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked axioms for 299 PEPSProofs theorem declarations
+Checked 7 direct dependencies for inverse moment Jensen for integrable energies with no strict positivity assumption

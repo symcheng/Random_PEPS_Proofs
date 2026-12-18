@@ -1,0 +1,8 @@
+'PEPSProofs.ReadoutBorn.CheckerboardEight.gauge_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardEight.boundary_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardEight.boundary_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardEight.row_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardEight.base_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardEight.spin_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked axioms for 240 PEPSProofs theorem declarations
+Checked 15 direct dependencies for D = 8 integer to real rows, including boundary factors

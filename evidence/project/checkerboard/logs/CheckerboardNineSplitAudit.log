@@ -1,0 +1,9 @@
+'PEPSProofs.ReadoutBorn.CheckerboardNine.density_cs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardNine.ratio_cs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardNine.core_cs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardNine.leaf_cs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardNine.leaf_exterior' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardNine.split_term' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardNine.paired_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked axioms for 3242 PEPSProofs theorem declarations
+Checked 17 direct dependencies for D = 9 core and leaf inverse powers

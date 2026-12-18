@@ -1,0 +1,5 @@
+'PEPSProofs.ReadoutBorn.SevenBoundary.dimer_charge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.dimer_drop_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.dimer_send_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked axioms for 55073 PEPSProofs theorem declarations
+Checked 10 direct dependencies for paired dimer moves under the nine positive-arrival estimates

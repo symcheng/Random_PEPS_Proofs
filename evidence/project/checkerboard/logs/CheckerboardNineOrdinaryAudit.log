@@ -1,0 +1,7 @@
+'PEPSProofs.ReadoutBorn.CheckerboardNine.block_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardNine.block_single' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardNine.ordinary_block' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardNine.ordinary_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardNine.ordinary_perimeter' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked axioms for 3545 PEPSProofs theorem declarations
+Checked 9 direct dependencies for D = 9 ordinary orders and boundary charges

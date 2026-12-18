@@ -1,0 +1,8 @@
+'PEPSProofs.ReadoutBorn.CheckerboardEight.exponents' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardEight.bias_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardEight.law_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardEight.law_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardEight.mixture_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardEight.log_mixture' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked axioms for 50617 PEPSProofs theorem declarations
+Checked 17 direct dependencies for D = 8: interpolation of the four support laws.

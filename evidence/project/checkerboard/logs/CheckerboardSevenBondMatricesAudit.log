@@ -1,0 +1,9 @@
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.columnNumber_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.matrix_size' depends on axioms: [propext]
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.matrix_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.matrix_height' depends on axioms: [propext]
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.matrixIndex_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.letterWeight_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.seven_strip_checks' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked axioms for 53825 PEPSProofs theorem declarations
+Checked 13 direct dependencies for The twelve normalized integer kernels give a common mass bound for both colors.

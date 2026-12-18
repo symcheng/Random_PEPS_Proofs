@@ -1,0 +1,7 @@
+'PEPSProofs.ReadoutBorn.SevenBoundary.gram_by_column' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.active_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.norm_by_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.inactive_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.tagged_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked axioms for 277 PEPSProofs theorem declarations
+Checked 12 direct dependencies for column covariances and identity rows at a single edge

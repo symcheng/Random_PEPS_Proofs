@@ -1,0 +1,9 @@
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.Encounter.shrink' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.fits_or_encounter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.prefix_or_encounter' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.white_terminal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.segment_conditions' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked axioms for 53791 PEPSProofs theorem declarations
+Checked 25 direct dependencies for the necessary witness and size of a remaining segment.

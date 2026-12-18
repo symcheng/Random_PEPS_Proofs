@@ -1,0 +1,7 @@
+'PEPSProofs.ReadoutBorn.SevenBoundary.empty_family' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.one_family' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.two_family' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.count_family' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.active_family' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked axioms for 54811 PEPSProofs theorem declarations
+Checked 16 direct dependencies for the actual block cost averaged over any zero, one or two incoming edges

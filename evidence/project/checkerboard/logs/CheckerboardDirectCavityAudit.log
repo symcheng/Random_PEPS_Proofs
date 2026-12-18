@@ -1,0 +1,9 @@
+'PEPSProofs.ReadoutBorn.CheckerboardDirect.costs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardDirect.prices' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardDirect.one_le_price' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardDirect.charges' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardDirect.row_prices' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardDirect.step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardDirect.cavity' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked axioms for 2911 PEPSProofs theorem declarations
+Checked 16 direct dependencies for direct torus cavity charges and exterior weighting

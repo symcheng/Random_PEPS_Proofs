@@ -1,0 +1,17 @@
+'PEPSProofs.ReadoutBorn.SevenGiftCertificate.TracedDimer.inverse_tangent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenGiftCertificate.TracedDimer.cubic_residual' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenGiftCertificate.TracedDimer.envelope' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenGiftCertificate.TracedDimer.polynomial_mean' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenGiftCertificate.TracedDimer.angular_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Checked axioms for 874 PEPSProofs theorem declarations
+Checked 7 direct dependencies for the degree-six bound on the traced dimer angles.

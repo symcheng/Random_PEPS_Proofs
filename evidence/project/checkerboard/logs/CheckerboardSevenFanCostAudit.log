@@ -1,0 +1,8 @@
+'PEPSProofs.ReadoutBorn.SevenBoundary.measurable_delivery' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.positive_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.delivered_ne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.energy_smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.rotor_smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.rotor_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked axioms for 732 PEPSProofs theorem declarations
+Checked 17 direct dependencies for the sending cost includes the entire squared radius including the zero case

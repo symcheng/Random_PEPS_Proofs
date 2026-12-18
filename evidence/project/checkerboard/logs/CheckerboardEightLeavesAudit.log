@@ -1,0 +1,5 @@
+'PEPSProofs.ReadoutBorn.CheckerboardEight.leaf_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardEight.leaf_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardEight.paired' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked axioms for 53094 PEPSProofs theorem declarations
+Checked 9 direct dependencies for D = 8 common-density leaf and core moments

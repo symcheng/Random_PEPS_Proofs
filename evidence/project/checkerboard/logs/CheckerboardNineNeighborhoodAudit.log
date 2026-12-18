@@ -1,0 +1,7 @@
+'PEPSProofs.ReadoutBorn.CheckerboardNine.fee_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardNine.neighborhood_counts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardNine.fee_of_core' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardNine.exterior_loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardNine.torus_fee' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked axioms for 2567 PEPSProofs theorem declarations
+Checked 10 direct dependencies for D = 9 independent packing and core/leaf geometry

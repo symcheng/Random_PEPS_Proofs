@@ -1,0 +1,10 @@
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.spinDimension_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.factorNumerator_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.rowNumerator_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.rowScale_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.rowCheck_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.all_rowChecks_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.mem_spinColumns' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.spinColumns_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked axioms for 52362 PEPSProofs theorem declarations
+Checked 27 direct dependencies for The 14 black and white row types as exact comparisons in natural numbers.

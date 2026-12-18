@@ -1,0 +1,6 @@
+'PEPSProofs.ReadoutBorn.CheckerboardEight.tests' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardEight.mem_profiles' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardEight.shift_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardEight.gauge_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked axioms for 195 PEPSProofs theorem declarations
+Checked 7 direct dependencies for D = 8 color gauges and the 294 row indices

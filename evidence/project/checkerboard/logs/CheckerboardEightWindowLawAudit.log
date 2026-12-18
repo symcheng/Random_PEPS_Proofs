@@ -1,0 +1,6 @@
+'PEPSProofs.ReadoutBorn.CheckerboardEight.site_bias' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardEight.sum_localSite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardEight.sum_localPolygon' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardEight.sum_localLaw' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked axioms for 53718 PEPSProofs theorem declarations
+Checked 16 direct dependencies for D = 8: sum both site and polygon logarithms on the torus.

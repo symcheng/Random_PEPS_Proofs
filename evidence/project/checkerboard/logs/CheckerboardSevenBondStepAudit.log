@@ -1,0 +1,10 @@
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.support_mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.measurable_contribution' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.frozen_mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.history_mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.ball_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.joint_of_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked axioms for 51934 PEPSProofs theorem declarations
+Checked 24 direct dependencies for Support sums, exact binary prefactor and the conditional joint sampling guarantee.

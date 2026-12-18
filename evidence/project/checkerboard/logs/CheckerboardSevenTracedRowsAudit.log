@@ -1,0 +1,29 @@
+'PEPSProofs.ReadoutBorn.SevenGiftCertificate.TracedDimer.deleteRow_preserving' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenGiftCertificate.TracedDimer.matrix_leave' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenGiftCertificate.TracedDimer.measurable_energy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenGiftCertificate.TracedDimer.energy_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenGiftCertificate.TracedDimer.black_mean' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenGiftCertificate.TracedDimer.white_mean' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenGiftCertificate.TracedDimer.black_succ' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenGiftCertificate.TracedDimer.white_succ' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenGiftCertificate.TracedDimer.moment_mono' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Checked axioms for 941 PEPSProofs theorem declarations
+Checked 33 direct dependencies for monotonicity under adding rows to either endpoint.

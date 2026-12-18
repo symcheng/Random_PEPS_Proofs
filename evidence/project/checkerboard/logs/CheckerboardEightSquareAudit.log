@@ -1,0 +1,7 @@
+'PEPSProofs.ReadoutBorn.CheckerboardEight.path_start' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardEight.startCost_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardEight.start_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardEight.paid_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardEight.start_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked axioms for 3678 PEPSProofs theorem declarations
+Checked 17 direct dependencies for D = 8 exterior square and a shared subsequent deletion order

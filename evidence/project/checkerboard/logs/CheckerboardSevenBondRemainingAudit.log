@@ -1,0 +1,9 @@
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.remaining_of_transfers' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.closes_of_remaining' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.shared_remainder' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked axioms for 53794 PEPSProofs theorem declarations
+Checked 11 direct dependencies for the restriction to uncovered segments, retaining the individual inequalities as a sufficient condition.

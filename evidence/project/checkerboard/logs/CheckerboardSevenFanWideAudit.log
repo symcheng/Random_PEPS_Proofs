@@ -1,0 +1,9 @@
+'PEPSProofs.ReadoutBorn.SevenBoundary.white_entry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.wide_entry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.wide_block' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.wide_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.measurable_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.wide_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.measurable_wide_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked axioms for 1034 PEPSProofs theorem declarations
+Checked 20 direct dependencies for full dimer preparation with arbitrary physical row count and purified black partner

@@ -1,0 +1,7 @@
+'PEPSProofs.ReadoutBorn.SevenBoundary.pair_bill_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.pair_bill_mixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.pair_bill_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.pair_bill_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.pair_bill_joint' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked axioms for 55064 PEPSProofs theorem declarations
+Checked 17 direct dependencies for joint actual costs using the stated native endpoint hypotheses

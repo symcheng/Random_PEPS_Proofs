@@ -1,0 +1,5 @@
+'PEPSProofs.ReadoutBorn.SevenBoundary.column_nonzero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.moment_smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.moment_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked axioms for 2476 PEPSProofs theorem declarations
+Checked 8 direct dependencies for a radius separated from a potentially infinite residual moment

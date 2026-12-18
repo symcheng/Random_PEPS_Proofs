@@ -1,0 +1,6 @@
+'PEPSProofs.ReadoutBorn.SevenBoundary.adjacent_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.addBond_distinct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.pair_on_graph' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.graph_pair_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked axioms for 3161 PEPSProofs theorem declarations
+Checked 14 direct dependencies for the actual adjacent graph integral with its single internal bond

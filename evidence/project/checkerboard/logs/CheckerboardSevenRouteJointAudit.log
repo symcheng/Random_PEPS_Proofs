@@ -1,0 +1,4 @@
+'PEPSProofs.ReadoutBorn.SevenBoundary.routed_cuts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.joint_after_routes' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked axioms for 58224 PEPSProofs theorem declarations
+Checked 11 direct dependencies for the seed, full route and two remaining numerical inputs

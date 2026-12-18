@@ -1,0 +1,6 @@
+'PEPSProofs.ReadoutBorn.SevenBoundary.vacuum_mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.zero_point' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.one_point' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.two_point' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked axioms for 54766 PEPSProofs theorem declarations
+Checked 15 direct dependencies for the three independent-input singleton moments including the zero set of the inverse

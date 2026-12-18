@@ -1,0 +1,9 @@
+'PEPSProofs.ReadoutBorn.CheckerboardEight.rates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardEight.winding_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardEight.prefactor_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardEight.weighted_shape' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardEight.size_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardEight.tail_of_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardEight.joint_of_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked axioms for 53658 PEPSProofs theorem declarations
+Checked 26 direct dependencies for D = 8: reduce sampling to the colored window bound and the finite tables.

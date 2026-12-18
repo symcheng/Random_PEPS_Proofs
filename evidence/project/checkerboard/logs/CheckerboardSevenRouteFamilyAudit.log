@@ -1,0 +1,7 @@
+'PEPSProofs.ReadoutBorn.SevenBoundary.split_family' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.align_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.split_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.stocked_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.stocked_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked axioms for 55202 PEPSProofs theorem declarations
+Checked 19 direct dependencies for Splitting independent pending inputs with their labels and inverse moments

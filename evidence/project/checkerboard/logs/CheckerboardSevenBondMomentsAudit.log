@@ -1,0 +1,8 @@
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.orbitWords_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.packedMoments_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.pairCheck_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.spinChecks_of_packed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Checked axioms for 52488 PEPSProofs theorem declarations
+Checked 16 direct dependencies for Audit the cached orbit traversal and reduction of SpinChecks to kernel tests.

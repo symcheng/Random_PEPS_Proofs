@@ -1,0 +1,8 @@
+'PEPSProofs.ReadoutBorn.turn_fold_heading' depends on axioms: [propext, Quot.sound]
+'PEPSProofs.ReadoutBorn.polygon_last_heading' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.normalize_final_heading' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.normalize_displacement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.normalize_initial_target' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.directedPolygonCount_closingCodes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.polygonCount_closingCodes' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked 21 direct dependencies for closing directions and rooted multiplicity

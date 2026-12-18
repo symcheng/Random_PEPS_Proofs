@@ -1,0 +1,7 @@
+'PEPSProofs.ReadoutBorn.closingPacked_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.closingCodes_le_digit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.accepted_word_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.closingCodes_center' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.closingCodes_uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.polygonSeries_of_closingDigits' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked 21 direct dependencies for packed endpoints with a forbidden final heading

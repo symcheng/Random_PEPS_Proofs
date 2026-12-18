@@ -1,0 +1,7 @@
+'PEPSProofs.ReadoutBorn.CheckerboardEight.block_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardEight.lower_fourth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardEight.single_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardEight.rows_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardEight.paid_single' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked axioms for 3564 PEPSProofs theorem declarations
+Checked 11 direct dependencies for D = 8 ordinary singleton inverse prices on the whole permitted color

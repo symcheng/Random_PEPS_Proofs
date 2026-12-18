@@ -1,0 +1,9 @@
+'PEPSProofs.ReadoutBorn.SevenBoundary.registered_bond' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.registered_input' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.registered_else' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.registered_distinct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.registered_clear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.registered_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.registered_separate' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked axioms for 54790 PEPSProofs theorem declarations
+Checked 18 direct dependencies for filling precisely the occupied input slots on the true graph boundary

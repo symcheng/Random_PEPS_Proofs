@@ -1,0 +1,5 @@
+'PEPSProofs.ReadoutBorn.SevenBoundary.pair_input_measurable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.dimer_drop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.dimer_send' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked axioms for 55070 PEPSProofs theorem declarations
+Checked 14 direct dependencies for weighted one-step transfer for a genuine dimer on the current graph

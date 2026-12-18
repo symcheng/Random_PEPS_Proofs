@@ -1,0 +1,8 @@
+'PEPSProofs.ReadoutBorn.CheckerboardNine.square_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardNine.ball_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardNine.trace_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardNine.exterior_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardNine.seedCost_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardNine.seed_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked axioms for 3529 PEPSProofs theorem declarations
+Checked 14 direct dependencies for D = 9 shared starting square

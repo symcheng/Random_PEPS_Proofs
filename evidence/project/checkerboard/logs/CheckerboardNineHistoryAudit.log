@@ -1,0 +1,9 @@
+'PEPSProofs.ReadoutBorn.CheckerboardNine.fee_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardNine.component' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardNine.step_of_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardNine.joint_independent_of_inverse' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardNine.joint_of_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked axioms for 53007 PEPSProofs theorem declarations
+Checked 17 direct dependencies for D = 9 conditional Born sampling

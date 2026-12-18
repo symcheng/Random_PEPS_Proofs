@@ -1,0 +1,7 @@
+'PEPSProofs.ReadoutBorn.CheckerboardEight.allowed_color' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardEight.shape_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardEight.component_of_tables' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Checked axioms for 53510 PEPSProofs theorem declarations
+Checked 14 direct dependencies for D = 8 single-component estimate from the two finite tests

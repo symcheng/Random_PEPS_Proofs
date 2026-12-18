@@ -1,0 +1,7 @@
+'PEPSProofs.ReadoutBorn.CheckerboardNine.beta_fifteen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardNine.inverse_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardNine.angle_fourth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardNine.small_price' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardNine.small_dimer' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked axioms for 2422 PEPSProofs theorem declarations
+Checked 14 direct dependencies for the two small Gaussian dimer shapes

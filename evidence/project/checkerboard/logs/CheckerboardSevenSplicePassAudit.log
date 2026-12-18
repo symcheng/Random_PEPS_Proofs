@@ -1,0 +1,4 @@
+'PEPSProofs.ReadoutBorn.SevenBoundary.pass_unmarked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.pass_white' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked axioms for 2981 PEPSProofs theorem declarations
+Checked 13 direct dependencies for a weighted step on independent consumed inputs, with or without an outgoing gift

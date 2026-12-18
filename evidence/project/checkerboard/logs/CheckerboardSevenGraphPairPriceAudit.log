@@ -1,0 +1,6 @@
+'PEPSProofs.ReadoutBorn.SevenBoundary.pair_capacity' depends on axioms: [propext, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.dimer_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.pair_mixed_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.pair_trace_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked axioms for 54871 PEPSProofs theorem declarations
+Checked 11 direct dependencies for one or two physical rows at the actual black vertex

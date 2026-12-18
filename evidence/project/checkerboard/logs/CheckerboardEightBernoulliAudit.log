@@ -1,0 +1,8 @@
+'PEPSProofs.ReadoutBorn.CheckerboardEight.event_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardEight.event_fiber' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardEight.event_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardEight.root_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardEight.siteMass_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardEight.site_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked axioms for 3051 PEPSProofs theorem declarations
+Checked 15 direct dependencies for D = 8: nonuniform Bernoulli root clusters.

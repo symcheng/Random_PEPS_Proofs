@@ -1,0 +1,5 @@
+'PEPSProofs.ReadoutBorn.CheckerboardEight.rescale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardEight.angle_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardEight.poly_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked axioms for 408 PEPSProofs theorem declarations
+Checked 8 direct dependencies for D = 8 polynomial moment from the normalized partition sums

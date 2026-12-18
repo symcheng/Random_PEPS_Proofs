@@ -1,0 +1,13 @@
+'PEPSProofs.ReadoutBorn.CheckerboardScale.factor_eq_rowFactor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardScale.startAt_dim' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardScale.startAt_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardScale.site_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardScale.start_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardScale.mixed_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardScale.split_measured' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardScale.single_endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardScale.root_only_price' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked axioms for 2587 PEPSProofs theorem declarations
+Checked 16 direct dependencies for the original Haar product and the root trace correction

@@ -1,0 +1,6 @@
+'PEPSProofs.ReadoutBorn.CheckerboardNine.core_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardNine.chosen_core' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardNine.inverse_of_dimer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardNine.joint_of_dimer' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked axioms for 53074 PEPSProofs theorem declarations
+Checked 16 direct dependencies for D = 9 reduction to the actual dimer integrals

@@ -1,0 +1,8 @@
+'PEPSProofs.ReadoutBorn.CheckerboardEight.sum_orbit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardEight.turns' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardEight.ring_edges' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardEight.neighborhood_edges' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardEight.sum_localEdges' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardEight.sum_localEuler' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked axioms for 51561 PEPSProofs theorem declarations
+Checked 16 direct dependencies for D = 8: oriented face counts, ring edges and the Euler correction.

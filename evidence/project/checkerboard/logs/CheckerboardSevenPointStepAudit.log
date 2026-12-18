@@ -1,0 +1,4 @@
+'PEPSProofs.ReadoutBorn.SevenBoundary.point_drop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.point_send' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked axioms for 54968 PEPSProofs theorem declarations
+Checked 12 direct dependencies for one graph site with independent incoming directions and a weighted continuation

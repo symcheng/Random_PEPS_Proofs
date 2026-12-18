@@ -1,0 +1,6 @@
+'PEPSProofs.ReadoutBorn.CheckerboardNine.log_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardNine.window_batch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardNine.window_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardNine.window_score' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked axioms for 96 PEPSProofs theorem declarations
+Checked 6 direct dependencies for D = 9 real logarithmic bound for every admissible ternary word

@@ -1,0 +1,4 @@
+'PEPSProofs.ReadoutBorn.CheckerboardDirect.joint_independent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardDirect.joint' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked axioms for 51798 PEPSProofs theorem declarations
+Checked 5 direct dependencies for fixed and adaptive binary sampling at bond dimension at least ten

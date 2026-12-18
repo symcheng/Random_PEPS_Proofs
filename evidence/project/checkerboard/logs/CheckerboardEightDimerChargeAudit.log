@@ -1,0 +1,9 @@
+'PEPSProofs.ReadoutBorn.CheckerboardEight.dim_eight' depends on axioms: [propext, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardEight.radial_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardEight.charge_active' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardEight.charge_inactive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardEight.radial_single' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardEight.charge_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardEight.pay_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked axioms for 3670 PEPSProofs theorem declarations
+Checked 18 direct dependencies for D = 8 active and inactive pair costs for opposite colors

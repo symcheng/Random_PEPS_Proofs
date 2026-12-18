@@ -1,0 +1,8 @@
+'PEPSProofs.ReadoutBorn.CheckerboardGauge.total_bound_by_site' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardGauge.total_bound_offset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardGauge.total_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardGauge.total_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked axioms for 273 PEPSProofs theorem declarations
+Checked 5 direct dependencies for site-dependent peeling and its uniform special cases

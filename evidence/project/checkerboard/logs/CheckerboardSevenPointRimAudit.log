@@ -1,0 +1,7 @@
+'PEPSProofs.ReadoutBorn.SevenBoundary.no_loop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.point_inj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.point_config' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.point_field' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.net_point' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked axioms for 2018 PEPSProofs theorem declarations
+Checked 14 direct dependencies for the native singleton tensor with its actual incident labels

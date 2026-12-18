@@ -1,0 +1,14 @@
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.packed_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.accepts_flags' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.kernel_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.sector_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.selectedSum_sectors' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.selectedSum_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.fourth_le_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.supportCost_of_kernel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Checked axioms for 52082 PEPSProofs theorem declarations
+Checked 29 direct dependencies for The four marked pairs on an edge, sector sums before absolute values and the sampling bound.

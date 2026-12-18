@@ -1,0 +1,4 @@
+'PEPSProofs.ReadoutBorn.SevenBoundary.shared_dimer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.shared_pair_dark' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked axioms for 55194 PEPSProofs theorem declarations
+Checked 5 direct dependencies for Two- and three-site dimer segments with the original conditional readout budgets

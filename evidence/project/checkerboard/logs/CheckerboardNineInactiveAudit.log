@@ -1,0 +1,6 @@
+'PEPSProofs.ReadoutBorn.CheckerboardNine.Fourth.off_ball' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardNine.inactive_end' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardNine.mark_inter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardNine.pay_inactive' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked axioms for 3674 PEPSProofs theorem declarations
+Checked 10 direct dependencies for D = 9 bonds leaving the ball

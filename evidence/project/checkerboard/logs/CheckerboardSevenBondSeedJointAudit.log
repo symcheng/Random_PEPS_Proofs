@@ -1,0 +1,6 @@
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.routedCuts_of_remainder' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.joint_of_remainder' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked axioms for 54270 PEPSProofs theorem declarations
+Checked 13 direct dependencies for the common product bound and the remaining Gaussian segments in the D=7 sampler.

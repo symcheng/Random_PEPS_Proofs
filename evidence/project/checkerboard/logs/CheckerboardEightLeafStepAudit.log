@@ -1,0 +1,7 @@
+'PEPSProofs.ReadoutBorn.CheckerboardEight.leaf_constants' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardEight.leaf_gamma' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardEight.leaf_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardEight.leaf_plan' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardEight.leaf_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked axioms for 3429 PEPSProofs theorem declarations
+Checked 19 direct dependencies for D = 8 leaf integration with the true exterior density

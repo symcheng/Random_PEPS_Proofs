@@ -1,0 +1,9 @@
+'PEPSProofs.ReadoutBorn.SevenBoundary.family_measurable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.family_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.family_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.family_cost_measurable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.rename_family' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.rename_preserving' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.family_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked axioms for 54781 PEPSProofs theorem declarations
+Checked 17 direct dependencies for a finite product of independent inputs and invariance under arbitrary edge order

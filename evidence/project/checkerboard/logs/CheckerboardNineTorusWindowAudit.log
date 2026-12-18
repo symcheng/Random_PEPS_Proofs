@@ -1,0 +1,6 @@
+'PEPSProofs.ReadoutBorn.CheckerboardNine.free_score' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardNine.torus_score' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardNine.size_base' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardNine.torus_decay' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked axioms for 1431 PEPSProofs theorem declarations
+Checked 7 direct dependencies for the D = 9 torus window sum and polygon-rate conversion

@@ -1,0 +1,7 @@
+'PEPSProofs.ReadoutBorn.SevenBoundary.sum_twist' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.prod_twist' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.physical_away' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.leg_twist' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.net_twist' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked axioms for 2968 PEPSProofs theorem declarations
+Checked 15 direct dependencies for the site rotation through the TNLean contraction and its internal sum

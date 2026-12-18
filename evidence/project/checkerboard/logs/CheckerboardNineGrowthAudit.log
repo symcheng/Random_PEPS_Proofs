@@ -1,0 +1,6 @@
+'PEPSProofs.ReadoutBorn.CheckerboardNine.after_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.readoutEight_torus_after_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.readoutEight_torus_plaquette_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.readoutEight_torus_core_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked axioms for 2452 PEPSProofs theorem declarations
+Checked 10 direct dependencies for D = 9 ordinary order after the square

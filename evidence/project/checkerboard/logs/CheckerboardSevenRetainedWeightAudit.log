@@ -1,0 +1,17 @@
+'PEPSProofs.ReadoutBorn.SevenGiftCertificate.Retained.output_scale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenGiftCertificate.Retained.ConvexTest.scale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenGiftCertificate.Retained.ConvexTest.weight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenGiftCertificate.Retained.normalized_state' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenGiftCertificate.Retained.haar_weighted' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Checked axioms for 622 PEPSProofs theorem declarations
+Checked 14 direct dependencies for the trace weight and the zero block

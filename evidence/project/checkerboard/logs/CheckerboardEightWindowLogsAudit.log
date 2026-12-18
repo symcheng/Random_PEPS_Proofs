@@ -1,0 +1,5 @@
+'PEPSProofs.ReadoutBorn.CheckerboardEight.log_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardEight.rounded_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardEight.rounded_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked axioms for 16 PEPSProofs theorem declarations
+Checked 7 direct dependencies for D = 8: certified logarithm enclosures with signed weights.

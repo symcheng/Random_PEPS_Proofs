@@ -1,0 +1,5 @@
+'PEPSProofs.ReadoutBorn.CheckerboardNine.log_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardNine.exactLog_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardNine.score_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked axioms for 36 PEPSProofs theorem declarations
+Checked 11 direct dependencies for D = 9 strip potential and signed logarithm intervals

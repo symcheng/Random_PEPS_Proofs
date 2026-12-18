@@ -1,0 +1,3 @@
+'PEPSProofs.ReadoutBorn.CheckerboardEight.activity' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked axioms for 2510 PEPSProofs theorem declarations
+Checked 4 direct dependencies for two diagonal orientations of the sharp activity at D = 8

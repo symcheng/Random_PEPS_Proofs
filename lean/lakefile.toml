@@ -1,0 +1,22 @@
+name = "peps_proofs"
+defaultTargets = ["PEPSProofs", "Audit"]
+
+[leanOptions]
+relaxedAutoImplicit = false
+warningAsError = true
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.36.0-rc1"
+
+[[require]]
+name = "TNLean"
+git = "https://github.com/LionSR/TNLean.git"
+rev = "d9dca2ed9ef2f1804fbd7eb192560d54fa144c2c"
+
+[[lean_lib]]
+name = "PEPSProofs"
+
+[[lean_lib]]
+name = "Audit"

@@ -1,0 +1,4 @@
+'PEPSProofs.Circuit.Builds.measurable_comp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.Circuit.RealEval.measurable_comp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.BiasConstant.measurable_success' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.BiasConstant.fixed_bias_certified' depends on axioms: [propext, Classical.choice, Quot.sound]

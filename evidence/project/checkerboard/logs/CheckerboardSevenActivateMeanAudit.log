@@ -1,0 +1,5 @@
+'PEPSProofs.ReadoutBorn.SevenBoundary.sum_mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.re_mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.root_mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked axioms for 1976 PEPSProofs theorem declarations
+Checked 10 direct dependencies for complex Gaussian covariance for a sharp or unmeasured activation

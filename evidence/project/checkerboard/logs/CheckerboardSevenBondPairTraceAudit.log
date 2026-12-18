@@ -1,0 +1,9 @@
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.tracePairCost_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.tracePairCost_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.second_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.trace_pair_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.trace_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked axioms for 53624 PEPSProofs theorem declarations
+Checked 15 direct dependencies for Audit the traced dimer bounds with at least one extra closed leg.

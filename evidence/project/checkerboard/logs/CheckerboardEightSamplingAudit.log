@@ -1,0 +1,5 @@
+'PEPSProofs.ReadoutBorn.CheckerboardEight.sum_moments' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardEight.step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardEight.joint_of_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked axioms for 53515 PEPSProofs theorem declarations
+Checked 12 direct dependencies for D = 8: fixed and adaptive sampling from the same colored tail.

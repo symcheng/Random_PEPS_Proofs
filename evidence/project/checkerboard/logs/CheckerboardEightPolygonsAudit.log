@@ -1,0 +1,5 @@
+'PEPSProofs.ReadoutBorn.CheckerboardEight.seam_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardEight.envelope_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardEight.polygon_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked axioms for 48661 PEPSProofs theorem declarations
+Checked 8 direct dependencies for D = 8: simultaneous contour bounds for the two hole weights.

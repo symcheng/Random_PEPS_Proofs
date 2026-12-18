@@ -1,0 +1,7 @@
+'PEPSProofs.ReadoutBorn.SevenBoundary.idle_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.idle_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.idle_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.idle_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.idle_average' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked axioms for 2654 PEPSProofs theorem declarations
+Checked 15 direct dependencies for the inactive singleton cost for any almost surely normalized joint input

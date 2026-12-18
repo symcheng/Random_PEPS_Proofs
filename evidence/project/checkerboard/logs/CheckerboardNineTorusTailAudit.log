@@ -1,0 +1,4 @@
+'PEPSProofs.ReadoutBorn.CheckerboardNine.window_decay' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardNine.shape_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked axioms for 50850 PEPSProofs theorem declarations
+Checked 4 direct dependencies for D = 9 exterior tail with the checked window and polygon certificates

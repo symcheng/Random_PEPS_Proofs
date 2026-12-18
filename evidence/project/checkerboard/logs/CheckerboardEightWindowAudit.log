@@ -1,0 +1,6 @@
+'PEPSProofs.ReadoutBorn.CheckerboardEight.log_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardEight.window_batch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardEight.windows_checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardEight.window_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked axioms for 53894 PEPSProofs theorem declarations
+Checked 8 direct dependencies for D = 8: twelve log intervals and two sets of 19683 ternary words.

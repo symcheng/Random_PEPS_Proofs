@@ -1,0 +1,4 @@
+'PEPSProofs.ReadoutBorn.SevenBoundary.graph_send' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.attached_send' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked axioms for 2714 PEPSProofs theorem declarations
+Checked 8 direct dependencies for outgoing comparison with actual graph columns and arbitrary fixed pending state

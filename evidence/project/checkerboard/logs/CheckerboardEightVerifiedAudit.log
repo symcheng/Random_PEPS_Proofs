@@ -1,0 +1,5 @@
+'PEPSProofs.ReadoutBorn.CheckerboardEight.small_checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardEight.component' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardEight.joint' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked axioms for 53902 PEPSProofs theorem declarations
+Checked 8 direct dependencies for the D ≥ 8 binary checkerboard sampling theorem.

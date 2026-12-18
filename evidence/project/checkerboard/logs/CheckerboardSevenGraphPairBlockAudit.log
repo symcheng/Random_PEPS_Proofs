@@ -1,0 +1,6 @@
+'PEPSProofs.ReadoutBorn.SevenBoundary.cross_reverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.card_records' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.registered_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.graph_pair_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked axioms for 54872 PEPSProofs theorem declarations
+Checked 18 direct dependencies for the graph dimer with arbitrary joint incoming purification and all actual support degrees

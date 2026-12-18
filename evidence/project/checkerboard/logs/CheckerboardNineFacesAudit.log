@@ -1,0 +1,10 @@
+'PEPSProofs.ReadoutBorn.CheckerboardNine.face_offsets' depends on axioms: [propext]
+'PEPSProofs.ReadoutBorn.CheckerboardNine.face_symmetries' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardNine.face_invariant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardNine.face_stats_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardNine.face_entry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardNine.square_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardNine.oriented_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardNine.sum_oriented' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked axioms for 1395 PEPSProofs theorem declarations
+Checked 7 direct dependencies for D = 9 orientation invariance and torus translation of both face statistics

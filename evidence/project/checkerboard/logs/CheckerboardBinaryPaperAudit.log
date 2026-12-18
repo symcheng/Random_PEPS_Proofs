@@ -1,0 +1,2 @@
+'PEPSProofs.ReadoutBorn.CheckerboardNine.joint_paper' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked joint_paper axioms and 6 direct dependencies

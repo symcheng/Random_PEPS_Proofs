@@ -1,0 +1,26 @@
+'PEPSProofs.ReadoutBorn.SevenGiftCertificate.Retained.uniform_block' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenGiftCertificate.Retained.rows_trace' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenGiftCertificate.Retained.uniform_trace' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenGiftCertificate.Retained.uniform_cost' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenGiftCertificate.Retained.white_size' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenGiftCertificate.Retained.white_price' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenGiftCertificate.Retained.white_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenGiftCertificate.Retained.white_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Checked axioms for 942 PEPSProofs theorem declarations
+Checked 28 direct dependencies for product bounds for native white singletons feeding one black singleton

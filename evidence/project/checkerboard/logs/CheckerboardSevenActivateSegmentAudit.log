@@ -1,0 +1,5 @@
+'PEPSProofs.ReadoutBorn.SevenBoundary.column_grow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.charge_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.shared_active' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked axioms for 53882 PEPSProofs theorem declarations
+Checked 8 direct dependencies for reducing both segment integrals to fully active tensors while preserving the sharp history

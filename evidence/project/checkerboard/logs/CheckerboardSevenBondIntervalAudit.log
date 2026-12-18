@@ -1,0 +1,12 @@
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.logInterval_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.roundBelow_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.probabilityFloor_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.logBelow_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.logTermBelow_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.stripQ_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.stripPairQ_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.stripQ_example' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked axioms for 53884 PEPSProofs theorem declarations
+Checked 21 direct dependencies for Directed rational bounds for signed logarithms and the exact two-orientation strip scores.

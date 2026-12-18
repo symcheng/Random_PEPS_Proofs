@@ -1,0 +1,6 @@
+'PEPSProofs.ReadoutBorn.SevenBoundary.block_measurable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.initial_union' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.charge_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.charge_take' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked axioms for 2151 PEPSProofs theorem declarations
+Checked 13 direct dependencies for the exact first block of either seven-dimensional integral

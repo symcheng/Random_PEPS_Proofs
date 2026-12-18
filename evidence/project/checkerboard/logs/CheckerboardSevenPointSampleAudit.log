@@ -1,0 +1,8 @@
+'PEPSProofs.ReadoutBorn.SevenBoundary.subDraw_coord' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.subDraw_preserving' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.mirror_preserving' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.mirror_coord' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.siteDraw_preserving' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.siteDraw_coord' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked axioms for 851 PEPSProofs theorem declarations
+Checked 12 direct dependencies for the exact law of distinct conjugated coordinates of a fresh graph site

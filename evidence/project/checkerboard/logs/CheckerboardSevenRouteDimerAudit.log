@@ -1,0 +1,6 @@
+'PEPSProofs.ReadoutBorn.SevenBoundary.dimer_labels' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.aligned_dimer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.aligned_dimer_drop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.aligned_dimer_send' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked axioms for 55242 PEPSProofs theorem declarations
+Checked 15 direct dependencies for Dimer transfer with arbitrary independent pending inputs under the mixed prices

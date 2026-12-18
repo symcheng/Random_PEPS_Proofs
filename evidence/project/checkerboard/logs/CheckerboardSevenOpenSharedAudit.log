@@ -1,0 +1,4 @@
+'PEPSProofs.ReadoutBorn.SevenBoundary.afterSeed_charge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.shared_of_charge' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked axioms for 53854 PEPSProofs theorem declarations
+Checked 7 direct dependencies for the common D=7 segment and the unallocated product bound

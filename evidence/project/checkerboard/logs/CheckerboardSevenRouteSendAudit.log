@@ -1,0 +1,8 @@
+'PEPSProofs.ReadoutBorn.SevenBoundary.crossed_recipient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.accounts_send' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.budget_away' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.budget_drop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.budget_light' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.budget_dimer' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked axioms for 55269 PEPSProofs theorem declarations
+Checked 30 direct dependencies for Each type of block preserves the pending counts and joint budget

@@ -1,0 +1,7 @@
+'PEPSProofs.ReadoutBorn.CheckerboardNine.Paid.mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardNine.Paid.append' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardNine.paid_empty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardNine.fourth_closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardNine.paid_single' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked axioms for 3525 PEPSProofs theorem declarations
+Checked 9 direct dependencies for D = 9 ordinary fourth moments

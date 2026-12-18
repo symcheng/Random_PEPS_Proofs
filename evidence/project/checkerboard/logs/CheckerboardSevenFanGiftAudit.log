@@ -1,0 +1,7 @@
+'PEPSProofs.ReadoutBorn.SevenBoundary.measurable_absorb' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.draws_gram' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.absorb_entry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.absorb_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.absorb_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked axioms for 1042 PEPSProofs theorem declarations
+Checked 14 direct dependencies for a purified black recipient under the exact dimer normalization

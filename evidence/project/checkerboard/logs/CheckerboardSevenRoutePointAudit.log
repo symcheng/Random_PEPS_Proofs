@@ -1,0 +1,9 @@
+'PEPSProofs.ReadoutBorn.SevenBoundary.aligned_drop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.aligned_send' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.stocked_point' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.stocked_last' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.no_labels' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.stocked_empty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.white_send' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked axioms for 55233 PEPSProofs theorem declarations
+Checked 32 direct dependencies for Single-site route step and terminating a stock of up to two incoming links

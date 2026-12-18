@@ -1,0 +1,6 @@
+'PEPSProofs.ReadoutBorn.CheckerboardNine.block_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardNine.inactive_broad' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardNine.inactive_price' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardNine.active_price' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked axioms for 3657 PEPSProofs theorem declarations
+Checked 14 direct dependencies for D = 9 ordinary pair tariffs, including inactive endpoints

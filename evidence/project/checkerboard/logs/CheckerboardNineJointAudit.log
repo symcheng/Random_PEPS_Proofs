@@ -1,0 +1,6 @@
+'PEPSProofs.ReadoutBorn.CheckerboardNine.active_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardNine.dimer_input' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardNine.joint_independent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardNine.joint' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked axioms for 53229 PEPSProofs theorem declarations
+Checked 14 direct dependencies for D ≥ 9 on independent sets and both checkerboard colors

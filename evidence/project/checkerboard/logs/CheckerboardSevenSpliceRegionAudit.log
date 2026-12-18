@@ -1,0 +1,9 @@
+'PEPSProofs.ReadoutBorn.SevenBoundary.rowsIn_site' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.local_labels' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.cut_region' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.net_entry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.net_measurable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.net_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.net_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked axioms for 2011 PEPSProofs theorem declarations
+Checked 19 direct dependencies for TNLean open networks and the physical cut kernel

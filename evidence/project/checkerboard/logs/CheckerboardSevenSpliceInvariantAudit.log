@@ -1,0 +1,4 @@
+'PEPSProofs.ReadoutBorn.SevenBoundary.invariant_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.invariant_front' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked axioms for 2830 PEPSProofs theorem declarations
+Checked 9 direct dependencies for Haar transfer from covariance on the original probability space

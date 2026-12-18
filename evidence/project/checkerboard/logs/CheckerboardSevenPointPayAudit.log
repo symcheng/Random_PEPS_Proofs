@@ -1,0 +1,7 @@
+'PEPSProofs.ReadoutBorn.SevenBoundary.point_active' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.point_idle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.point_mixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.point_traced' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.point_joint' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked axioms for 54853 PEPSProofs theorem declarations
+Checked 20 direct dependencies for the mixed, traced and paired prices of every eligible graph singleton

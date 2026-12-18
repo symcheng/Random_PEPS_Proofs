@@ -1,0 +1,7 @@
+'PEPSProofs.ReadoutBorn.SevenBoundary.swapOpen_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.swap_labels' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.swap_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.column_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.ratio_of_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked axioms for 2022 PEPSProofs theorem declarations
+Checked 14 direct dependencies for replacement of every open input by a single deterministic column

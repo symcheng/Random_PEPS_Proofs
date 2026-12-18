@@ -1,0 +1,5 @@
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.spinChecks_of_parents' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Checked axioms for 52489 PEPSProofs theorem declarations
+Checked 4 direct dependencies for Audit assembly of independently checked parent batches for the exact spin rows.

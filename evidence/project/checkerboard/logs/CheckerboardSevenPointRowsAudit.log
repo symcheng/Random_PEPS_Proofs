@@ -1,0 +1,7 @@
+'PEPSProofs.ReadoutBorn.SevenBoundary.rows_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.sum_picked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.active_field' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.active_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.active_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked axioms for 2034 PEPSProofs theorem declarations
+Checked 13 direct dependencies for one selected or two traced physical rows at the active singleton

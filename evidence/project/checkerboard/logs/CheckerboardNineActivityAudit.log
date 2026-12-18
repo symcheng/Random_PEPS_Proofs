@@ -1,0 +1,3 @@
+'PEPSProofs.ReadoutBorn.CheckerboardNine.activity' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked axioms for 2371 PEPSProofs theorem declarations
+Checked 4 direct dependencies for D = 9 original one-root Gaussian activity

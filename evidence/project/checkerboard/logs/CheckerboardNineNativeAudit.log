@@ -1,0 +1,8 @@
+'PEPSProofs.ReadoutBorn.CheckerboardNine.copied_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardNine.copied_endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardNine.selected_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardNine.exterior_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardNine.inverse_energy_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardNine.native_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked axioms for 2431 PEPSProofs theorem declarations
+Checked 19 direct dependencies for Fourth moment on the actual active pair with measured physical rows

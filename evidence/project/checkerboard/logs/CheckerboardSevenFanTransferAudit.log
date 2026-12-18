@@ -1,0 +1,7 @@
+'PEPSProofs.ReadoutBorn.SevenBoundary.measurable_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.measurable_weighted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.spin_invariant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.insert_haar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.weighted_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked axioms for 737 PEPSProofs theorem declarations
+Checked 12 direct dependencies for retained rotation with arbitrary invariant scalar weights and fresh samples

@@ -1,0 +1,7 @@
+'PEPSProofs.ReadoutBorn.SevenBoundary.expose_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.block_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.cost_initial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.initial_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.charge_chain' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked axioms for 2605 PEPSProofs theorem declarations
+Checked 20 direct dependencies for charging the actual subregion after dropping every outgoing direction

@@ -1,0 +1,2187 @@
+Axioms	PEPSProofs.thmA	[propext, Classical.choice, Quot.sound]
+Statement PEPSProofs.thmA
+∀ {L D p : ℕ} [inst : NeZero L],
+  2 ≤ D →
+    2 ≤ p →
+      ∀ {C β ε η : ℝ},
+        0 < C →
+          0 < β →
+            0 < ε →
+              ε < 1 →
+                0 < η →
+                  η < 1 →
+                    PEPSProofs.NativeActualPrefixLocality L D p C β →
+                      have N := L * L;
+                      have K := ↑p / (↑p - 1) * C;
+                      have exponent := 64 * Real.log ↑D / β;
+                      have evaluate := fun A => PEPSProofs.nativePrefixArithmetic A ⋯;
+                      PEPSProofs.Circuit.RealEval PEPSProofs.Circuit.nativeRows evaluate ∧
+                        (∀ (A : PEPSProofs.NativeTorusRows L D p),
+                            ↑(Multiplicative.toAdd (WriterT.run (evaluate A)).2) ≤
+                              PEPSProofs.nativePrefixPrefactor D p K β * ↑N * (↑N / (ε * η)) ^ exponent) ∧
+                          (PEPSProofs.nativeTorusLaw L D p).real
+                              {x |
+                                |(WriterT.run (evaluate (PEPSProofs.nativeTorusGaussianRows x))).1 -
+                                      PEPSProofs.nativeTorusSquaredNorm (PEPSProofs.nativeTorusGaussianRows x)| >
+                                  ε * PEPSProofs.nativeTorusSquaredNorm (PEPSProofs.nativeTorusGaussianRows x)} ≤
+                            η
+EndStatement
+Edge	PEPSProofs.thmA	PEPSProofs.NativeActualPrefixLocality	constant
+Edge	PEPSProofs.thmA	PEPSProofs.nativeTorusSquaredNorm	constant
+Edge	PEPSProofs.thmA	PEPSProofs.prefixRadius	constant
+Edge	PEPSProofs.thmA	PEPSProofs.prefixRadius_pos	theorem
+Edge	PEPSProofs.thmA	PEPSProofs.Circuit.nativePrefix	theorem
+Edge	PEPSProofs.thmA	PEPSProofs.nativeTorusGaussianRows	constant
+Edge	PEPSProofs.thmA	PEPSProofs.Circuit.nativeRows	constant
+Edge	PEPSProofs.thmA	PEPSProofs.TorusLegs	constant
+Edge	PEPSProofs.thmA	PEPSProofs.Circuit.RealEval	constant
+Edge	PEPSProofs.thmA	PEPSProofs.nativePrefixArithmetic	constant
+Edge	PEPSProofs.thmA	PEPSProofs.nativeTorusLaw	constant
+Edge	PEPSProofs.thmA	PEPSProofs.thmA._proof_1_1	theorem
+Edge	PEPSProofs.thmA	PEPSProofs.nativePrefixPrefactor	constant
+Edge	PEPSProofs.thmA	PEPSProofs.thmA._proof_1_2	theorem
+Edge	PEPSProofs.thmA	PEPSProofs.nativePrefixArithmetic_probability	theorem
+Edge	PEPSProofs.thmA	PEPSProofs.NativeTorusRows	constant
+Edge	PEPSProofs.thmA	PEPSProofs.nativePrefixArithmetic_cost	theorem
+Edge	PEPSProofs.thmA	PEPSProofs.nativeTorusSamples	constant
+Axioms	PEPSProofs.thmA_regular_torus	[propext, Classical.choice, Quot.sound]
+Statement PEPSProofs.thmA_regular_torus
+∀ {L D p : ℕ} [inst : NeZero L] [inst_1 : Fact (1 < L)] [inst_2 : Fact (2 < L)],
+  2 ≤ D →
+    2 ≤ p →
+      ∀ {C β ε η : ℝ},
+        0 < C →
+          0 < β →
+            0 < ε →
+              ε < 1 →
+                0 < η →
+                  η < 1 →
+                    PEPSProofs.TorusActualPrefixLocality L D p C β →
+                      have N := L * L;
+                      have K := ↑p / (↑p - 1) * C;
+                      have exponent := 64 * Real.log ↑D / β;
+                      ∃ evaluate,
+                        PEPSProofs.Circuit.NormEval evaluate ∧
+                          (∀ (A : PEPSProofs.SquareTorusRows L D p),
+                              ↑(Multiplicative.toAdd (WriterT.run (evaluate A)).2) ≤
+                                (6 * ↑p + 27) * ↑D ^ 64 * PEPSProofs.prefixRadiusFactor K β ^ exponent * ↑N *
+                                  (↑N / (ε * η)) ^ exponent) ∧
+                            (PEPSProofs.gaussianGraphLaw (TNLean.PEPS.torusGraph L L) D p).real
+                                {x |
+                                  |(WriterT.run (evaluate (PEPSProofs.gaussianGraphRows x))).1 -
+                                        PEPSProofs.graphSquaredNorm (PEPSProofs.gaussianGraphRows x)| >
+                                    ε * PEPSProofs.graphSquaredNorm (PEPSProofs.gaussianGraphRows x)} ≤
+                              η
+EndStatement
+Edge	PEPSProofs.thmA_regular_torus	PEPSProofs.thmA_regular_torus._proof_1_4	theorem
+Edge	PEPSProofs.thmA_regular_torus	PEPSProofs.graphSquaredNorm	constant
+Edge	PEPSProofs.thmA_regular_torus	PEPSProofs.thmA_regular_torus._proof_1_3	theorem
+Edge	PEPSProofs.thmA_regular_torus	PEPSProofs.prefixRadius	constant
+Edge	PEPSProofs.thmA_regular_torus	PEPSProofs.prefixRadius_pos	theorem
+Edge	PEPSProofs.thmA_regular_torus	PEPSProofs.TorusArithmetic.torusActivityCount	constant
+Edge	PEPSProofs.thmA_regular_torus	PEPSProofs.gaussianGraphSiteSample	constant
+Edge	PEPSProofs.thmA_regular_torus	PEPSProofs.gaussianGraphLaw	constant
+Edge	PEPSProofs.thmA_regular_torus	PEPSProofs.torusPrefixEstimate	constant
+Edge	PEPSProofs.thmA_regular_torus	PEPSProofs.thmA_regular_torus._proof_1_5	theorem
+Edge	PEPSProofs.thmA_regular_torus	PEPSProofs.torusFullWeight_eq_graphSquaredNorm	theorem
+Edge	PEPSProofs.thmA_regular_torus	PEPSProofs.torusPrefixArithmetic	constant
+Edge	PEPSProofs.thmA_regular_torus	PEPSProofs.thmA_regular_torus._proof_1_2	theorem
+Edge	PEPSProofs.thmA_regular_torus	PEPSProofs.SiteIndex	constant
+Edge	PEPSProofs.thmA_regular_torus	PEPSProofs.thmA_regular_torus._proof_1_1	theorem
+Edge	PEPSProofs.thmA_regular_torus	PEPSProofs.gaussianGraphSamples	constant
+Edge	PEPSProofs.thmA_regular_torus	PEPSProofs.torusFullWeight	constant
+Edge	PEPSProofs.thmA_regular_torus	PEPSProofs.prefixRadiusFactor	constant
+Edge	PEPSProofs.thmA_regular_torus	PEPSProofs.Circuit.NormEval	constant
+Edge	PEPSProofs.thmA_regular_torus	PEPSProofs.TorusArithmetic.torusEstimateCount	constant
+Edge	PEPSProofs.thmA_regular_torus	PEPSProofs.gaussianGraphRows	constant
+Edge	PEPSProofs.thmA_regular_torus	PEPSProofs.torus_gaussian_prefix_accuracy	theorem
+Edge	PEPSProofs.thmA_regular_torus	PEPSProofs.TorusActualPrefixLocality	constant
+Edge	PEPSProofs.thmA_regular_torus	PEPSProofs.Circuit.normEval	theorem
+Edge	PEPSProofs.thmA_regular_torus	PEPSProofs.SquareTorusRows	constant
+Edge	PEPSProofs.thmA_regular_torus	PEPSProofs.TorusArithmetic.torusEstimateCount_polynomial	theorem
+Edge	PEPSProofs.thmA_regular_torus	PEPSProofs.run_torusPrefixArithmetic	theorem
+Axioms	PEPSProofs.Circuit.nativePrefix	[propext, Classical.choice, Quot.sound]
+Statement PEPSProofs.Circuit.nativePrefix
+∀ {L D p : ℕ} [inst : NeZero L],
+  D ≠ 0 →
+    ∀ {r : ℕ} (hr : 0 < r),
+      PEPSProofs.Circuit.RealEval PEPSProofs.Circuit.nativeRows fun A => PEPSProofs.nativePrefixArithmetic A hr
+EndStatement
+Edge	PEPSProofs.Circuit.nativePrefix	PEPSProofs.nativeTorusNorm	constant
+Edge	PEPSProofs.Circuit.nativePrefix	PEPSProofs.nativeTorusSquaredNorm	constant
+Edge	PEPSProofs.Circuit.nativePrefix	PEPSProofs.Circuit.Builds	constant
+Edge	PEPSProofs.Circuit.nativePrefix	_private.PEPSProofs.CircuitNative.0.PEPSProofs.Circuit.nativeSweep	theorem
+Edge	PEPSProofs.Circuit.nativePrefix	PEPSProofs.nativePrefixArithmetic._proof_2	theorem
+Edge	PEPSProofs.Circuit.nativePrefix	PEPSProofs.Circuit.Wire	constant
+Edge	PEPSProofs.Circuit.nativePrefix	PEPSProofs.nativePrefixArithmetic._proof_3	theorem
+Edge	PEPSProofs.Circuit.nativePrefix	PEPSProofs.Circuit.nativeRows	constant
+Edge	PEPSProofs.Circuit.nativePrefix	PEPSProofs.TorusLegs	constant
+Edge	PEPSProofs.Circuit.nativePrefix	PEPSProofs.Circuit.RealEval	constant
+Edge	PEPSProofs.Circuit.nativePrefix	PEPSProofs.nativePrefixArithmetic	constant
+Edge	PEPSProofs.Circuit.nativePrefix	PEPSProofs.torusPrefixArithmetic	constant
+Edge	PEPSProofs.Circuit.nativePrefix	PEPSProofs.nativeRowsToSquare	constant
+Edge	PEPSProofs.Circuit.nativePrefix	PEPSProofs.SiteIndex	constant
+Edge	PEPSProofs.Circuit.nativePrefix	PEPSProofs.SiteRows	constant
+Edge	PEPSProofs.Circuit.nativePrefix	PEPSProofs.Circuit.prefixCircuit	theorem
+Edge	PEPSProofs.Circuit.nativePrefix	PEPSProofs.NativeTorusRows	constant
+Edge	PEPSProofs.Circuit.nativePrefix	PEPSProofs.nativeTorusSiteIndexEquiv	constant
+Edge	PEPSProofs.Circuit.nativePrefix	PEPSProofs.run_nativeTorusNorm	theorem
+Edge	PEPSProofs.Circuit.nativePrefix	PEPSProofs.nativePrefixArithmetic._proof_1	theorem
+Edge	PEPSProofs.Circuit.nativePrefix	_private.PEPSProofs.CircuitNative.0.PEPSProofs.Circuit.nativeInput	theorem
+Axioms	PEPSProofs.Circuit.reject_zero_norm	[propext, Classical.choice, Quot.sound]
+Statement PEPSProofs.Circuit.reject_zero_norm
+∀ {L D p : ℕ} [inst : NeZero L] [inst_1 : Fact (1 < L)],
+  D ≠ 0 →
+    p ≠ 0 →
+      ¬PEPSProofs.Circuit.RealEval PEPSProofs.Circuit.rows fun T =>
+          WriterT.mk (PEPSProofs.graphSquaredNorm T, Multiplicative.ofAdd 0)
+EndStatement
+Edge	PEPSProofs.Circuit.reject_zero_norm	_private.PEPSProofs.CircuitCertificate.0.PEPSProofs.Circuit.zero_norm	theorem
+Edge	PEPSProofs.Circuit.reject_zero_norm	PEPSProofs.Circuit.rows	constant
+Edge	PEPSProofs.Circuit.reject_zero_norm	PEPSProofs.graphSquaredNorm	constant
+Edge	PEPSProofs.Circuit.reject_zero_norm	PEPSProofs.Circuit.Builds	constant
+Edge	PEPSProofs.Circuit.reject_zero_norm	PEPSProofs.Circuit.Wire	constant
+Edge	PEPSProofs.Circuit.reject_zero_norm	PEPSProofs.Circuit.RealEval	constant
+Edge	PEPSProofs.Circuit.reject_zero_norm	_private.PEPSProofs.CircuitCertificate.0.PEPSProofs.Circuit.minus_one_norm	theorem
+Edge	PEPSProofs.Circuit.reject_zero_norm	PEPSProofs.SiteIndex	constant
+Edge	PEPSProofs.Circuit.reject_zero_norm	PEPSProofs.Circuit.Builds.zero_re_mono	theorem
+Edge	PEPSProofs.Circuit.reject_zero_norm	PEPSProofs.SquareTorusRows	constant
+Axioms	PEPSProofs.FrontierFive.torusContours	[propext, Classical.choice, Quot.sound]
+Statement PEPSProofs.FrontierFive.torusContours
+(∀ (D : ℕ), 5 ≤ D → PEPSProofs.FrontierFive.TorusContourRelativeNorm D) ∧
+  (∀ (ρ : ℝ),
+      991 / 1000 < ρ →
+        ρ < 1 → ∃ C, 0 < C ∧ ∀ (D : ℕ), 5 ≤ D → D ≤ 12 → PEPSProofs.FrontierFive.TorusContourResponse D C ρ) ∧
+    ∀ (ρ : ℝ),
+      917 / 1000 < ρ → ρ < 1 → ∃ C, 0 < C ∧ ∀ (D : ℕ), 13 ≤ D → PEPSProofs.FrontierFive.TorusContourResponse D C ρ
+EndStatement
+Edge	PEPSProofs.FrontierFive.torusContours	PEPSProofs.FrontierFive.torusContours._proof_1_3	theorem
+Edge	PEPSProofs.FrontierFive.torusContours	PEPSProofs.FrontierFive.TorusContourResponse	constant
+Edge	PEPSProofs.FrontierFive.torusContours	PEPSProofs.FrontierFive.torusContours._proof_1_2	theorem
+Edge	PEPSProofs.FrontierFive.torusContours	PEPSProofs.FrontierFive.torusContour_relativeNorm	theorem
+Edge	PEPSProofs.FrontierFive.torusContours	PEPSProofs.FrontierFive.torusContour_response_low	theorem
+Edge	PEPSProofs.FrontierFive.torusContours	PEPSProofs.FrontierFive.TorusContourRelativeNorm	constant
+Edge	PEPSProofs.FrontierFive.torusContours	PEPSProofs.FrontierFive.torusContour_response_high	theorem
+Edge	PEPSProofs.FrontierFive.torusContours	PEPSProofs.FrontierFive.torusContours._proof_1_1	theorem
+Axioms	PEPSProofs.fiveFullTorus	[propext, Classical.choice, Quot.sound]
+Statement PEPSProofs.fiveFullTorus
+∀ (L p : ℕ) (hL : 3 ≤ L) (hp : 2 ≤ p), PEPSProofs.FiveFullTorusGuarantees L p
+EndStatement
+Edge	PEPSProofs.fiveFullTorus	PEPSProofs.fiveFullLocalSectorEstimates	theorem
+Edge	PEPSProofs.fiveFullTorus	PEPSProofs.fiveFullTorus_of_localSectorBounds	theorem
+Edge	PEPSProofs.fiveFullTorus	PEPSProofs.fiveFullTorus._proof_2	theorem
+Edge	PEPSProofs.fiveFullTorus	PEPSProofs.FiveFullTorusGuarantees	constant
+Edge	PEPSProofs.fiveFullTorus	PEPSProofs.fiveFullTorus._proof_1	theorem
+Edge	PEPSProofs.fiveFullTorus	PEPSProofs.fiveFullTorus._proof_1_1	theorem
+Edge	PEPSProofs.fiveFullTorus	PEPSProofs.fiveFullTorus._proof_4	theorem
+Edge	PEPSProofs.fiveFullTorus	PEPSProofs.fiveFullTorus._proof_3	theorem
+Axioms	PEPSProofs.FrontierFive.fullFrontier	[propext, Classical.choice, Quot.sound]
+Statement PEPSProofs.FrontierFive.fullFrontier
+∀ (D p : ℕ),
+  PEPSProofs.FrontierFive.FullFrontierDimensions p D →
+    ∃ C c, 0 < C ∧ 0 < c ∧ ∀ (L : ℕ) (hL : 3 ≤ L), PEPSProofs.FrontierFive.FullFrontierGuarantees L D p C c
+EndStatement
+Edge	PEPSProofs.FrontierFive.fullFrontier	PEPSProofs.FrontierFive.FullFrontierGuarantees.mk	constant
+Edge	PEPSProofs.FrontierFive.fullFrontier	PEPSProofs.FrontierFive.fullFrontier._proof_1_3	theorem
+Edge	PEPSProofs.FrontierFive.fullFrontier	PEPSProofs.graphSquaredNorm	constant
+Edge	PEPSProofs.FrontierFive.fullFrontier	PEPSProofs.integrable_gaussianCavityDistance	theorem
+Edge	PEPSProofs.FrontierFive.fullFrontier	PEPSProofs.FrontierFive.FixedExteriorDecay	constant
+Edge	PEPSProofs.FrontierFive.fullFrontier	PEPSProofs.FrontierFive.fullFrontier._proof_1_2	theorem
+Edge	PEPSProofs.FrontierFive.fullFrontier	PEPSProofs.FrontierFive.fullFrontier._proof_1_12	theorem
+Edge	PEPSProofs.FrontierFive.fullFrontier	PEPSProofs.FrontierFive.fullFrontier._proof_1_9	theorem
+Edge	PEPSProofs.FrontierFive.fullFrontier	PEPSProofs.FrontierFive.fullExteriorExponent_pos	theorem
+Edge	PEPSProofs.FrontierFive.fullFrontier	PEPSProofs.FrontierFive.fullObservables_fixedExteriorDecay	theorem
+Edge	PEPSProofs.FrontierFive.fullFrontier	PEPSProofs.gaussianGraphSiteSample	constant
+Edge	PEPSProofs.FrontierFive.fullFrontier	PEPSProofs.FrontierFive.fullFrontier._proof_3	theorem
+Edge	PEPSProofs.FrontierFive.fullFrontier	PEPSProofs.gaussianCavityDistance	constant
+Edge	PEPSProofs.FrontierFive.fullFrontier	PEPSProofs.FrontierFive.fullFrontier._proof_2	theorem
+Edge	PEPSProofs.FrontierFive.fullFrontier	PEPSProofs.gaussianGraphLaw	constant
+Edge	PEPSProofs.FrontierFive.fullFrontier	PEPSProofs.FrontierFive.fullFrontier._proof_1_10	theorem
+Edge	PEPSProofs.FrontierFive.fullFrontier	PEPSProofs.FrontierFive.fullExteriorConstant	constant
+Edge	PEPSProofs.FrontierFive.fullFrontier	PEPSProofs.FrontierFive.fullFrontier._proof_1_7	theorem
+Edge	PEPSProofs.FrontierFive.fullFrontier	PEPSProofs.FrontierFive.fullFrontier._proof_1_6	theorem
+Edge	PEPSProofs.FrontierFive.fullFrontier	PEPSProofs.SiteIndex	constant
+Edge	PEPSProofs.FrontierFive.fullFrontier	PEPSProofs.FrontierFive.fullFrontierNormCostBound	constant
+Edge	PEPSProofs.FrontierFive.fullFrontier	PEPSProofs.gaussianGraph_crossRatio_bound	theorem
+Edge	PEPSProofs.FrontierFive.fullFrontier	PEPSProofs.gaussianGraphSamples	constant
+Edge	PEPSProofs.FrontierFive.fullFrontier	_private.PEPSProofs.FullFrontier.0.PEPSProofs.FrontierFive.FullFrontierDimensions.toObservables	theorem
+Edge	PEPSProofs.FrontierFive.fullFrontier	PEPSProofs.FrontierFive.fullFrontier._proof_1_8	theorem
+Edge	PEPSProofs.FrontierFive.fullFrontier	PEPSProofs.FrontierFive.norm_of_exteriorDecay	theorem
+Edge	PEPSProofs.FrontierFive.fullFrontier	_private.PEPSProofs.FullFrontier.0.PEPSProofs.FrontierFive.uniformNormCostBound_le_fullFrontier	theorem
+Edge	PEPSProofs.FrontierFive.fullFrontier	PEPSProofs.FrontierFive.uniformNormCostBound	constant
+Edge	PEPSProofs.FrontierFive.fullFrontier	PEPSProofs.FrontierFive.fullFrontier._proof_1	theorem
+Edge	PEPSProofs.FrontierFive.fullFrontier	PEPSProofs.Circuit.NormEval	constant
+Edge	PEPSProofs.FrontierFive.fullFrontier	PEPSProofs.FrontierFive.FullFrontierDimensions	constant
+Edge	PEPSProofs.FrontierFive.fullFrontier	PEPSProofs.gaussianGraphRows	constant
+Edge	PEPSProofs.FrontierFive.fullFrontier	PEPSProofs.FrontierFive.fullExteriorConstant_pos	theorem
+Edge	PEPSProofs.FrontierFive.fullFrontier	PEPSProofs.FrontierFive.gaussianGraph_squaredNorm_ae_pos	theorem
+Edge	PEPSProofs.FrontierFive.fullFrontier	PEPSProofs.FrontierFive.fullExteriorExponent	constant
+Edge	PEPSProofs.FrontierFive.fullFrontier	PEPSProofs.FrontierFive.fullFrontier._proof_1_11	theorem
+Edge	PEPSProofs.FrontierFive.fullFrontier	PEPSProofs.torus_degree_four	theorem
+Edge	PEPSProofs.FrontierFive.fullFrontier	PEPSProofs.SquareTorusRows	constant
+Edge	PEPSProofs.FrontierFive.fullFrontier	PEPSProofs.gaussianGraphCrossRatio	constant
+Edge	PEPSProofs.FrontierFive.fullFrontier	PEPSProofs.FrontierFive.FullFrontierGuarantees	constant
+Edge	PEPSProofs.FrontierFive.fullFrontier	PEPSProofs.FrontierFive.fullFrontier._proof_1_4	theorem
+Edge	PEPSProofs.FrontierFive.fullFrontier	PEPSProofs.FrontierFive.fullFrontier._proof_1_1	theorem
+Edge	PEPSProofs.FrontierFive.fullFrontier	PEPSProofs.FrontierFive.fullFrontier._proof_1_5	theorem
+Edge	PEPSProofs.FrontierFive.fullFrontier	PEPSProofs.FrontierFive.singleSite_le_of_exteriorDecay	theorem
+Axioms	PEPSProofs.FrontierFive.fullObservables	[propext, Classical.choice, Quot.sound]
+Statement PEPSProofs.FrontierFive.fullObservables
+∀ {L D p : ℕ} (hL : 3 ≤ L),
+  PEPSProofs.FrontierFive.FullObservablesDimensions p D →
+    ∀ {m : ℕ},
+      1 ≤ m →
+        ∀ (X : Finset (TNLean.PEPS.TorusVertex L L)),
+          X.card ≤ m →
+            ∀ (φ : ↥X → Fin p → ℂ),
+              (∀ (v : ↥X), ∑ s, Complex.normSq (φ v s) = 1) →
+                ∀ (O : Matrix (↥X → Fin p) (↥X → Fin p) ℂ),
+                  O.IsHermitian →
+                    ∀ (i j : TNLean.PEPS.TorusVertex L L) (hij : i ≠ j) (A B : Matrix (Fin p) (Fin p) ℂ),
+                      A.IsHermitian →
+                        B.IsHermitian →
+                          ‖A‖ ≤ 1 →
+                            ‖B‖ ≤ 1 →
+                              ∀ {ε η : ℝ},
+                                0 < ε →
+                                  ε < 1 →
+                                    0 < η →
+                                      η < 1 →
+                                        have ψ := fun X_1 x =>
+                                          (PEPSProofs.FrontierFive.exteriorCut (TNLean.PEPS.torusGraph L L)
+                                                X_1).cutWavefunction
+                                            (PEPSProofs.gaussianGraphRows x);
+                                        have μ := PEPSProofs.gaussianGraphLaw (TNLean.PEPS.torusGraph L L) D p;
+                                        have n := fun x => PEPSProofs.projectedStateNorm (ψ X x) φ;
+                                        have q := fun x => n x / PEPSProofs.observableStateNorm (ψ X x);
+                                        have e := fun x => (PEPSProofs.normalizedObservableExpectation (ψ X x)) O;
+                                        have corr := fun x =>
+                                          (PEPSProofs.normalizedObservableExpectation (ψ {i, j} x))
+                                              (PEPSProofs.FrontierFive.pairProductObservable i j hij A B) -
+                                            (PEPSProofs.normalizedObservableExpectation (ψ {i} x))
+                                                (PEPSProofs.FrontierFive.singletonObservable i A) *
+                                              (PEPSProofs.normalizedObservableExpectation (ψ {j} x))
+                                                (PEPSProofs.FrontierFive.singletonObservable j B);
+                                        ∃ evaluate,
+                                          PEPSProofs.Circuit.ObservablesEval PEPSProofs.Circuit.rows evaluate ∧
+                                            (∀ (T : PEPSProofs.SquareTorusRows L D p),
+                                                ↑(Multiplicative.toAdd (WriterT.run (evaluate T)).2) ≤
+                                                  PEPSProofs.FrontierFive.uniformObservablesCostBound (L * L) D p m
+                                                    (PEPSProofs.FrontierFive.fullExteriorConstant D (max m 2))
+                                                    (PEPSProofs.FrontierFive.fullExteriorExponent D) ε η) ∧
+                                              μ.real
+                                                  {x |
+                                                    have r :=
+                                                      (WriterT.run (evaluate (PEPSProofs.gaussianGraphRows x))).1;
+                                                    (|r.bornProbability - q x| > ε * q x ∨
+                                                        |r.projectedNorm - n x| > ε * n x) ∨
+                                                      ‖↑r.expectation - e x‖ > ε * ‖O‖ ∨
+                                                        ‖↑r.connectedCorrelation - corr x‖ > ε} ≤
+                                                η
+EndStatement
+Edge	PEPSProofs.FrontierFive.fullObservables	PEPSProofs.FrontierFive.uniformObservablesCostBound	constant
+Edge	PEPSProofs.FrontierFive.fullObservables	PEPSProofs.FrontierFive.FullObservablesDimensions	constant
+Edge	PEPSProofs.FrontierFive.fullObservables	PEPSProofs.FrontierFive.fullObservables._proof_1_3	theorem
+Edge	PEPSProofs.FrontierFive.fullObservables	PEPSProofs.normalizedObservableExpectation	constant
+Edge	PEPSProofs.FrontierFive.fullObservables	PEPSProofs.Circuit.rows	constant
+Edge	PEPSProofs.FrontierFive.fullObservables	PEPSProofs.FrontierFive.FiveObservableOutputs.connectedCorrelation	constant
+Edge	PEPSProofs.FrontierFive.fullObservables	PEPSProofs.FrontierFive.Cut.cutWavefunction	constant
+Edge	PEPSProofs.FrontierFive.fullObservables	PEPSProofs.FrontierFive.fullObservables._proof_1	theorem
+Edge	PEPSProofs.FrontierFive.fullObservables	_private.PEPSProofs.FullObservables.0.PEPSProofs.FrontierFive.FullObservablesDimensions.physical_bond	theorem
+Edge	PEPSProofs.FrontierFive.fullObservables	PEPSProofs.observableStateNorm	constant
+Edge	PEPSProofs.FrontierFive.fullObservables	PEPSProofs.FrontierFive.pairProductObservable	constant
+Edge	PEPSProofs.FrontierFive.fullObservables	PEPSProofs.FrontierFive.fullExteriorExponent_pos	theorem
+Edge	PEPSProofs.FrontierFive.fullObservables	PEPSProofs.FrontierFive.fullObservables_fixedExteriorDecay	theorem
+Edge	PEPSProofs.FrontierFive.fullObservables	PEPSProofs.gaussianGraphSiteSample	constant
+Edge	PEPSProofs.FrontierFive.fullObservables	PEPSProofs.FrontierFive.Cut.removed	constant
+Edge	PEPSProofs.FrontierFive.fullObservables	PEPSProofs.gaussianGraphLaw	constant
+Edge	PEPSProofs.FrontierFive.fullObservables	PEPSProofs.FrontierFive.FiveObservableOutputs.expectation	constant
+Edge	PEPSProofs.FrontierFive.fullObservables	PEPSProofs.FrontierFive.fullExteriorConstant	constant
+Edge	PEPSProofs.FrontierFive.fullObservables	PEPSProofs.Circuit.ObservablesEval	constant
+Edge	PEPSProofs.FrontierFive.fullObservables	PEPSProofs.FrontierFive.fullObservables.match_1_1	constant
+Edge	PEPSProofs.FrontierFive.fullObservables	PEPSProofs.FrontierFive.exteriorCut	constant
+Edge	PEPSProofs.FrontierFive.fullObservables	PEPSProofs.FrontierFive.fullObservables._proof_1_4	theorem
+Edge	PEPSProofs.FrontierFive.fullObservables	PEPSProofs.SiteIndex	constant
+Edge	PEPSProofs.FrontierFive.fullObservables	PEPSProofs.gaussianGraphSamples	constant
+Edge	PEPSProofs.FrontierFive.fullObservables	PEPSProofs.FrontierFive.fullObservables._proof_1_6	theorem
+Edge	PEPSProofs.FrontierFive.fullObservables	PEPSProofs.FrontierFive.fullObservables._proof_1_5	theorem
+Edge	PEPSProofs.FrontierFive.fullObservables	PEPSProofs.gaussianGraphRows	constant
+Edge	PEPSProofs.FrontierFive.fullObservables	PEPSProofs.FrontierFive.fullExteriorConstant_pos	theorem
+Edge	PEPSProofs.FrontierFive.fullObservables	PEPSProofs.FrontierFive.FiveObservableOutputs.bornProbability	constant
+Edge	PEPSProofs.FrontierFive.fullObservables	PEPSProofs.FrontierFive.fullExteriorExponent	constant
+Edge	PEPSProofs.FrontierFive.fullObservables	PEPSProofs.FrontierFive.FiveObservableOutputs	constant
+Edge	PEPSProofs.FrontierFive.fullObservables	PEPSProofs.FrontierFive.Cut.Remaining	constant
+Edge	PEPSProofs.FrontierFive.fullObservables	PEPSProofs.projectedStateNorm	constant
+Edge	PEPSProofs.FrontierFive.fullObservables	PEPSProofs.torus_degree_four	theorem
+Edge	PEPSProofs.FrontierFive.fullObservables	PEPSProofs.FrontierFive.singletonObservable	constant
+Edge	PEPSProofs.FrontierFive.fullObservables	PEPSProofs.SquareTorusRows	constant
+Edge	PEPSProofs.FrontierFive.fullObservables	PEPSProofs.FrontierFive.fullObservables._proof_2	theorem
+Edge	PEPSProofs.FrontierFive.fullObservables	PEPSProofs.FrontierFive.fullObservables_of_exteriorDecay	theorem
+Edge	PEPSProofs.FrontierFive.fullObservables	PEPSProofs.FrontierFive.FiveObservableOutputs.projectedNorm	constant
+Axioms	PEPSProofs.Circuit.joint	[propext, Classical.choice, Quot.sound]
+Statement PEPSProofs.Circuit.joint
+∀ {Ω : Type} {Γ : Set (PEPSProofs.Circuit.Wire Ω)}
+  {P : Ω → TNLean.MPS.AreaLaw.RationalContractionCost.Arithmetic (ℝ × ℝ)}
+  {O C : Ω → TNLean.MPS.AreaLaw.RationalContractionCost.Arithmetic ℝ},
+  PEPSProofs.Circuit.PairEval Γ P →
+    PEPSProofs.Circuit.RealEval Γ O →
+      PEPSProofs.Circuit.RealEval Γ C →
+        PEPSProofs.Circuit.ObservablesEval Γ fun x =>
+          PEPSProofs.FrontierFive.fiveFullObservablesEstimate (P x) (O x) (C x)
+EndStatement
+Edge	PEPSProofs.Circuit.joint	PEPSProofs.Circuit.joint._simp_1_1	theorem
+Edge	PEPSProofs.Circuit.joint	PEPSProofs.FrontierFive.FiveObservableOutputs.connectedCorrelation	constant
+Edge	PEPSProofs.Circuit.joint	PEPSProofs.Circuit.Builds	constant
+Edge	PEPSProofs.Circuit.joint	PEPSProofs.Circuit.joint._simp_1_4	theorem
+Edge	PEPSProofs.Circuit.joint	PEPSProofs.Circuit.joint._simp_1_3	theorem
+Edge	PEPSProofs.Circuit.joint	PEPSProofs.Circuit.Wire	constant
+Edge	PEPSProofs.Circuit.joint	PEPSProofs.Circuit.RealEval	constant
+Edge	PEPSProofs.Circuit.joint	PEPSProofs.FrontierFive.FiveObservableOutputs.expectation	constant
+Edge	PEPSProofs.Circuit.joint	PEPSProofs.Circuit.ObservablesEval	constant
+Edge	PEPSProofs.Circuit.joint	PEPSProofs.Circuit.PairEval	constant
+Edge	PEPSProofs.Circuit.joint	PEPSProofs.Circuit.joint._simp_1_2	theorem
+Edge	PEPSProofs.Circuit.joint	PEPSProofs.Circuit.Builds.outputs	constant
+Edge	PEPSProofs.Circuit.joint	PEPSProofs.FrontierFive.FiveObservableOutputs.bornProbability	constant
+Edge	PEPSProofs.Circuit.joint	PEPSProofs.FrontierFive.fiveFullObservablesEstimate	constant
+Edge	PEPSProofs.Circuit.joint	PEPSProofs.FrontierFive.FiveObservableOutputs	constant
+Edge	PEPSProofs.Circuit.joint	PEPSProofs.FrontierFive.FiveObservableOutputs.mk	constant
+Edge	PEPSProofs.Circuit.joint	PEPSProofs.Circuit.Builds.both	constant
+Edge	PEPSProofs.Circuit.joint	PEPSProofs.FrontierFive.FiveObservableOutputs.projectedNorm	constant
+Axioms	PEPSProofs.Circuit.Builds.capacity	[propext, Classical.choice, Quot.sound]
+Statement PEPSProofs.Circuit.Builds.capacity
+∀ {Ω : Type} {Γ Δ : Set (PEPSProofs.Circuit.Wire Ω)} {n : ℕ},
+  PEPSProofs.Circuit.Builds Γ n Δ →
+    ∃ S,
+      S.card ≤ n ∧
+        ∀ f ∈ Δ, (∃ c, ∀ (x : Ω), (f x).re = c) ∨ (∃ g ∈ Γ, ∀ (x : Ω), (f x).re = (g x).re) ∨ (fun x => (f x).re) ∈ S
+EndStatement
+Edge	PEPSProofs.Circuit.Builds.capacity	PEPSProofs.Circuit.Builds	constant
+Edge	PEPSProofs.Circuit.Builds.capacity	PEPSProofs.Circuit.Builds.rec	constant
+Edge	PEPSProofs.Circuit.Builds.capacity	PEPSProofs.Circuit.Wire	constant
+Axioms	PEPSProofs.Circuit.reject_one_gate_pair	[propext, Classical.choice, Quot.sound]
+Statement PEPSProofs.Circuit.reject_one_gate_pair
+¬PEPSProofs.Circuit.PairEval {fun x => ↑x} fun x => WriterT.mk ((x + 1, x + 2), Multiplicative.ofAdd 1)
+EndStatement
+Edge	PEPSProofs.Circuit.reject_one_gate_pair	_private.PEPSProofs.CircuitCapacity.0.PEPSProofs.Circuit.shifted_outputs	theorem
+Edge	PEPSProofs.Circuit.reject_one_gate_pair	PEPSProofs.Circuit.Builds	constant
+Edge	PEPSProofs.Circuit.reject_one_gate_pair	PEPSProofs.Circuit.Wire	constant
+Edge	PEPSProofs.Circuit.reject_one_gate_pair	PEPSProofs.Circuit.PairEval	constant
+Axioms	PEPSProofs.Circuit.shared_one_gate_pair	[propext, Classical.choice, Quot.sound]
+Statement PEPSProofs.Circuit.shared_one_gate_pair
+PEPSProofs.Circuit.PairEval {fun x => ↑x} fun x => WriterT.mk ((x + 1, x + 1), Multiplicative.ofAdd 1)
+EndStatement
+Edge	PEPSProofs.Circuit.shared_one_gate_pair	PEPSProofs.Circuit.Builds.const	constant
+Edge	PEPSProofs.Circuit.shared_one_gate_pair	PEPSProofs.Circuit.Cost	constant
+Edge	PEPSProofs.Circuit.shared_one_gate_pair	PEPSProofs.Circuit.Builds	constant
+Edge	PEPSProofs.Circuit.shared_one_gate_pair	PEPSProofs.Circuit.Wire	constant
+Edge	PEPSProofs.Circuit.shared_one_gate_pair	PEPSProofs.Circuit.wire	theorem
+Edge	PEPSProofs.Circuit.shared_one_gate_pair	PEPSProofs.Circuit.Builds.add	constant
+Edge	PEPSProofs.Circuit.shared_one_gate_pair	PEPSProofs.Circuit.PairEval	constant
+Axioms	PEPSProofs.Circuit.reject_zero_shift	[propext, Classical.choice, Quot.sound]
+Statement PEPSProofs.Circuit.reject_zero_shift
+¬PEPSProofs.Circuit.RealEval {fun x => ↑x} fun x => WriterT.mk (x + 1, Multiplicative.ofAdd 0)
+EndStatement
+Edge	PEPSProofs.Circuit.reject_zero_shift	_private.PEPSProofs.CircuitCapacity.0.PEPSProofs.Circuit.shifted_outputs	theorem
+Edge	PEPSProofs.Circuit.reject_zero_shift	PEPSProofs.Circuit.Builds	constant
+Edge	PEPSProofs.Circuit.reject_zero_shift	PEPSProofs.Circuit.Wire	constant
+Edge	PEPSProofs.Circuit.reject_zero_shift	PEPSProofs.Circuit.RealEval	constant
+Axioms	PEPSProofs.ReadoutBorn.bornSparseSampling	[propext, Classical.choice, Quot.sound]
+Statement PEPSProofs.ReadoutBorn.bornSparseSampling
+∀ {L D p : ℕ} [inst : NeZero L] [inst_1 : NeZero p] [inst_2 : Fact (1 < L)] [inst_3 : Fact (2 < L)] {k : ℕ},
+  0 < k →
+    ∀ (e : Fin k ↪ TNLean.PEPS.TorusVertex L L),
+      0 < D →
+        1 < p →
+          ∀ {r : ℕ},
+            2 ≤ r →
+              (∀ (i j : Fin k), i ≠ j → r ≤ (TNLean.PEPS.torusGraph L L).dist (e i) (e j)) →
+                ∀ {s t ε η : ℝ},
+                  0 < s →
+                    s < 1 →
+                      1 < t →
+                        0 < ε →
+                          ε < 1 →
+                            0 < η →
+                              η < 1 →
+                                PEPSProofs.ReadoutBorn.bornTiltOrdinaryCost D p s < ⊤ →
+                                  PEPSProofs.ReadoutBorn.bornTiltSkippedCost D p s < ⊤ →
+                                    PEPSProofs.ReadoutBorn.bornTiltSharpCost D p s < ⊤ →
+                                      PEPSProofs.ReadoutBorn.bornTiltMeasuredMultiplier D p s ^ (2 / ↑r) *
+                                            (PEPSProofs.ReadoutBorn.bornTiltInteriorWeight D p s +
+                                              PEPSProofs.ReadoutBorn.bornTiltRingWeight D p s) <
+                                          1 →
+                                        have C := PEPSProofs.ReadoutBorn.bornTiltCrossRatioLogConstant D p r s t;
+                                        have θ :=
+                                          PEPSProofs.ReadoutBorn.bornTiltCrossRatioRate D p r s t
+                                            (PEPSProofs.ReadoutBorn.bornTiltReferenceWeight D p r s);
+                                        have β := -Real.log θ;
+                                        have a := 64 * Real.log ↑D / β;
+                                        have C₁ := 24 * C / (1 - θ) ^ 2;
+                                        have X := ↑(k * p * (L * L)) / (ε * η);
+                                        have radius := PEPSProofs.ReadoutBorn.sharpSparseSamplingRadius L p k C θ ε η;
+                                        have μ := PEPSProofs.gaussianGraphLaw (TNLean.PEPS.torusGraph L L) D p;
+                                        have P := fun z =>
+                                          PEPSProofs.ReadoutBorn.sharpOrderedHistoryMass
+                                            (PEPSProofs.gaussianGraphRows z) e;
+                                        have Q := fun z =>
+                                          PEPSProofs.SequentialSampling.transcript
+                                            (fun i h =>
+                                              PEPSProofs.SequentialSampling.normalizedMass
+                                                (PEPSProofs.ReadoutBorn.sharpSparseOrderedWeight
+                                                  (PEPSProofs.gaussianGraphRows z) e radius i h))
+                                            k;
+                                        have Good := {z | PEPSProofs.SequentialSampling.finiteTV (P z) (Q z) ≤ ε};
+                                        have Run := fun A u =>
+                                          WriterT.run
+                                            (PEPSProofs.ReadoutBorn.countedSharpSparseTranscript A e radius u);
+                                        MeasurableSet Good ∧
+                                          1 - η ≤ μ.real Good ∧
+                                            ↑radius ≤ 1 + 4 / β * Real.log (C₁ * X) ∧
+                                              (∀ᵐ (z :
+                                                  PEPSProofs.gaussianGraphSamples (TNLean.PEPS.torusGraph L L) D p) ∂μ,
+                                                  ∀ (h : Fin k → Fin p),
+                                                    (MeasureTheory.Measure.pi fun x => MeasureTheory.volume)
+                                                        {u | (Run (PEPSProofs.gaussianGraphRows z) u).1 = h} =
+                                                      ENNReal.ofReal (Q z h)) ∧
+                                                ∀ (A : PEPSProofs.SquareTorusRows L D p) (u : Fin k → ↑unitInterval),
+                                                  ↑(Multiplicative.toAdd (Run A u).2) ≤
+                                                    (6 * ↑p + 26) * C₁ ^ a * ↑(k * p * (L * L)) * X ^ (2 * a)
+EndStatement
+Edge	PEPSProofs.ReadoutBorn.bornSparseSampling	PEPSProofs.SequentialSampling.normalizedMass	constant
+Edge	PEPSProofs.ReadoutBorn.bornSparseSampling	PEPSProofs.ReadoutBorn.bornTiltOrdinaryCost	constant
+Edge	PEPSProofs.ReadoutBorn.bornSparseSampling	PEPSProofs.ReadoutBorn.sharpSparseSamplingRadius_le_log	theorem
+Edge	PEPSProofs.ReadoutBorn.bornSparseSampling	PEPSProofs.ReadoutBorn.bornTiltMeasuredMultiplier	constant
+Edge	PEPSProofs.ReadoutBorn.bornSparseSampling	PEPSProofs.ReadoutBorn.bornTiltRingWeight	constant
+Edge	PEPSProofs.ReadoutBorn.bornSparseSampling	PEPSProofs.prefixRadius._proof_1	theorem
+Edge	PEPSProofs.ReadoutBorn.bornSparseSampling	PEPSProofs.ReadoutBorn.bornTiltCrossRatioLogConstant	constant
+Edge	PEPSProofs.ReadoutBorn.bornSparseSampling	PEPSProofs.ReadoutBorn.bornSparseSampling_good_measure_ge	theorem
+Edge	PEPSProofs.ReadoutBorn.bornSparseSampling	PEPSProofs.ReadoutBorn.measurable_bornSparseSamplingTV	theorem
+Edge	PEPSProofs.ReadoutBorn.bornSparseSampling	PEPSProofs.ReadoutBorn.gaussianGraph_bornDefect_ae_pos	theorem
+Edge	PEPSProofs.ReadoutBorn.bornSparseSampling	PEPSProofs.gaussianGraphSiteSample	constant
+Edge	PEPSProofs.ReadoutBorn.bornSparseSampling	PEPSProofs.prefixRadius._proof_2	theorem
+Edge	PEPSProofs.ReadoutBorn.bornSparseSampling	PEPSProofs.gaussianGraphLaw	constant
+Edge	PEPSProofs.ReadoutBorn.bornSparseSampling	PEPSProofs.partialContraction	constant
+Edge	PEPSProofs.ReadoutBorn.bornSparseSampling	PEPSProofs.ReadoutBorn.sharpSparseSamplingRadius	constant
+Edge	PEPSProofs.ReadoutBorn.bornSparseSampling	PEPSProofs.ReadoutBorn.bornSparseSamplingRadiusFactor_le	theorem
+Edge	PEPSProofs.ReadoutBorn.bornSparseSampling	PEPSProofs.ReadoutBorn.bornTiltCrossRatioRate	constant
+Edge	PEPSProofs.ReadoutBorn.bornSparseSampling	PEPSProofs.SiteIndex	constant
+Edge	PEPSProofs.ReadoutBorn.bornSparseSampling	PEPSProofs.ReadoutBorn.bornSparseSampling_rate_bounds	theorem
+Edge	PEPSProofs.ReadoutBorn.bornSparseSampling	PEPSProofs.gaussianGraphSamples	constant
+Edge	PEPSProofs.ReadoutBorn.bornSparseSampling	PEPSProofs.ReadoutBorn.bornSparseSampling_complexity_bounds	theorem
+Edge	PEPSProofs.ReadoutBorn.bornSparseSampling	PEPSProofs.ReadoutBorn.countedSharpSparseTranscript	constant
+Edge	PEPSProofs.ReadoutBorn.bornSparseSampling	PEPSProofs.ReadoutBorn.countedSharpSparseTranscript_law	theorem
+Edge	PEPSProofs.ReadoutBorn.bornSparseSampling	PEPSProofs.ReadoutBorn.bornTiltReferenceWeight	constant
+Edge	PEPSProofs.ReadoutBorn.bornSparseSampling	PEPSProofs.ReadoutBorn.bornTiltCrossRatioLogConstant_ge_one	theorem
+Edge	PEPSProofs.ReadoutBorn.bornSparseSampling	PEPSProofs.ReadoutBorn.bornSparseSampling_probability	theorem
+Edge	PEPSProofs.ReadoutBorn.bornSparseSampling	PEPSProofs.prefixRadiusFactor	constant
+Edge	PEPSProofs.ReadoutBorn.bornSparseSampling	PEPSProofs.gaussianGraphRows	constant
+Edge	PEPSProofs.ReadoutBorn.bornSparseSampling	PEPSProofs.prefixRadius._proof_3	theorem
+Edge	PEPSProofs.ReadoutBorn.bornSparseSampling	PEPSProofs.ReadoutBorn.bornTiltSkippedCost	constant
+Edge	PEPSProofs.ReadoutBorn.bornSparseSampling	PEPSProofs.SequentialSampling.transcript	constant
+Edge	PEPSProofs.ReadoutBorn.bornSparseSampling	PEPSProofs.ReadoutBorn.two_le_bondDim_of_bornTiltCondition	theorem
+Edge	PEPSProofs.ReadoutBorn.bornSparseSampling	PEPSProofs.ReadoutBorn.sharpOrderedHistoryMass	constant
+Edge	PEPSProofs.ReadoutBorn.bornSparseSampling	PEPSProofs.ReadoutBorn.bornTiltSharpCost	constant
+Edge	PEPSProofs.ReadoutBorn.bornSparseSampling	PEPSProofs.ReadoutBorn.countedSharpSparseTranscript_polynomial	theorem
+Edge	PEPSProofs.ReadoutBorn.bornSparseSampling	PEPSProofs.ReadoutBorn.bornDefectRows	constant
+Edge	PEPSProofs.ReadoutBorn.bornSparseSampling	PEPSProofs.ReadoutBorn.sharpSparseOrderedWeight	constant
+Edge	PEPSProofs.ReadoutBorn.bornSparseSampling	PEPSProofs.SequentialSampling.finiteTV	constant
+Edge	PEPSProofs.ReadoutBorn.bornSparseSampling	PEPSProofs.SquareTorusRows	constant
+Edge	PEPSProofs.ReadoutBorn.bornSparseSampling	PEPSProofs.ReadoutBorn.bornTiltInteriorWeight	constant
+Axioms	PEPSProofs.ReadoutBorn.bornSparseSampling_smallTorus	[propext, Classical.choice, Quot.sound]
+Statement PEPSProofs.ReadoutBorn.bornSparseSampling_smallTorus
+∀ {L D p : ℕ} [inst : NeZero L] [inst_1 : NeZero p] {k : ℕ},
+  0 < k →
+    ∀ (e : Fin k ↪ TNLean.PEPS.TorusVertex L L),
+      L ≤ 2 →
+        0 < D →
+          1 < p →
+            ∀ {r : ℕ} {s t ε η : ℝ},
+              0 < s →
+                s < 1 →
+                  1 < t →
+                    0 < ε →
+                      ε < 1 →
+                        0 < η →
+                          η < 1 →
+                            PEPSProofs.ReadoutBorn.bornTiltOrdinaryCost D p s < ⊤ →
+                              PEPSProofs.ReadoutBorn.bornTiltMeasuredMultiplier D p s ^ (2 / ↑r) *
+                                    (PEPSProofs.ReadoutBorn.bornTiltInteriorWeight D p s +
+                                      PEPSProofs.ReadoutBorn.bornTiltRingWeight D p s) <
+                                  1 →
+                                have C := PEPSProofs.ReadoutBorn.bornTiltCrossRatioLogConstant D p r s t;
+                                have θ :=
+                                  PEPSProofs.ReadoutBorn.bornTiltCrossRatioRate D p r s t
+                                    (PEPSProofs.ReadoutBorn.bornTiltReferenceWeight D p r s);
+                                have β := -Real.log θ;
+                                have a := 64 * Real.log ↑D / β;
+                                have C₁ := 24 * C / (1 - θ) ^ 2;
+                                have X := ↑(k * p * (L * L)) / (ε * η);
+                                have radius := 0;
+                                have μ := PEPSProofs.nativeTorusLaw L D p;
+                                have P := fun z =>
+                                  PEPSProofs.ReadoutBorn.nativeTorusBornMarginal (PEPSProofs.nativeTorusGaussianRows z)
+                                    e;
+                                have Run := fun A u =>
+                                  WriterT.run (PEPSProofs.ReadoutBorn.countedNativeSmallTorusTranscript A e u);
+                                have Q := fun z h =>
+                                  ((MeasureTheory.Measure.pi fun x => MeasureTheory.volume)
+                                      {u | (Run (PEPSProofs.nativeTorusGaussianRows z) u).1 = h}).toReal;
+                                L / 2 ≤ radius + 1 ∧
+                                  ↑radius ≤ 1 + 4 / β * Real.log (C₁ * X) ∧
+                                    1 - η ≤ μ.real {z | PEPSProofs.SequentialSampling.finiteTV (Q z) (P z) ≤ ε} ∧
+                                      (∀ᵐ (z : PEPSProofs.nativeTorusSamples L D p) ∂μ,
+                                          ∀ (h : Fin k → Fin p),
+                                            (MeasureTheory.Measure.pi fun x => MeasureTheory.volume)
+                                                {u | (Run (PEPSProofs.nativeTorusGaussianRows z) u).1 = h} =
+                                              ENNReal.ofReal (P z h)) ∧
+                                        ∀ (A : PEPSProofs.NativeTorusRows L D p) (u : Fin k → ↑unitInterval),
+                                          ↑(Multiplicative.toAdd (Run A u).2) ≤
+                                            (6 * ↑p + 26) * C₁ ^ a * ↑(k * p * (L * L)) * X ^ (2 * a)
+EndStatement
+Edge	PEPSProofs.ReadoutBorn.bornSparseSampling_smallTorus	PEPSProofs.ReadoutBorn.bornTiltOrdinaryCost	constant
+Edge	PEPSProofs.ReadoutBorn.bornSparseSampling_smallTorus	PEPSProofs.ReadoutBorn.bornTiltMeasuredMultiplier	constant
+Edge	PEPSProofs.ReadoutBorn.bornSparseSampling_smallTorus	PEPSProofs.ReadoutBorn.bornTiltRingWeight	constant
+Edge	PEPSProofs.ReadoutBorn.bornSparseSampling_smallTorus	PEPSProofs.prefixRadius._proof_1	theorem
+Edge	PEPSProofs.ReadoutBorn.bornSparseSampling_smallTorus	PEPSProofs.ReadoutBorn.bornTiltCrossRatioLogConstant	constant
+Edge	PEPSProofs.ReadoutBorn.bornSparseSampling_smallTorus	PEPSProofs.ReadoutBorn.countedNativeSmallTorusTranscript_cost_monomial	theorem
+Edge	PEPSProofs.ReadoutBorn.bornSparseSampling_smallTorus	PEPSProofs.ReadoutBorn.countedNativeSmallTorusTranscript_gaussian_ae	theorem
+Edge	PEPSProofs.ReadoutBorn.bornSparseSampling_smallTorus	PEPSProofs.nativeTorusGaussianRows	constant
+Edge	PEPSProofs.ReadoutBorn.bornSparseSampling_smallTorus	PEPSProofs.TorusLegs	constant
+Edge	PEPSProofs.ReadoutBorn.bornSparseSampling_smallTorus	PEPSProofs.prefixRadius._proof_2	theorem
+Edge	PEPSProofs.ReadoutBorn.bornSparseSampling_smallTorus	PEPSProofs.ReadoutBorn.bornSparseSampling_smallTorus._proof_1_1	theorem
+Edge	PEPSProofs.ReadoutBorn.bornSparseSampling_smallTorus	PEPSProofs.nativeTorusLaw	constant
+Edge	PEPSProofs.ReadoutBorn.bornSparseSampling_smallTorus	PEPSProofs.ReadoutBorn.bornSparseSamplingRadiusFactor_le	theorem
+Edge	PEPSProofs.ReadoutBorn.bornSparseSampling_smallTorus	PEPSProofs.ReadoutBorn.bornTiltCrossRatioRate	constant
+Edge	PEPSProofs.ReadoutBorn.bornSparseSampling_smallTorus	PEPSProofs.ReadoutBorn.bornSparseSampling_rate_bounds	theorem
+Edge	PEPSProofs.ReadoutBorn.bornSparseSampling_smallTorus	PEPSProofs.ReadoutBorn.bornSparseSampling_complexity_bounds	theorem
+Edge	PEPSProofs.ReadoutBorn.bornSparseSampling_smallTorus	PEPSProofs.ReadoutBorn.bornTiltReferenceWeight	constant
+Edge	PEPSProofs.ReadoutBorn.bornSparseSampling_smallTorus	PEPSProofs.ReadoutBorn.bornTiltCrossRatioLogConstant_ge_one	theorem
+Edge	PEPSProofs.ReadoutBorn.bornSparseSampling_smallTorus	PEPSProofs.ReadoutBorn.countedNativeSmallTorusTranscript	constant
+Edge	PEPSProofs.ReadoutBorn.bornSparseSampling_smallTorus	PEPSProofs.NativeTorusRows	constant
+Edge	PEPSProofs.ReadoutBorn.bornSparseSampling_smallTorus	PEPSProofs.prefixRadius._proof_3	theorem
+Edge	PEPSProofs.ReadoutBorn.bornSparseSampling_smallTorus	PEPSProofs.SequentialSampling.finiteTV	constant
+Edge	PEPSProofs.ReadoutBorn.bornSparseSampling_smallTorus	PEPSProofs.ReadoutBorn.nativeTorusBornMarginal	constant
+Edge	PEPSProofs.ReadoutBorn.bornSparseSampling_smallTorus	PEPSProofs.ReadoutBorn.countedNativeSmallTorusTranscript_gaussian_probability	theorem
+Edge	PEPSProofs.ReadoutBorn.bornSparseSampling_smallTorus	PEPSProofs.ReadoutBorn.bornTiltInteriorWeight	constant
+Edge	PEPSProofs.ReadoutBorn.bornSparseSampling_smallTorus	PEPSProofs.nativeTorusSamples	constant
+Axioms	PEPSProofs.ReadoutBorn.bornSparseSampling_empty	[propext, Classical.choice, Quot.sound]
+Statement PEPSProofs.ReadoutBorn.bornSparseSampling_empty
+∀ {L D p : ℕ} [inst : NeZero L] [inst_1 : NeZero p] [inst_2 : Fact (1 < L)] [inst_3 : Fact (2 < L)]
+  (e : Fin 0 ↪ TNLean.PEPS.TorusVertex L L),
+  0 < D →
+    (∀ᵐ (z :
+        PEPSProofs.gaussianGraphSamples (TNLean.PEPS.torusGraph L L) D
+          p) ∂PEPSProofs.gaussianGraphLaw (TNLean.PEPS.torusGraph L L) D p,
+        ∀ (h : Fin 0 → Fin p),
+          PEPSProofs.ReadoutBorn.sharpOrderedHistoryMass (PEPSProofs.gaussianGraphRows z) e h = 1 ∧
+            (MeasureTheory.Measure.pi fun x => MeasureTheory.volume)
+                {u |
+                  (WriterT.run
+                        (PEPSProofs.ReadoutBorn.countedSharpSparseTranscript (PEPSProofs.gaussianGraphRows z) e 0
+                          u)).1 =
+                    h} =
+              1) ∧
+      ∀ (A : PEPSProofs.SquareTorusRows L D p) (u : Fin 0 → ↑unitInterval),
+        Multiplicative.toAdd (WriterT.run (PEPSProofs.ReadoutBorn.countedSharpSparseTranscript A e 0 u)).2 = 0
+EndStatement
+Edge	PEPSProofs.ReadoutBorn.bornSparseSampling_empty	PEPSProofs.SequentialSampling.normalizedMass	constant
+Edge	PEPSProofs.ReadoutBorn.bornSparseSampling_empty	PEPSProofs.ReadoutBorn.transcript_sharpOrderedWeight	theorem
+Edge	PEPSProofs.ReadoutBorn.bornSparseSampling_empty	PEPSProofs.ReadoutBorn.gaussianGraph_bornDefect_ae_pos	theorem
+Edge	PEPSProofs.ReadoutBorn.bornSparseSampling_empty	PEPSProofs.gaussianGraphSiteSample	constant
+Edge	PEPSProofs.ReadoutBorn.bornSparseSampling_empty	PEPSProofs.ReadoutBorn.sharpOrderedPrefix	constant
+Edge	PEPSProofs.ReadoutBorn.bornSparseSampling_empty	PEPSProofs.gaussianGraphLaw	constant
+Edge	PEPSProofs.ReadoutBorn.bornSparseSampling_empty	PEPSProofs.partialContraction	constant
+Edge	PEPSProofs.ReadoutBorn.bornSparseSampling_empty	PEPSProofs.SiteIndex	constant
+Edge	PEPSProofs.ReadoutBorn.bornSparseSampling_empty	PEPSProofs.gaussianGraphSamples	constant
+Edge	PEPSProofs.ReadoutBorn.bornSparseSampling_empty	PEPSProofs.ReadoutBorn.countedSharpSparseTranscript	constant
+Edge	PEPSProofs.ReadoutBorn.bornSparseSampling_empty	PEPSProofs.gaussianGraphRows	constant
+Edge	PEPSProofs.ReadoutBorn.bornSparseSampling_empty	PEPSProofs.SequentialSampling.transcript	constant
+Edge	PEPSProofs.ReadoutBorn.bornSparseSampling_empty	PEPSProofs.ReadoutBorn.sharpOrderedHistoryMass	constant
+Edge	PEPSProofs.ReadoutBorn.bornSparseSampling_empty	PEPSProofs.ReadoutBorn.bornDefectRows	constant
+Edge	PEPSProofs.ReadoutBorn.bornSparseSampling_empty	PEPSProofs.ReadoutBorn.sharpOrderedWeight	constant
+Edge	PEPSProofs.ReadoutBorn.bornSparseSampling_empty	PEPSProofs.SquareTorusRows	constant
+Axioms	PEPSProofs.ReadoutBorn.countedNativeSmallTorusTranscript_gaussian_ae	[propext, Classical.choice, Quot.sound]
+Statement PEPSProofs.ReadoutBorn.countedNativeSmallTorusTranscript_gaussian_ae
+∀ {L D p : ℕ} [inst : NeZero L] [inst_1 : NeZero p] {k : ℕ} (e : Fin k ↪ TNLean.PEPS.TorusVertex L L),
+  L ≤ 2 →
+    0 < D →
+      ∀ᵐ (x : PEPSProofs.nativeTorusSamples L D p) ∂PEPSProofs.nativeTorusLaw L D p,
+        (∀ (h : Fin k → Fin p),
+            (MeasureTheory.Measure.pi fun x => MeasureTheory.volume)
+                {u |
+                  (WriterT.run
+                        (PEPSProofs.ReadoutBorn.countedNativeSmallTorusTranscript (PEPSProofs.nativeTorusGaussianRows x)
+                          e u)).1 =
+                    h} =
+              ENNReal.ofReal
+                (PEPSProofs.ReadoutBorn.nativeTorusBornMarginal (PEPSProofs.nativeTorusGaussianRows x) e h)) ∧
+          ∀ (u : Fin k → ↑unitInterval),
+            Multiplicative.toAdd
+                (WriterT.run
+                    (PEPSProofs.ReadoutBorn.countedNativeSmallTorusTranscript (PEPSProofs.nativeTorusGaussianRows x) e
+                      u)).2 ≤
+              21 * k * p * (L * L) * D ^ 12
+EndStatement
+Edge	PEPSProofs.ReadoutBorn.countedNativeSmallTorusTranscript_gaussian_ae	PEPSProofs.nativeTorusSquaredNorm	constant
+Edge	PEPSProofs.ReadoutBorn.countedNativeSmallTorusTranscript_gaussian_ae	PEPSProofs.ReadoutBorn.countedNativeSmallTorusTranscript_cost_monomial	theorem
+Edge	PEPSProofs.ReadoutBorn.countedNativeSmallTorusTranscript_gaussian_ae	PEPSProofs.nativeTorusSquaredNorm_ae_pos	theorem
+Edge	PEPSProofs.ReadoutBorn.countedNativeSmallTorusTranscript_gaussian_ae	PEPSProofs.nativeTorusGaussianRows	constant
+Edge	PEPSProofs.ReadoutBorn.countedNativeSmallTorusTranscript_gaussian_ae	PEPSProofs.TorusLegs	constant
+Edge	PEPSProofs.ReadoutBorn.countedNativeSmallTorusTranscript_gaussian_ae	PEPSProofs.nativeTorusLaw	constant
+Edge	PEPSProofs.ReadoutBorn.countedNativeSmallTorusTranscript_gaussian_ae	PEPSProofs.ReadoutBorn.countedNativeSmallTorusTranscript	constant
+Edge	PEPSProofs.ReadoutBorn.countedNativeSmallTorusTranscript_gaussian_ae	PEPSProofs.ReadoutBorn.nativeTorusBornMarginal	constant
+Edge	PEPSProofs.ReadoutBorn.countedNativeSmallTorusTranscript_gaussian_ae	PEPSProofs.nativeTorusSamples	constant
+Edge	PEPSProofs.ReadoutBorn.countedNativeSmallTorusTranscript_gaussian_ae	PEPSProofs.ReadoutBorn.countedNativeSmallTorusTranscript_law	theorem
+Axioms	PEPSProofs.ReadoutBorn.countedNativeSmallTorusTranscript_gaussian_probability	[propext,
+ Classical.choice,
+ Quot.sound]
+Statement PEPSProofs.ReadoutBorn.countedNativeSmallTorusTranscript_gaussian_probability
+∀ {L D p : ℕ} [inst : NeZero L] [inst_1 : NeZero p] {k : ℕ} (e : Fin k ↪ TNLean.PEPS.TorusVertex L L),
+  0 < D →
+    ∀ {ε : ℝ},
+      0 ≤ ε →
+        have μ := PEPSProofs.nativeTorusLaw L D p;
+        have Q := fun x h =>
+          ((MeasureTheory.Measure.pi fun x => MeasureTheory.volume)
+              {u |
+                (WriterT.run
+                      (PEPSProofs.ReadoutBorn.countedNativeSmallTorusTranscript (PEPSProofs.nativeTorusGaussianRows x) e
+                        u)).1 =
+                  h}).toReal;
+        μ.real
+            {x |
+              PEPSProofs.SequentialSampling.finiteTV (Q x)
+                  (PEPSProofs.ReadoutBorn.nativeTorusBornMarginal (PEPSProofs.nativeTorusGaussianRows x) e) ≤
+                ε} =
+          1
+EndStatement
+Edge	PEPSProofs.ReadoutBorn.countedNativeSmallTorusTranscript_gaussian_probability	PEPSProofs.nativeTorusSquaredNorm	constant
+Edge	PEPSProofs.ReadoutBorn.countedNativeSmallTorusTranscript_gaussian_probability	PEPSProofs.nativeTorusSquaredNorm_ae_pos	theorem
+Edge	PEPSProofs.ReadoutBorn.countedNativeSmallTorusTranscript_gaussian_probability	PEPSProofs.nativeTorusGaussianRows	constant
+Edge	PEPSProofs.ReadoutBorn.countedNativeSmallTorusTranscript_gaussian_probability	PEPSProofs.TorusLegs	constant
+Edge	PEPSProofs.ReadoutBorn.countedNativeSmallTorusTranscript_gaussian_probability	PEPSProofs.ReadoutBorn.countedNativeSmallTorusTranscript_tv	theorem
+Edge	PEPSProofs.ReadoutBorn.countedNativeSmallTorusTranscript_gaussian_probability	PEPSProofs.nativeTorusLaw	constant
+Edge	PEPSProofs.ReadoutBorn.countedNativeSmallTorusTranscript_gaussian_probability	PEPSProofs.instIsProbabilityMeasureNativeTorusSamplesNativeTorusLaw	theorem
+Edge	PEPSProofs.ReadoutBorn.countedNativeSmallTorusTranscript_gaussian_probability	PEPSProofs.ReadoutBorn.countedNativeSmallTorusTranscript	constant
+Edge	PEPSProofs.ReadoutBorn.countedNativeSmallTorusTranscript_gaussian_probability	PEPSProofs.SequentialSampling.finiteTV	constant
+Edge	PEPSProofs.ReadoutBorn.countedNativeSmallTorusTranscript_gaussian_probability	PEPSProofs.ReadoutBorn.nativeTorusBornMarginal	constant
+Edge	PEPSProofs.ReadoutBorn.countedNativeSmallTorusTranscript_gaussian_probability	PEPSProofs.nativeTorusSamples	constant
+Axioms	PEPSProofs.ReadoutBorn.countedSharpSparseTranscript_cost	[propext, Classical.choice, Quot.sound]
+Statement PEPSProofs.ReadoutBorn.countedSharpSparseTranscript_cost
+∀ {L D p : ℕ} [inst : NeZero L] [inst_1 : Fact (1 < L)] [inst_2 : Fact (2 < L)] [inst_3 : NeZero p] {k : ℕ}
+  (A : PEPSProofs.SquareTorusRows L D p) (e : Fin k ↪ TNLean.PEPS.TorusVertex L L) (r : ℕ) (u : Fin k → ↑unitInterval),
+  2 ≤ D →
+    Multiplicative.toAdd (WriterT.run (PEPSProofs.ReadoutBorn.countedSharpSparseTranscript A e r u)).2 ≤
+      k * p * (L * L) * ((6 * p + 26) * D ^ (16 * r + 48))
+EndStatement
+Edge	PEPSProofs.ReadoutBorn.countedSharpSparseTranscript_cost	PEPSProofs.ReadoutBorn.orderedSharpSparseConditionalArithmetic.eq_1	theorem
+Edge	PEPSProofs.ReadoutBorn.countedSharpSparseTranscript_cost	PEPSProofs.ReadoutBorn.orderedSharpSparseConditionalArithmetic	constant
+Edge	PEPSProofs.ReadoutBorn.countedSharpSparseTranscript_cost	PEPSProofs.Circuit.rows	constant
+Edge	PEPSProofs.ReadoutBorn.countedSharpSparseTranscript_cost	PEPSProofs.ReadoutBorn.bornSharpSparseOrderedArithmetic	constant
+Edge	PEPSProofs.ReadoutBorn.countedSharpSparseTranscript_cost	PEPSProofs.ReadoutBorn.bornSharpConditionalArithmetic	constant
+Edge	PEPSProofs.ReadoutBorn.countedSharpSparseTranscript_cost	PEPSProofs.ReadoutBorn.sharpOrderedPrefix	constant
+Edge	PEPSProofs.ReadoutBorn.countedSharpSparseTranscript_cost	PEPSProofs.Circuit.RealCost	constant
+Edge	PEPSProofs.ReadoutBorn.countedSharpSparseTranscript_cost	PEPSProofs.Circuit.sparseWeight_spec	theorem
+Edge	PEPSProofs.ReadoutBorn.countedSharpSparseTranscript_cost	PEPSProofs.ReadoutBorn.countedNormalizedWeights	constant
+Edge	PEPSProofs.ReadoutBorn.countedSharpSparseTranscript_cost	PEPSProofs.ReadoutBorn.sharpOrderedLabels	constant
+Edge	PEPSProofs.ReadoutBorn.countedSharpSparseTranscript_cost	PEPSProofs.ReadoutBorn.countedSharpSparseTranscript_cost._proof_1_3	theorem
+Edge	PEPSProofs.ReadoutBorn.countedSharpSparseTranscript_cost	PEPSProofs.ReadoutBorn.countedSharpSparseTranscript_cost._proof_1_2	theorem
+Edge	PEPSProofs.ReadoutBorn.countedSharpSparseTranscript_cost	PEPSProofs.ReadoutBorn.countedSharpSparseTranscript	constant
+Edge	PEPSProofs.ReadoutBorn.countedSharpSparseTranscript_cost	PEPSProofs.ReadoutBorn.reportedSites	constant
+Edge	PEPSProofs.ReadoutBorn.countedSharpSparseTranscript_cost	PEPSProofs.ReadoutBorn.run_countedNormalizedWeights	theorem
+Edge	PEPSProofs.ReadoutBorn.countedSharpSparseTranscript_cost	PEPSProofs.ReadoutBorn.countedCategoricalTranscript_cost	theorem
+Edge	PEPSProofs.ReadoutBorn.countedSharpSparseTranscript_cost	PEPSProofs.ReadoutBorn.bornSharpSparseOrderedCount_le	theorem
+Edge	PEPSProofs.ReadoutBorn.countedSharpSparseTranscript_cost	PEPSProofs.SquareTorusRows	constant
+Edge	PEPSProofs.ReadoutBorn.countedSharpSparseTranscript_cost	PEPSProofs.ReadoutBorn.countedCategoricalTranscript	constant
+Edge	PEPSProofs.ReadoutBorn.countedSharpSparseTranscript_cost	PEPSProofs.ReadoutBorn.bornSharpSparseOrderedCount	constant
+Axioms	PEPSProofs.ReadoutBorn.countedSharpSparseTranscript_polynomial	[propext, Classical.choice, Quot.sound]
+Statement PEPSProofs.ReadoutBorn.countedSharpSparseTranscript_polynomial
+∀ {L D p : ℕ} [inst : NeZero L] [inst_1 : Fact (1 < L)] [inst_2 : Fact (2 < L)] [inst_3 : NeZero p] {k : ℕ},
+  0 < k →
+    ∀ (A : PEPSProofs.SquareTorusRows L D p) (e : Fin k ↪ TNLean.PEPS.TorusVertex L L) (u : Fin k → ↑unitInterval),
+      2 ≤ D →
+        ∀ {C θ ε η : ℝ},
+          0 < C →
+            0 < θ →
+              θ < 1 →
+                0 < ε →
+                  ε ≤ 1 →
+                    0 < η →
+                      η ≤ 1 →
+                        have r := PEPSProofs.ReadoutBorn.sharpSparseSamplingRadius L p k C θ ε η;
+                        have β := -Real.log θ;
+                        have a := 64 * Real.log ↑D / β;
+                        have C₁ := max 1 (24 * C / (1 - θ) ^ 2);
+                        ↑(Multiplicative.toAdd
+                              (WriterT.run (PEPSProofs.ReadoutBorn.countedSharpSparseTranscript A e r u)).2) ≤
+                          (6 * ↑p + 26) * ↑D ^ 64 * C₁ ^ a * ↑(k * p * (L * L)) * (↑(k * p * (L * L)) / (ε * η)) ^ a
+EndStatement
+Edge	PEPSProofs.ReadoutBorn.countedSharpSparseTranscript_polynomial	PEPSProofs.ReadoutBorn.countedSharpSparseTranscript_polynomial._proof_1_1	theorem
+Edge	PEPSProofs.ReadoutBorn.countedSharpSparseTranscript_polynomial	PEPSProofs.ReadoutBorn.sharpSparseSamplingRadius_le_log	theorem
+Edge	PEPSProofs.ReadoutBorn.countedSharpSparseTranscript_polynomial	PEPSProofs.prefixRadius._proof_1	theorem
+Edge	PEPSProofs.ReadoutBorn.countedSharpSparseTranscript_polynomial	PEPSProofs.ReadoutBorn.countedSharpSparseTranscript_cost	theorem
+Edge	PEPSProofs.ReadoutBorn.countedSharpSparseTranscript_polynomial	PEPSProofs.prefixRadius._proof_2	theorem
+Edge	PEPSProofs.ReadoutBorn.countedSharpSparseTranscript_polynomial	PEPSProofs.ReadoutBorn.sharpSparseSamplingRadius	constant
+Edge	PEPSProofs.ReadoutBorn.countedSharpSparseTranscript_polynomial	PEPSProofs.ReadoutBorn.countedSharpSparseTranscript	constant
+Edge	PEPSProofs.ReadoutBorn.countedSharpSparseTranscript_polynomial	PEPSProofs.prefixRadiusFactor	constant
+Edge	PEPSProofs.ReadoutBorn.countedSharpSparseTranscript_polynomial	PEPSProofs.prefixRadius._proof_3	theorem
+Edge	PEPSProofs.ReadoutBorn.countedSharpSparseTranscript_polynomial	PEPSProofs.ReadoutBorn.sharpSparseRadiusFactor_le	theorem
+Edge	PEPSProofs.ReadoutBorn.countedSharpSparseTranscript_polynomial	PEPSProofs.SquareTorusRows	constant
+Axioms	PEPSProofs.ReadoutBorn.countedNativeSmallTorusTranscript_cost_monomial	[propext, Classical.choice, Quot.sound]
+Statement PEPSProofs.ReadoutBorn.countedNativeSmallTorusTranscript_cost_monomial
+∀ {L D p : ℕ} [inst : NeZero L] [inst_1 : NeZero p] {k : ℕ} (A : PEPSProofs.NativeTorusRows L D p)
+  (e : Fin k ↪ TNLean.PEPS.TorusVertex L L),
+  L ≤ 2 →
+    0 < D →
+      ∀ (u : Fin k → ↑unitInterval),
+        Multiplicative.toAdd (WriterT.run (PEPSProofs.ReadoutBorn.countedNativeSmallTorusTranscript A e u)).2 ≤
+          21 * k * p * (L * L) * D ^ 12
+EndStatement
+Edge	PEPSProofs.ReadoutBorn.countedNativeSmallTorusTranscript_cost_monomial	PEPSProofs.ReadoutBorn.countedNativeSmallTorusTranscript	constant
+Edge	PEPSProofs.ReadoutBorn.countedNativeSmallTorusTranscript_cost_monomial	PEPSProofs.NativeTorusRows	constant
+Edge	PEPSProofs.ReadoutBorn.countedNativeSmallTorusTranscript_cost_monomial	PEPSProofs.ReadoutBorn.countedNativeSmallTorusTranscript_cost_monomial._proof_1_1	theorem
+Edge	PEPSProofs.ReadoutBorn.countedNativeSmallTorusTranscript_cost_monomial	PEPSProofs.ReadoutBorn.countedNativeSmallTorusTranscript_cost	theorem
+Axioms	PEPSProofs.Circuit.SamplingEval.minimum	[propext, Classical.choice, Quot.sound]
+Statement PEPSProofs.Circuit.SamplingEval.minimum
+∀ {p m : ℕ} [inst : NeZero p] {Ω R : Type} {Γ : Set (PEPSProofs.Circuit.Wire Ω)} {post : (Fin m → Fin p) → R}
+  {E : Ω → (Fin m → ↑unitInterval) → TNLean.MPS.AreaLaw.RationalContractionCost.Arithmetic R},
+  PEPSProofs.Circuit.SamplingEval Γ post E →
+    ∀ (x : Ω) (u : Fin m → ↑unitInterval), m ≤ Multiplicative.toAdd (WriterT.run (E x u)).2
+EndStatement
+Edge	PEPSProofs.Circuit.SamplingEval.minimum	PEPSProofs.Circuit.Builds	constant
+Edge	PEPSProofs.Circuit.SamplingEval.minimum	PEPSProofs.Circuit.Kernel	constant
+Edge	PEPSProofs.Circuit.SamplingEval.minimum	PEPSProofs.Circuit.Wire	constant
+Edge	PEPSProofs.Circuit.SamplingEval.minimum	PEPSProofs.Circuit.SamplingEval	constant
+Edge	PEPSProofs.Circuit.SamplingEval.minimum	PEPSProofs.Circuit.branch	constant
+Edge	PEPSProofs.Circuit.SamplingEval.minimum	PEPSProofs.Circuit.VectorEval	constant
+Edge	PEPSProofs.Circuit.SamplingEval.minimum	PEPSProofs.Circuit.branch_min	theorem
+Axioms	PEPSProofs.Circuit.sparseSampler	[propext, Classical.choice, Quot.sound]
+Statement PEPSProofs.Circuit.sparseSampler
+∀ {L D p m : ℕ} [inst : NeZero L] [inst_1 : NeZero p] [inst_2 : Fact (1 < L)] [inst_3 : Fact (2 < L)],
+  D ≠ 0 →
+    ∀ (e : Fin m ↪ TNLean.PEPS.TorusVertex L L) (r : ℕ),
+      PEPSProofs.Circuit.SamplingEval PEPSProofs.Circuit.rows id fun A =>
+        PEPSProofs.ReadoutBorn.countedSharpSparseTranscript A e r
+EndStatement
+Edge	PEPSProofs.Circuit.sparseSampler	PEPSProofs.ReadoutBorn.orderedSharpSparseConditionalArithmetic	constant
+Edge	PEPSProofs.Circuit.sparseSampler	PEPSProofs.Circuit.rows	constant
+Edge	PEPSProofs.Circuit.sparseSampler	PEPSProofs.Circuit.sparseStep	theorem
+Edge	PEPSProofs.Circuit.sparseSampler	PEPSProofs.Circuit.SamplingEval	constant
+Edge	PEPSProofs.Circuit.sparseSampler	PEPSProofs.Circuit.SamplingEval.of_kernel	theorem
+Edge	PEPSProofs.Circuit.sparseSampler	PEPSProofs.ReadoutBorn.countedSharpSparseTranscript	constant
+Edge	PEPSProofs.Circuit.sparseSampler	PEPSProofs.SquareTorusRows	constant
+Axioms	PEPSProofs.Circuit.smallSampler	[propext, Classical.choice, Quot.sound]
+Statement PEPSProofs.Circuit.smallSampler
+∀ {L D p m : ℕ} [inst : NeZero L] [inst_1 : NeZero p],
+  D ≠ 0 →
+    2 ≤ p →
+      ∀ (e : Fin m ↪ TNLean.PEPS.TorusVertex L L),
+        PEPSProofs.Circuit.SamplingEval PEPSProofs.Circuit.nativeRows id fun A =>
+          PEPSProofs.ReadoutBorn.countedNativeSmallTorusTranscript A e
+EndStatement
+Edge	PEPSProofs.Circuit.smallSampler	PEPSProofs.Circuit.nativeRows	constant
+Edge	PEPSProofs.Circuit.smallSampler	PEPSProofs.Circuit.SamplingEval	constant
+Edge	PEPSProofs.Circuit.smallSampler	PEPSProofs.Circuit.SamplingEval.of_kernel	theorem
+Edge	PEPSProofs.Circuit.smallSampler	PEPSProofs.ReadoutBorn.nativeExactConditionalArithmetic	constant
+Edge	PEPSProofs.Circuit.smallSampler	PEPSProofs.ReadoutBorn.countedNativeSmallTorusTranscript	constant
+Edge	PEPSProofs.Circuit.smallSampler	PEPSProofs.NativeTorusRows	constant
+Edge	PEPSProofs.Circuit.smallSampler	PEPSProofs.Circuit.smallConditional	theorem
+Axioms	PEPSProofs.Circuit.branch_eq	[propext, Classical.choice, Quot.sound]
+Statement PEPSProofs.Circuit.branch_eq
+∀ {p : ℕ} [inst : NeZero p] (K : PEPSProofs.Circuit.Kernel p) (n : ℕ) (u : Fin n → ↑unitInterval),
+  WriterT.run (PEPSProofs.ReadoutBorn.countedCategoricalTranscript K n u) =
+    ((PEPSProofs.Circuit.branch K n u).1, Multiplicative.ofAdd (PEPSProofs.Circuit.branch K n u).2)
+EndStatement
+Edge	PEPSProofs.Circuit.branch_eq	PEPSProofs.Circuit.Kernel	constant
+Edge	PEPSProofs.Circuit.branch_eq	PEPSProofs.Circuit.branch._proof_1	theorem
+Edge	PEPSProofs.Circuit.branch_eq	PEPSProofs.Circuit.draw_eq	theorem
+Edge	PEPSProofs.Circuit.branch_eq	PEPSProofs.Circuit.branch	constant
+Edge	PEPSProofs.Circuit.branch_eq	PEPSProofs.Circuit.scan	constant
+Edge	PEPSProofs.Circuit.branch_eq	PEPSProofs.ReadoutBorn.countedCategorical	constant
+Edge	PEPSProofs.Circuit.branch_eq	PEPSProofs.ReadoutBorn.countedCategoricalTranscript	constant
+Edge	PEPSProofs.Circuit.branch_eq	PEPSProofs.ReadoutBorn.countedCategoricalTranscript._proof_2	theorem
+Axioms	PEPSProofs.ReadoutBorn.denseBath_fixedProfile_log_decay	[propext, Classical.choice, Quot.sound]
+Statement PEPSProofs.ReadoutBorn.denseBath_fixedProfile_log_decay
+∀ {D p k : ℕ} [inst : NeZero p],
+  1 < p →
+    0 < k →
+      max 64 (11 * k) ≤ D →
+        ∃ C β,
+          0 < C ∧
+            0 < β ∧
+              ∀ (L : ℕ) [inst_1 : NeZero L] [inst_2 : Fact (1 < L)] [Fact (2 < L)]
+                (X Y : Finset (TNLean.PEPS.TorusVertex L L)),
+                PEPSProofs.ReadoutBorn.DenseBathTracedBoxCover k X →
+                  Y ⊆ X →
+                    ∀ (φ : ↥Y → Fin p → ℂ),
+                      (∀ (v : ↥Y), ∑ s, Complex.normSq (φ v s) = 1) →
+                        ∀ (U : Finset (TNLean.PEPS.TorusVertex L L)) (v w : TNLean.PEPS.TorusVertex L L),
+                          v ≠ w →
+                            v ∉ U →
+                              w ∉ U →
+                                let c := PEPSProofs.ReadoutBorn.denseBathMeasurementCut Y;
+                                have μ := PEPSProofs.gaussianGraphLaw (TNLean.PEPS.torusGraph L L) D p;
+                                have F := fun z =>
+                                  PEPSProofs.ReadoutBorn.denseBathMeanNormalizedWeight c
+                                    (PEPSProofs.gaussianGraphRows z) φ;
+                                have Q := fun z =>
+                                  F z (insert v (insert w U)) * F z U / (F z (insert v U) * F z (insert w U));
+                                MeasureTheory.Integrable (fun z => |Real.log (Q z)|) μ ∧
+                                  ∫ (z : PEPSProofs.gaussianGraphSamples (TNLean.PEPS.torusGraph L L) D p),
+                                      |Real.log (Q z)| ∂μ ≤
+                                    C * Real.exp (-β * ↑((TNLean.PEPS.torusGraph L L).dist v w))
+EndStatement
+Edge	PEPSProofs.ReadoutBorn.denseBath_fixedProfile_log_decay	PEPSProofs.ReadoutBorn.denseBathMeasurementCut	constant
+Edge	PEPSProofs.ReadoutBorn.denseBath_fixedProfile_log_decay	_private.PEPSProofs.DenseBathFixedProfileTheorem.0.PEPSProofs.ReadoutBorn.denseBath_uniform_fixedProfile_decay	theorem
+Edge	PEPSProofs.ReadoutBorn.denseBath_fixedProfile_log_decay	PEPSProofs.ReadoutBorn.denseBathMeanNormalizedCrossRatio_eq	theorem
+Edge	PEPSProofs.ReadoutBorn.denseBath_fixedProfile_log_decay	PEPSProofs.gaussianGraphSiteSample	constant
+Edge	PEPSProofs.ReadoutBorn.denseBath_fixedProfile_log_decay	PEPSProofs.ReadoutBorn.denseBathCrossRatio	constant
+Edge	PEPSProofs.ReadoutBorn.denseBath_fixedProfile_log_decay	PEPSProofs.gaussianGraphLaw	constant
+Edge	PEPSProofs.ReadoutBorn.denseBath_fixedProfile_log_decay	_private.PEPSProofs.DenseBathNormApproximation.0.PEPSProofs.ReadoutBorn.BathSites	constant
+Edge	PEPSProofs.ReadoutBorn.denseBath_fixedProfile_log_decay	PEPSProofs.SiteIndex	constant
+Edge	PEPSProofs.ReadoutBorn.denseBath_fixedProfile_log_decay	PEPSProofs.gaussianGraphSamples	constant
+Edge	PEPSProofs.ReadoutBorn.denseBath_fixedProfile_log_decay	PEPSProofs.ReadoutBorn.DenseBathFixedProfileDecay	constant
+Edge	PEPSProofs.ReadoutBorn.denseBath_fixedProfile_log_decay	PEPSProofs.ReadoutBorn.denseBathMeanNormalizedWeight	constant
+Edge	PEPSProofs.ReadoutBorn.denseBath_fixedProfile_log_decay	PEPSProofs.FrontierFive.Cut.projectedGaussianRows	constant
+Edge	PEPSProofs.ReadoutBorn.denseBath_fixedProfile_log_decay	PEPSProofs.gaussianGraphRows	constant
+Edge	PEPSProofs.ReadoutBorn.denseBath_fixedProfile_log_decay	PEPSProofs.FrontierFive.Cut	constant
+Edge	PEPSProofs.ReadoutBorn.denseBath_fixedProfile_log_decay	_private.PEPSProofs.DenseBathNormApproximation.0.PEPSProofs.ReadoutBorn.BathSamples	constant
+Edge	PEPSProofs.ReadoutBorn.denseBath_fixedProfile_log_decay	PEPSProofs.ReadoutBorn.DenseBathTracedBoxCover	constant
+Axioms	PEPSProofs.ReadoutBorn.denseBath_fixedProfile_theorem	[propext, Classical.choice, Quot.sound]
+Statement PEPSProofs.ReadoutBorn.denseBath_fixedProfile_theorem
+∀ {D p k : ℕ} [inst : NeZero p],
+  1 < p →
+    0 < k →
+      max 64 (11 * k) ≤ D →
+        ∃ C β,
+          0 < C ∧
+            0 < β ∧
+              ∀ (L : ℕ) [inst_1 : NeZero L] [inst_2 : Fact (1 < L)] [inst_3 : Fact (2 < L)]
+                (X Y : Finset (TNLean.PEPS.TorusVertex L L)),
+                PEPSProofs.ReadoutBorn.DenseBathTracedBoxCover k X →
+                  Y ⊆ X →
+                    ∀ (φ : ↥Y → Fin p → ℂ),
+                      (∀ (v : ↥Y), ∑ s, Complex.normSq (φ v s) = 1) →
+                        let c := PEPSProofs.ReadoutBorn.denseBathMeasurementCut Y;
+                        PEPSProofs.ReadoutBorn.DenseBathFixedProfileDecay (c.projectedGaussianRows φ) C β ∧
+                          ∀ {ε η : ℝ},
+                            0 < ε →
+                              ε < 1 →
+                                0 < η →
+                                  η < 1 →
+                                    have N := L * L;
+                                    have δ := ε / 4;
+                                    have q := η / 2;
+                                    have r := PEPSProofs.prefixRadius (N * N) C β δ q;
+                                    have a := 64 * Real.log ↑D / β;
+                                    have μ := PEPSProofs.gaussianGraphLaw (TNLean.PEPS.torusGraph L L) D p;
+                                    have Run := fun A =>
+                                      WriterT.run (PEPSProofs.ReadoutBorn.denseBathNormApproxArithmetic c A φ ⋯);
+                                    have Z := fun A => PEPSProofs.graphSquaredNorm A;
+                                    have ZY := fun A => PEPSProofs.projectedStateNorm (c.cutWavefunction A) φ;
+                                    have Good :=
+                                      {x |
+                                        have A := PEPSProofs.gaussianGraphRows x;
+                                        |(Run A).1.1 - ZY A| ≤ ε * ZY A ∧
+                                          |(Run A).1.2 - ZY A / Z A| ≤ ε * (ZY A / Z A)};
+                                    MeasurableSet Good ∧
+                                      1 - η ≤ μ.real Good ∧
+                                        ↑r ≤
+                                            1 +
+                                              2 / β *
+                                                Real.log (PEPSProofs.prefixRadiusFactor C β * ↑(N * N) / (δ * q)) ∧
+                                          ∀ (A : PEPSProofs.SquareTorusRows L D p),
+                                            ↑(Multiplicative.toAdd (Run A).2) ≤
+                                              (15 * ↑p + 55) * ↑D ^ 64 * PEPSProofs.prefixRadiusFactor C β ^ a * ↑N *
+                                                (↑(N * N) / (δ * q)) ^ a
+EndStatement
+Edge	PEPSProofs.ReadoutBorn.denseBath_fixedProfile_theorem	PEPSProofs.ReadoutBorn.denseBathMeasurementCut	constant
+Edge	PEPSProofs.ReadoutBorn.denseBath_fixedProfile_theorem	_private.PEPSProofs.DenseBathFixedProfileTheorem.0.PEPSProofs.ReadoutBorn.denseBath_uniform_fixedProfile_decay	theorem
+Edge	PEPSProofs.ReadoutBorn.denseBath_fixedProfile_theorem	PEPSProofs.graphSquaredNorm	constant
+Edge	PEPSProofs.ReadoutBorn.denseBath_fixedProfile_theorem	PEPSProofs.FrontierFive.Cut.cutWavefunction	constant
+Edge	PEPSProofs.ReadoutBorn.denseBath_fixedProfile_theorem	PEPSProofs.prefixRadius	constant
+Edge	PEPSProofs.ReadoutBorn.denseBath_fixedProfile_theorem	PEPSProofs.prefixRadius_pos	theorem
+Edge	PEPSProofs.ReadoutBorn.denseBath_fixedProfile_theorem	PEPSProofs.gaussianGraphSiteSample	constant
+Edge	PEPSProofs.ReadoutBorn.denseBath_fixedProfile_theorem	PEPSProofs.FrontierFive.Cut.removed	constant
+Edge	PEPSProofs.ReadoutBorn.denseBath_fixedProfile_theorem	PEPSProofs.gaussianGraphLaw	constant
+Edge	PEPSProofs.ReadoutBorn.denseBath_fixedProfile_theorem	PEPSProofs.SiteIndex	constant
+Edge	PEPSProofs.ReadoutBorn.denseBath_fixedProfile_theorem	PEPSProofs.gaussianGraphSamples	constant
+Edge	PEPSProofs.ReadoutBorn.denseBath_fixedProfile_theorem	PEPSProofs.SiteRows	constant
+Edge	PEPSProofs.ReadoutBorn.denseBath_fixedProfile_theorem	PEPSProofs.ReadoutBorn.DenseBathFixedProfileDecay	constant
+Edge	PEPSProofs.ReadoutBorn.denseBath_fixedProfile_theorem	PEPSProofs.prefixRadiusFactor	constant
+Edge	PEPSProofs.ReadoutBorn.denseBath_fixedProfile_theorem	PEPSProofs.ReadoutBorn.denseBathNormApproximation	theorem
+Edge	PEPSProofs.ReadoutBorn.denseBath_fixedProfile_theorem	PEPSProofs.FrontierFive.Cut.projectedGaussianRows	constant
+Edge	PEPSProofs.ReadoutBorn.denseBath_fixedProfile_theorem	PEPSProofs.gaussianGraphRows	constant
+Edge	PEPSProofs.ReadoutBorn.denseBath_fixedProfile_theorem	PEPSProofs.ReadoutBorn.denseBath_fixedProfile_theorem._proof_1_1	theorem
+Edge	PEPSProofs.ReadoutBorn.denseBath_fixedProfile_theorem	PEPSProofs.FrontierFive.Cut	constant
+Edge	PEPSProofs.ReadoutBorn.denseBath_fixedProfile_theorem	PEPSProofs.FrontierFive.Cut.Remaining	constant
+Edge	PEPSProofs.ReadoutBorn.denseBath_fixedProfile_theorem	PEPSProofs.projectedStateNorm	constant
+Edge	PEPSProofs.ReadoutBorn.denseBath_fixedProfile_theorem	PEPSProofs.SquareTorusRows	constant
+Edge	PEPSProofs.ReadoutBorn.denseBath_fixedProfile_theorem	PEPSProofs.ReadoutBorn.DenseBathTracedBoxCover	constant
+Edge	PEPSProofs.ReadoutBorn.denseBath_fixedProfile_theorem	PEPSProofs.ReadoutBorn.denseBathNormApproxArithmetic	constant
+Axioms	PEPSProofs.ReadoutBorn.denseBath_countedSampler	[propext, Classical.choice, Quot.sound]
+Statement PEPSProofs.ReadoutBorn.denseBath_countedSampler
+∀ {D p kBox : ℕ} [inst : NeZero p],
+  1 < p →
+    0 < kBox →
+      max 64 (11 * kBox) ≤ D →
+        ∃ C β,
+          0 < C ∧
+            0 < β ∧
+              ∀ (L : ℕ) [inst_1 : NeZero L] [inst_2 : Fact (1 < L)] [inst_3 : Fact (2 < L)] {m : ℕ}
+                (e : Fin m ↪ TNLean.PEPS.TorusVertex L L) (X : Finset (TNLean.PEPS.TorusVertex L L)),
+                PEPSProofs.ReadoutBorn.DenseBathTracedBoxCover kBox X →
+                  PEPSProofs.ReadoutBorn.reportedSites e ⊆ X →
+                    ∀ (b : TNLean.PEPS.TorusVertex L L → OrthonormalBasis (Fin p) ℂ (EuclideanSpace ℂ (Fin p)))
+                      {ε η : ℝ},
+                      0 < ε →
+                        ε < 1 →
+                          0 < η →
+                            η < 1 →
+                              let r := PEPSProofs.ReadoutBorn.sharpSparseSamplingRadius L p m C (Real.exp (-β)) ε η;
+                              have hr := ⋯;
+                              have W := fun v => PEPSProofs.ReadoutBorn.denseBathBasisUnitary (b v);
+                              have μ := PEPSProofs.gaussianGraphLaw (TNLean.PEPS.torusGraph L L) D p;
+                              μ.real
+                                    {z |
+                                      ε <
+                                        PEPSProofs.SequentialSampling.finiteTV
+                                          (PEPSProofs.ReadoutBorn.denseBathOrderedBasisHistoryMass b
+                                            (PEPSProofs.gaussianGraphRows z) e)
+                                          (PEPSProofs.ReadoutBorn.countedDenseBathTranscriptMassInBasis W
+                                            (PEPSProofs.gaussianGraphRows z) e hr)} ≤
+                                  η ∧
+                                m ≤ L * L ∧
+                                  ∀ (A : PEPSProofs.SquareTorusRows L D p) (u : Fin m → ↑unitInterval),
+                                    ↑(Multiplicative.toAdd
+                                          (WriterT.run
+                                              (PEPSProofs.ReadoutBorn.countedDenseBathTranscriptInBasis W A e hr
+                                                u)).2) ≤
+                                      ↑(PEPSProofs.ReadoutBorn.denseBathBasisRowsCount L D p) +
+                                        PEPSProofs.ReadoutBorn.denseBathSamplingPolynomial L D p m C β ε η
+EndStatement
+Edge	PEPSProofs.ReadoutBorn.denseBath_countedSampler	PEPSProofs.ReadoutBorn.denseBathOrderedBasisHistoryMass	constant
+Edge	PEPSProofs.ReadoutBorn.denseBath_countedSampler	PEPSProofs.ReadoutBorn.denseBathBasisUnitary	constant
+Edge	PEPSProofs.ReadoutBorn.denseBath_countedSampler	PEPSProofs.ReadoutBorn.DenseBathComputationalOutputSamplingBound	constant
+Edge	PEPSProofs.ReadoutBorn.denseBath_countedSampler	PEPSProofs.ReadoutBorn.denseBathOrderedWeight	constant
+Edge	PEPSProofs.ReadoutBorn.denseBath_countedSampler	PEPSProofs.ReadoutBorn.countedDenseBathSampler_of_logErrors	theorem
+Edge	PEPSProofs.ReadoutBorn.denseBath_countedSampler	PEPSProofs.ReadoutBorn.DenseBathTracedBoxCover.of_subset	theorem
+Edge	PEPSProofs.ReadoutBorn.denseBath_countedSampler	PEPSProofs.ReadoutBorn.countedDenseBathTranscript	constant
+Edge	PEPSProofs.ReadoutBorn.denseBath_countedSampler	PEPSProofs.ReadoutBorn.countedDenseBathTranscriptMassInBasis	constant
+Edge	PEPSProofs.ReadoutBorn.denseBath_countedSampler	PEPSProofs.prefixRadius_pos	theorem
+Edge	PEPSProofs.ReadoutBorn.denseBath_countedSampler	PEPSProofs.ReadoutBorn.countedDenseBathSampler_orthonormalBasis_transfer_of_output_bound	theorem
+Edge	PEPSProofs.ReadoutBorn.denseBath_countedSampler	PEPSProofs.ReadoutBorn.denseBath_orderedWeight_true_history_log_error	theorem
+Edge	PEPSProofs.ReadoutBorn.denseBath_countedSampler	PEPSProofs.gaussianGraphSiteSample	constant
+Edge	PEPSProofs.ReadoutBorn.denseBath_countedSampler	PEPSProofs.ReadoutBorn.sharpOrderedPrefix	constant
+Edge	PEPSProofs.ReadoutBorn.denseBath_countedSampler	PEPSProofs.gaussianGraphLaw	constant
+Edge	PEPSProofs.ReadoutBorn.denseBath_countedSampler	PEPSProofs.torusPrefixEstimate	constant
+Edge	PEPSProofs.ReadoutBorn.denseBath_countedSampler	PEPSProofs.ReadoutBorn.denseBath_countedSampler._proof_1_1	theorem
+Edge	PEPSProofs.ReadoutBorn.denseBath_countedSampler	PEPSProofs.ReadoutBorn.run_countedDenseBathTranscriptInBasis	theorem
+Edge	PEPSProofs.ReadoutBorn.denseBath_countedSampler	PEPSProofs.ReadoutBorn.sharpSparseSamplingRadius	constant
+Edge	PEPSProofs.ReadoutBorn.denseBath_countedSampler	PEPSProofs.ReadoutBorn.denseBathOrderedWeightHistoryError	constant
+Edge	PEPSProofs.ReadoutBorn.denseBath_countedSampler	PEPSProofs.SiteIndex	constant
+Edge	PEPSProofs.ReadoutBorn.denseBath_countedSampler	PEPSProofs.ReadoutBorn.sharpOrderedLabels	constant
+Edge	PEPSProofs.ReadoutBorn.denseBath_countedSampler	PEPSProofs.gaussianGraphSamples	constant
+Edge	PEPSProofs.ReadoutBorn.denseBath_countedSampler	PEPSProofs.SiteRows	constant
+Edge	PEPSProofs.ReadoutBorn.denseBath_countedSampler	PEPSProofs.ReadoutBorn.countedDenseBathTranscriptInBasis	constant
+Edge	PEPSProofs.ReadoutBorn.denseBath_countedSampler	PEPSProofs.ReadoutBorn.reportedSites	constant
+Edge	PEPSProofs.ReadoutBorn.denseBath_countedSampler	PEPSProofs.gaussianGraphRows	constant
+Edge	PEPSProofs.ReadoutBorn.denseBath_countedSampler	PEPSProofs.torusWeightScale	constant
+Edge	PEPSProofs.ReadoutBorn.denseBath_countedSampler	PEPSProofs.ReadoutBorn.denseBathBasisRowsCount	constant
+Edge	PEPSProofs.ReadoutBorn.denseBath_countedSampler	PEPSProofs.ReadoutBorn.denseBathSamplingPolynomial	constant
+Edge	PEPSProofs.ReadoutBorn.denseBath_countedSampler	PEPSProofs.ReadoutBorn.sharpOrderedHistoryMass	constant
+Edge	PEPSProofs.ReadoutBorn.denseBath_countedSampler	PEPSProofs.ReadoutBorn.basisRows	constant
+Edge	PEPSProofs.ReadoutBorn.denseBath_countedSampler	PEPSProofs.ReadoutBorn.bornDefectRows	constant
+Edge	PEPSProofs.ReadoutBorn.denseBath_countedSampler	PEPSProofs.ReadoutBorn.sharpOrderedWeight	constant
+Edge	PEPSProofs.ReadoutBorn.denseBath_countedSampler	PEPSProofs.SequentialSampling.finiteTV	constant
+Edge	PEPSProofs.ReadoutBorn.denseBath_countedSampler	PEPSProofs.SquareTorusRows	constant
+Edge	PEPSProofs.ReadoutBorn.denseBath_countedSampler	PEPSProofs.ReadoutBorn.DenseBathTracedBoxCover	constant
+Axioms	PEPSProofs.Circuit.densePair	[propext, Classical.choice, Quot.sound]
+Statement PEPSProofs.Circuit.densePair
+∀ {L D p : ℕ} [inst : NeZero L] [inst_1 : Fact (1 < L)] [inst_2 : Fact (2 < L)] [inst_3 : NeZero p],
+  D ≠ 0 →
+    ∀ (c : PEPSProofs.FrontierFive.Cut (TNLean.PEPS.torusGraph L L)) (φ : ↥c.removed → Fin p → ℂ) {r : ℕ} (hr : 0 < r),
+      PEPSProofs.Circuit.PairEval PEPSProofs.Circuit.rows fun A =>
+        PEPSProofs.ReadoutBorn.denseBathNormApproxArithmetic c A φ hr
+EndStatement
+Edge	PEPSProofs.Circuit.densePair	PEPSProofs.Circuit.rows	constant
+Edge	PEPSProofs.Circuit.densePair	PEPSProofs.ReadoutBorn.denseBathNormApproxCount	constant
+Edge	PEPSProofs.Circuit.densePair	PEPSProofs.FrontierFive.Cut.projectedSiteRows	constant
+Edge	PEPSProofs.Circuit.densePair	PEPSProofs.Circuit.Builds	constant
+Edge	PEPSProofs.Circuit.densePair	PEPSProofs.TorusArithmetic.torusActivityCount	constant
+Edge	PEPSProofs.Circuit.densePair	PEPSProofs.Circuit.Wire	constant
+Edge	PEPSProofs.Circuit.densePair	PEPSProofs.Circuit.input	theorem
+Edge	PEPSProofs.Circuit.densePair	PEPSProofs.FrontierFive.Cut.removed	constant
+Edge	PEPSProofs.Circuit.densePair	PEPSProofs.Circuit.RealEval	constant
+Edge	PEPSProofs.Circuit.densePair	PEPSProofs.torusPrefixEstimate	constant
+Edge	PEPSProofs.Circuit.densePair	PEPSProofs.Circuit.projected	theorem
+Edge	PEPSProofs.Circuit.densePair	PEPSProofs.torusPrefixArithmetic	constant
+Edge	PEPSProofs.Circuit.densePair	PEPSProofs.SiteIndex	constant
+Edge	PEPSProofs.Circuit.densePair	PEPSProofs.Circuit.prepare	theorem
+Edge	PEPSProofs.Circuit.densePair	PEPSProofs.SiteRows	constant
+Edge	PEPSProofs.Circuit.densePair	PEPSProofs.Circuit.prefixCircuit	theorem
+Edge	PEPSProofs.Circuit.densePair	PEPSProofs.Circuit.PairEval	constant
+Edge	PEPSProofs.Circuit.densePair	PEPSProofs.TorusArithmetic.torusEstimateCount	constant
+Edge	PEPSProofs.Circuit.densePair	PEPSProofs.ReadoutBorn.run_denseBathNormApproxArithmetic	theorem
+Edge	PEPSProofs.Circuit.densePair	PEPSProofs.FrontierFive.Cut	constant
+Edge	PEPSProofs.Circuit.densePair	_private.PEPSProofs.CircuitDensePair.0.PEPSProofs.Circuit.keepNumerator	theorem
+Edge	PEPSProofs.Circuit.densePair	PEPSProofs.SquareTorusRows	constant
+Edge	PEPSProofs.Circuit.densePair	PEPSProofs.Circuit.collapsed	constant
+Edge	PEPSProofs.Circuit.densePair	PEPSProofs.Circuit.Builds.seq	constant
+Edge	PEPSProofs.Circuit.densePair	PEPSProofs.run_torusPrefixArithmetic	theorem
+Edge	PEPSProofs.Circuit.densePair	PEPSProofs.ReadoutBorn.denseBathNormApproxArithmetic	constant
+Axioms	PEPSProofs.Circuit.denseSampler	[propext, Classical.choice, Quot.sound]
+Statement PEPSProofs.Circuit.denseSampler
+∀ {L D p m : ℕ} [inst : NeZero L] [inst_1 : NeZero p] [inst_2 : Fact (1 < L)] [inst_3 : Fact (2 < L)],
+  D ≠ 0 →
+    ∀ (e : Fin m ↪ TNLean.PEPS.TorusVertex L L) {r : ℕ} (hr : 0 < r),
+      PEPSProofs.Circuit.SamplingEval PEPSProofs.Circuit.rows id fun A =>
+        PEPSProofs.ReadoutBorn.countedDenseBathTranscript A e hr
+EndStatement
+Edge	PEPSProofs.Circuit.denseSampler	PEPSProofs.Circuit.rows	constant
+Edge	PEPSProofs.Circuit.denseSampler	PEPSProofs.ReadoutBorn.countedDenseBathTranscript	constant
+Edge	PEPSProofs.Circuit.denseSampler	PEPSProofs.Circuit.SamplingEval	constant
+Edge	PEPSProofs.Circuit.denseSampler	PEPSProofs.Circuit.SamplingEval.of_kernel	theorem
+Edge	PEPSProofs.Circuit.denseSampler	PEPSProofs.Circuit.denseStep	theorem
+Edge	PEPSProofs.Circuit.denseSampler	PEPSProofs.ReadoutBorn.denseBathConditionalArithmetic	constant
+Edge	PEPSProofs.Circuit.denseSampler	PEPSProofs.SquareTorusRows	constant
+Axioms	PEPSProofs.Circuit.denseBasisSampler	[propext, Classical.choice, Quot.sound]
+Statement PEPSProofs.Circuit.denseBasisSampler
+∀ {L D p m : ℕ} [inst : NeZero L] [inst_1 : Fact (1 < L)] [inst_2 : Fact (2 < L)] [inst_3 : NeZero p],
+  D ≠ 0 →
+    ∀ (e : Fin m ↪ TNLean.PEPS.TorusVertex L L) (W : TNLean.PEPS.TorusVertex L L → ↥(Matrix.unitaryGroup (Fin p) ℂ))
+      {r : ℕ} (hr : 0 < r),
+      PEPSProofs.Circuit.SamplingEval PEPSProofs.Circuit.rows id fun A =>
+        PEPSProofs.ReadoutBorn.countedDenseBathTranscriptInBasis W A e hr
+EndStatement
+Edge	PEPSProofs.Circuit.denseBasisSampler	PEPSProofs.Circuit.rows	constant
+Edge	PEPSProofs.Circuit.denseBasisSampler	PEPSProofs.Circuit.basis	theorem
+Edge	PEPSProofs.Circuit.denseBasisSampler	PEPSProofs.Circuit.SamplingEval.of_prepared	theorem
+Edge	PEPSProofs.Circuit.denseBasisSampler	PEPSProofs.Circuit.Wire	constant
+Edge	PEPSProofs.Circuit.denseBasisSampler	PEPSProofs.Circuit.SamplingEval	constant
+Edge	PEPSProofs.Circuit.denseBasisSampler	PEPSProofs.ReadoutBorn.run_countedDenseBathTranscriptInBasis	theorem
+Edge	PEPSProofs.Circuit.denseBasisSampler	PEPSProofs.Circuit.denseStep	theorem
+Edge	PEPSProofs.Circuit.denseBasisSampler	PEPSProofs.SiteRows	constant
+Edge	PEPSProofs.Circuit.denseBasisSampler	PEPSProofs.ReadoutBorn.countedDenseBathTranscriptInBasis	constant
+Edge	PEPSProofs.Circuit.denseBasisSampler	PEPSProofs.ReadoutBorn.denseBathConditionalArithmetic	constant
+Edge	PEPSProofs.Circuit.denseBasisSampler	PEPSProofs.ReadoutBorn.denseBathBasisRowsCount	constant
+Edge	PEPSProofs.Circuit.denseBasisSampler	PEPSProofs.ReadoutBorn.basisRows	constant
+Edge	PEPSProofs.Circuit.denseBasisSampler	PEPSProofs.SquareTorusRows	constant
+Edge	PEPSProofs.Circuit.denseBasisSampler	PEPSProofs.Circuit.VectorEval.comp	theorem
+Axioms	PEPSProofs.ReadoutBorn.checkerboard_joint_all_parameters	[propext, Classical.choice, Quot.sound]
+Statement PEPSProofs.ReadoutBorn.checkerboard_joint_all_parameters
+∀ {D p : ℕ} [inst : NeZero p],
+  1 < p →
+    6 ≤ D →
+      ∃ C β,
+        0 < C ∧
+          0 < β ∧
+            ∀ (n : ℕ) [inst_1 : NeZero n] [inst_2 : Fact (1 < n)] [inst_3 : Fact (2 < n)] (hEven : 2 ∣ n)
+              (phase : ZMod 2),
+              PEPSProofs.ReadoutBorn.CheckerboardJointGuarantee n D p
+                {v | PEPSProofs.ReadoutBorn.checkerboardSevenBlack hEven phase v = true} C β
+EndStatement
+Edge	PEPSProofs.ReadoutBorn.checkerboard_joint_all_parameters	PEPSProofs.ReadoutBorn.checkerboard_joint_seven	theorem
+Edge	PEPSProofs.ReadoutBorn.checkerboard_joint_all_parameters	PEPSProofs.ReadoutBorn.checkerboardSevenBlack	constant
+Edge	PEPSProofs.ReadoutBorn.checkerboard_joint_all_parameters	PEPSProofs.ReadoutBorn.checkerboard_joint_except_seven	theorem
+Edge	PEPSProofs.ReadoutBorn.checkerboard_joint_all_parameters	PEPSProofs.ReadoutBorn.CheckerboardJointGuarantee	constant
+Edge	PEPSProofs.ReadoutBorn.checkerboard_joint_all_parameters	PEPSProofs.ReadoutBorn.checkerboard_joint_all_parameters._proof_1_1	theorem
+Axioms	PEPSProofs.ReadoutBorn.checkerboard_joint_paper	[propext, Classical.choice, Quot.sound]
+Statement PEPSProofs.ReadoutBorn.checkerboard_joint_paper
+PEPSProofs.ReadoutBorn.CheckerboardPaperStatement
+EndStatement
+Edge	PEPSProofs.ReadoutBorn.checkerboard_joint_paper	PEPSProofs.ReadoutBorn.CheckerboardPaperStatement	constant
+Edge	PEPSProofs.ReadoutBorn.checkerboard_joint_paper	PEPSProofs.ReadoutBorn.checkerboard_joint_all_parameters	theorem
+Edge	PEPSProofs.ReadoutBorn.checkerboard_joint_paper	PEPSProofs.ReadoutBorn.checkerboard_paper_of_joint	theorem
+Axioms	PEPSProofs.Circuit.checkerSampler	[propext, Classical.choice, Quot.sound]
+Statement PEPSProofs.Circuit.checkerSampler
+∀ {L D p m : ℕ} [inst : NeZero L] [inst_1 : NeZero p] [inst_2 : Fact (1 < L)] [inst_3 : Fact (2 < L)],
+  D ≠ 0 →
+    ∀ (e : Fin m ↪ TNLean.PEPS.TorusVertex L L) (r : ℕ),
+      PEPSProofs.Circuit.SamplingEval PEPSProofs.Circuit.rows id fun A =>
+        PEPSProofs.ReadoutBorn.countedCheckerboardTranscript A e r
+EndStatement
+Edge	PEPSProofs.Circuit.checkerSampler	PEPSProofs.ReadoutBorn.checkerboardConditionalArithmetic	constant
+Edge	PEPSProofs.Circuit.checkerSampler	PEPSProofs.Circuit.rows	constant
+Edge	PEPSProofs.Circuit.checkerSampler	PEPSProofs.Circuit.SamplingEval	constant
+Edge	PEPSProofs.Circuit.checkerSampler	PEPSProofs.Circuit.SamplingEval.of_kernel	theorem
+Edge	PEPSProofs.Circuit.checkerSampler	PEPSProofs.Circuit.checkerStep	theorem
+Edge	PEPSProofs.Circuit.checkerSampler	PEPSProofs.ReadoutBorn.countedCheckerboardTranscript	constant
+Edge	PEPSProofs.Circuit.checkerSampler	PEPSProofs.SquareTorusRows	constant
+Axioms	PEPSProofs.Circuit.checkerBasisSampler	[propext, Classical.choice, Quot.sound]
+Statement PEPSProofs.Circuit.checkerBasisSampler
+∀ {L D p m : ℕ} [inst : NeZero L] [inst_1 : Fact (1 < L)] [inst_2 : Fact (2 < L)] [inst_3 : NeZero p],
+  D ≠ 0 →
+    ∀ (e : Fin m ↪ TNLean.PEPS.TorusVertex L L)
+      (b : TNLean.PEPS.TorusVertex L L → OrthonormalBasis (Fin p) ℂ (EuclideanSpace ℂ (Fin p))) (r : ℕ),
+      PEPSProofs.Circuit.SamplingEval PEPSProofs.Circuit.rows id fun A =>
+        PEPSProofs.ReadoutBorn.countedCheckerboardTranscriptInBasis b A e r
+EndStatement
+Edge	PEPSProofs.Circuit.checkerBasisSampler	PEPSProofs.ReadoutBorn.checkerboardConditionalArithmetic	constant
+Edge	PEPSProofs.Circuit.checkerBasisSampler	PEPSProofs.ReadoutBorn.denseBathBasisUnitary	constant
+Edge	PEPSProofs.Circuit.checkerBasisSampler	PEPSProofs.Circuit.rows	constant
+Edge	PEPSProofs.Circuit.checkerBasisSampler	PEPSProofs.ReadoutBorn.run_countedCheckerboardTranscriptInBasis	theorem
+Edge	PEPSProofs.Circuit.checkerBasisSampler	PEPSProofs.Circuit.basis	theorem
+Edge	PEPSProofs.Circuit.checkerBasisSampler	PEPSProofs.Circuit.SamplingEval.of_prepared	theorem
+Edge	PEPSProofs.Circuit.checkerBasisSampler	PEPSProofs.Circuit.Wire	constant
+Edge	PEPSProofs.Circuit.checkerBasisSampler	PEPSProofs.ReadoutBorn.countedCheckerboardTranscriptInBasis	constant
+Edge	PEPSProofs.Circuit.checkerBasisSampler	PEPSProofs.Circuit.SamplingEval	constant
+Edge	PEPSProofs.Circuit.checkerBasisSampler	PEPSProofs.SiteRows	constant
+Edge	PEPSProofs.Circuit.checkerBasisSampler	PEPSProofs.Circuit.checkerStep	theorem
+Edge	PEPSProofs.Circuit.checkerBasisSampler	PEPSProofs.ReadoutBorn.denseBathBasisRowsCount	constant
+Edge	PEPSProofs.Circuit.checkerBasisSampler	PEPSProofs.ReadoutBorn.basisRows	constant
+Edge	PEPSProofs.Circuit.checkerBasisSampler	PEPSProofs.SquareTorusRows	constant
+Edge	PEPSProofs.Circuit.checkerBasisSampler	PEPSProofs.Circuit.VectorEval.comp	theorem
+Axioms	PEPSProofs.Circuit.adaptiveSampler	[propext, Classical.choice, Quot.sound]
+Statement PEPSProofs.Circuit.adaptiveSampler
+∀ {L D p m : ℕ} [inst : NeZero L] [inst_1 : Fact (1 < L)] [inst_2 : Fact (2 < L)] [inst_3 : NeZero p]
+  {color : Set (TNLean.PEPS.TorusVertex L L)}
+  (Q : PEPSProofs.ReadoutBorn.CheckerboardAdaptiveProtocol (TNLean.PEPS.TorusVertex L L) p m color),
+  D ≠ 0 →
+    ∀ (r : ℕ),
+      PEPSProofs.Circuit.SamplingEval PEPSProofs.Circuit.rows (PEPSProofs.SequentialSampling.stoppedRecord Q.stop)
+        fun A => Q.countedRun A r
+EndStatement
+Edge	PEPSProofs.Circuit.adaptiveSampler	PEPSProofs.ReadoutBorn.CheckerboardAdaptiveProtocol	constant
+Edge	PEPSProofs.Circuit.adaptiveSampler	PEPSProofs.Circuit.rows	constant
+Edge	PEPSProofs.Circuit.adaptiveSampler	PEPSProofs.ReadoutBorn.CheckerboardAdaptiveProtocol.conditionalArithmetic	constant
+Edge	PEPSProofs.Circuit.adaptiveSampler	PEPSProofs.Circuit.adaptiveStep	theorem
+Edge	PEPSProofs.Circuit.adaptiveSampler	PEPSProofs.Circuit.SamplingEval	constant
+Edge	PEPSProofs.Circuit.adaptiveSampler	PEPSProofs.Circuit.SamplingEval.of_kernel	theorem
+Edge	PEPSProofs.Circuit.adaptiveSampler	PEPSProofs.ReadoutBorn.CheckerboardAdaptiveProtocol.stop	constant
+Edge	PEPSProofs.Circuit.adaptiveSampler	PEPSProofs.ReadoutBorn.CheckerboardAdaptiveProtocol.countedRun.eq_1	theorem
+Edge	PEPSProofs.Circuit.adaptiveSampler	PEPSProofs.ReadoutBorn.CheckerboardAdaptiveProtocol.countedRun	constant
+Edge	PEPSProofs.Circuit.adaptiveSampler	PEPSProofs.SquareTorusRows	constant
+Edge	PEPSProofs.Circuit.adaptiveSampler	PEPSProofs.ReadoutBorn.countedCategoricalTranscript	constant
+Edge	PEPSProofs.Circuit.adaptiveSampler	PEPSProofs.SequentialSampling.stoppedRecord	constant
+Axioms	PEPSProofs.BiasConstant.fixed_bias	[propext, Classical.choice, Quot.sound]
+Statement PEPSProofs.BiasConstant.fixed_bias
+∃ C,
+  0 < C ∧
+    ∀ (m : ℕ) (hm : 4 ≤ m) (μ : ℂ) (σ ε η : ℝ),
+      0 < σ → 6 ≤ ‖μ‖ / σ → 0 < ε → ε < 1 → 0 < η → η < 1 → PEPSProofs.BiasConstant.Guarantee m C μ σ ε η
+EndStatement
+Edge	PEPSProofs.BiasConstant.fixed_bias	PEPSProofs.BiasConstant.PartialSpin.Site	constant
+Edge	PEPSProofs.BiasConstant.fixed_bias	PEPSProofs.BiasConstant.fixed_bias._proof_2	theorem
+Edge	PEPSProofs.BiasConstant.fixed_bias	PEPSProofs.BiasConstant.fixed_bias._proof_3	theorem
+Edge	PEPSProofs.BiasConstant.fixed_bias	PEPSProofs.BiasConstant.PartialSpin.sites	constant
+Edge	PEPSProofs.BiasConstant.fixed_bias	PEPSProofs.BiasConstant.PartialSpin.Spin	constant
+Edge	PEPSProofs.BiasConstant.fixed_bias	PEPSProofs.BiasConstant.sizeEstimate	theorem
+Edge	PEPSProofs.BiasConstant.fixed_bias	PEPSProofs.BiasConstant.partial_wick_estimate	theorem
+Edge	PEPSProofs.BiasConstant.fixed_bias	PEPSProofs.BiasConstant.WickModel.rootCost	constant
+Edge	PEPSProofs.BiasConstant.fixed_bias	PEPSProofs.BiasConstant.fixed_bias._proof_1	theorem
+Edge	PEPSProofs.BiasConstant.fixed_bias	PEPSProofs.BiasConstant.WickModel.rootCost_pos	theorem
+Edge	PEPSProofs.BiasConstant.fixed_bias	PEPSProofs.BiasConstant.fixed_bias_of_wick_and_size	theorem
+Edge	PEPSProofs.BiasConstant.fixed_bias	PEPSProofs.BiasConstant.Guarantee	constant
+Edge	PEPSProofs.BiasConstant.fixed_bias	PEPSProofs.BiasConstant.PartialSpin.model	constant
+Axioms	PEPSProofs.Circuit.bias	[propext, Classical.choice, Quot.sound]
+Statement PEPSProofs.Circuit.bias
+∀ {L : ℕ} [inst : NeZero L] [inst_1 : Fact (1 < L)] [inst_2 : Fact (2 < L)] (C : ℕ) (ε η : ℝ),
+  PEPSProofs.Circuit.RealEval PEPSProofs.Circuit.nativeRows (PEPSProofs.BiasConstant.algorithm C ε η)
+EndStatement
+Edge	PEPSProofs.Circuit.bias	_private.PEPSProofs.CircuitBias.0.PEPSProofs.Circuit.biasNonneg	theorem
+Edge	PEPSProofs.Circuit.bias	PEPSProofs.BiasConstant.positiveOutput	constant
+Edge	PEPSProofs.Circuit.bias	PEPSProofs.useLocalPrefix	constant
+Edge	PEPSProofs.Circuit.bias	PEPSProofs.Circuit.Builds	constant
+Edge	PEPSProofs.Circuit.bias	PEPSProofs.TorusArithmetic.torusActivityCount	constant
+Edge	PEPSProofs.Circuit.bias	PEPSProofs.Circuit.Wire	constant
+Edge	PEPSProofs.Circuit.bias	PEPSProofs.BiasConstant.estimateCount	constant
+Edge	PEPSProofs.Circuit.bias	PEPSProofs.Circuit.wire	theorem
+Edge	PEPSProofs.Circuit.bias	PEPSProofs.Circuit.nativeRows	constant
+Edge	PEPSProofs.Circuit.bias	PEPSProofs.TorusLegs	constant
+Edge	PEPSProofs.Circuit.bias	PEPSProofs.Circuit.RealEval	constant
+Edge	PEPSProofs.Circuit.bias	PEPSProofs.Circuit.RealCost	constant
+Edge	PEPSProofs.Circuit.bias	PEPSProofs.nativeRowsToSquare	constant
+Edge	PEPSProofs.Circuit.bias	PEPSProofs.SiteIndex	constant
+Edge	PEPSProofs.Circuit.bias	PEPSProofs.SiteRows	constant
+Edge	PEPSProofs.Circuit.bias	PEPSProofs.BiasConstant.productF	constant
+Edge	PEPSProofs.Circuit.bias	PEPSProofs.NativeTorusRows	constant
+Edge	PEPSProofs.Circuit.bias	PEPSProofs.Circuit.bias._proof_1_2	theorem
+Edge	PEPSProofs.Circuit.bias	PEPSProofs.BiasConstant.run_countedEstimate	theorem
+Edge	PEPSProofs.Circuit.bias	PEPSProofs.BiasConstant.estimate	constant
+Edge	PEPSProofs.Circuit.bias	PEPSProofs.nativeTorusSiteIndexEquiv	constant
+Edge	PEPSProofs.Circuit.bias	_private.PEPSProofs.CircuitBias.0.PEPSProofs.Circuit.positiveCost	theorem
+Edge	PEPSProofs.Circuit.bias	PEPSProofs.Circuit.Builds.bound	constant
+Edge	PEPSProofs.Circuit.bias	PEPSProofs.BiasConstant.algorithm	constant
+Edge	PEPSProofs.Circuit.bias	PEPSProofs.BiasConstant.countedEstimate	constant
+Edge	PEPSProofs.Circuit.bias	PEPSProofs.BiasConstant.scanRadius	constant
+Edge	PEPSProofs.Circuit.bias	_private.PEPSProofs.CircuitBias.0.PEPSProofs.Circuit.biasEstimate	theorem
+Axioms	PEPSProofs.thmPhase	[propext, Classical.choice, Quot.sound]
+Statement PEPSProofs.thmPhase
+∀ {V : Type u_1} [inst : Fintype V] [inst_1 : LinearOrder V] {G : SimpleGraph V} [inst_2 : DecidableRel G.Adj] {D : ℕ},
+  0 < D →
+    ∫ (A : PEPSProofs.gaussianGraphSamples G D 2),
+        √(PEPSProofs.graphSquaredNorm (PEPSProofs.gaussianGraphRows A) /
+            PEPSProofs.phaseGraphAbsolute A) ∂PEPSProofs.gaussianGraphLaw G D 2 ≤
+      Real.pi ^ (↑(Fintype.card V) / 2) * ↑D ^ (-↑(Fintype.card (ManyBody.Edge G)) / 2)
+EndStatement
+Edge	PEPSProofs.thmPhase	PEPSProofs.phaseGraphAbsolute	constant
+Edge	PEPSProofs.thmPhase	PEPSProofs.graphSquaredNorm	constant
+Edge	PEPSProofs.thmPhase	_private.PEPSProofs.PhaseGaussian.0.PEPSProofs.phaseGraphRestrict_covers	theorem
+Edge	PEPSProofs.thmPhase	_private.PEPSProofs.PhaseGaussian.0.PEPSProofs.phaseGraphRestrict	constant
+Edge	PEPSProofs.thmPhase	PEPSProofs.phaseGaussian_averageSqrtSign	theorem
+Edge	PEPSProofs.thmPhase	PEPSProofs.gaussianGraphSiteSample	constant
+Edge	PEPSProofs.thmPhase	PEPSProofs.gaussianGraphLaw	constant
+Edge	PEPSProofs.thmPhase	PEPSProofs.SiteIndex	constant
+Edge	PEPSProofs.thmPhase	PEPSProofs.gaussianGraphSamples	constant
+Edge	PEPSProofs.thmPhase	PEPSProofs.gaussianGraphRows	constant
+Axioms	PEPSProofs.thmPhase_labelled	[propext, Classical.choice, Quot.sound]
+Statement PEPSProofs.thmPhase_labelled
+∀ {V : Type u_1} {E : Type u_2} [inst : Fintype V] [inst_1 : DecidableEq V] [inst_2 : Fintype E]
+  [inst_3 : DecidableEq E] {D : ℕ} (endpoint : E × Bool → V),
+  0 < D →
+    have restrict := PEPSProofs.phaseLabelledRestrict✝ endpoint;
+    (∫ (A : (v : V) → QICLean.ComplexGaussian.Sample (Fin 2 × (PEPSProofs.PhaseHalfEdge endpoint v → Fin D))),
+        √(PEPSProofs.phaseGaussianSquaredNorm restrict A /
+            PEPSProofs.phaseGaussianAbsolute restrict
+              A) ∂PEPSProofs.phaseGaussianLaw fun v => PEPSProofs.PhaseHalfEdge endpoint v → Fin D) ≤
+      Real.pi ^ (↑(Fintype.card V) / 2) * ↑D ^ (-↑(Fintype.card E) / 2)
+EndStatement
+Edge	PEPSProofs.thmPhase_labelled	_private.PEPSProofs.PhaseGaussian.0.PEPSProofs.phaseLabelledRestrict_covers	theorem
+Edge	PEPSProofs.thmPhase_labelled	PEPSProofs.phaseGaussianSquaredNorm	constant
+Edge	PEPSProofs.thmPhase_labelled	PEPSProofs.phaseGaussian_averageSqrtSign	theorem
+Edge	PEPSProofs.thmPhase_labelled	_private.PEPSProofs.PhaseGaussian.0.PEPSProofs.phaseLabelledRestrict	constant
+Edge	PEPSProofs.thmPhase_labelled	PEPSProofs.PhaseHalfEdge	constant
+Edge	PEPSProofs.thmPhase_labelled	PEPSProofs.phaseGaussianLaw	constant
+Edge	PEPSProofs.thmPhase_labelled	PEPSProofs.phaseGaussianAbsolute	constant
+Axioms	PEPSProofs.thmPhase_torus	[propext, Classical.choice, Quot.sound]
+Statement PEPSProofs.thmPhase_torus
+∀ {L D : ℕ} [inst : NeZero L],
+  2 ≤ D →
+    have γ := Real.log (↑D ^ 2 / Real.pi);
+    0 < γ ∧
+      (PEPSProofs.nativeTorusLaw L D 2).real
+          {A |
+            PEPSProofs.nativeTorusSquaredNorm (PEPSProofs.nativeTorusGaussianRows A) / PEPSProofs.phaseTorusAbsolute A >
+              Real.exp (-(γ * ↑(L * L)) / 2)} ≤
+        Real.exp (-(γ * ↑(L * L)) / 4)
+EndStatement
+Edge	PEPSProofs.thmPhase_torus	PEPSProofs.nativeTorusSquaredNorm	constant
+Edge	PEPSProofs.thmPhase_torus	PEPSProofs.phaseGaussianSquaredNorm	constant
+Edge	PEPSProofs.thmPhase_torus	_private.PEPSProofs.PhaseGaussian.0.PEPSProofs.phaseTorusRestrict_covers	theorem
+Edge	PEPSProofs.thmPhase_torus	PEPSProofs.thmPhase_torus._proof_1_1	theorem
+Edge	PEPSProofs.thmPhase_torus	PEPSProofs.nativeTorusGaussianRows	constant
+Edge	PEPSProofs.thmPhase_torus	PEPSProofs.TorusLegs	constant
+Edge	PEPSProofs.thmPhase_torus	PEPSProofs.phaseGaussian_signTail	theorem
+Edge	PEPSProofs.thmPhase_torus	PEPSProofs.nativeTorusLaw	constant
+Edge	PEPSProofs.thmPhase_torus	PEPSProofs.phaseGaussianLaw	constant
+Edge	PEPSProofs.thmPhase_torus	PEPSProofs.phaseTorusAbsolute	constant
+Edge	PEPSProofs.thmPhase_torus	PEPSProofs.phaseGaussianAbsolute	constant
+Edge	PEPSProofs.thmPhase_torus	_private.PEPSProofs.PhaseGaussian.0.PEPSProofs.phaseTorusSquaredNorm_eq_native	theorem
+Edge	PEPSProofs.thmPhase_torus	_private.PEPSProofs.PhaseGaussian.0.PEPSProofs.phaseTorusRestrict	constant
+Edge	PEPSProofs.thmPhase_torus	PEPSProofs.nativeTorusSamples	constant
+Axioms	PEPSProofs.GaugeGrouping.torusGaugeGrouping_fixed	[propext, Classical.choice, Quot.sound]
+Statement PEPSProofs.GaugeGrouping.torusGaugeGrouping_fixed
+∀ (p D B : ℕ),
+  2 ≤ p →
+    2 ≤ D →
+      1 ≤ B →
+        ∃ c > 0,
+          ∃ c' > 0,
+            ∃ L₀,
+              ∀ (L : ℕ),
+                L₀ ≤ L →
+                  ∀ [inst : NeZero L] [inst_1 : Fact (1 < L)] [inst_2 : Fact (2 < L)] (Labels : Type u_1),
+                    (QICLean.ComplexGaussian.law
+                            (TNLean.PEPS.TorusVertex L L × PEPSProofs.GaugeGrouping.TorusEntry p D)).real
+                        (PEPSProofs.GaugeGrouping.torusLargeSignEvent Labels B (Real.exp (-c * ↑L ^ 2))) ≤
+                      Real.exp (-c' * ↑L ^ 2)
+EndStatement
+Edge	PEPSProofs.GaugeGrouping.torusGaugeGrouping_fixed	PEPSProofs.GaugeGrouping.endpointWordLength	constant
+Edge	PEPSProofs.GaugeGrouping.torusGaugeGrouping_fixed	_private.PEPSProofs.GaugeGroupingSignTheorem.0.PEPSProofs.GaugeGrouping.referenceWidth_pos	theorem
+Edge	PEPSProofs.GaugeGrouping.torusGaugeGrouping_fixed	PEPSProofs.GaugeGrouping.GaugeReferenceCircuit.torusGaugeRectanglesValid	theorem
+Edge	PEPSProofs.GaugeGrouping.torusGaugeGrouping_fixed	PEPSProofs.GaugeGrouping.GaugeReferenceCircuit.width	constant
+Edge	PEPSProofs.GaugeGrouping.torusGaugeGrouping_fixed	_private.PEPSProofs.GaugeGroupingSignTheorem.0.PEPSProofs.GaugeGrouping.referenceHeight_pos	theorem
+Edge	PEPSProofs.GaugeGrouping.torusGaugeGrouping_fixed	PEPSProofs.GaugeGrouping.GaugeReferenceCircuit.exists_radius	theorem
+Edge	PEPSProofs.GaugeGrouping.torusGaugeGrouping_fixed	PEPSProofs.GaugeGrouping.GaugeReferenceCircuit.rightLen	constant
+Edge	PEPSProofs.GaugeGrouping.torusGaugeGrouping_fixed	PEPSProofs.GaugeGrouping.GaugeReferenceCircuit.packedReference	constant
+Edge	PEPSProofs.GaugeGrouping.torusGaugeGrouping_fixed	PEPSProofs.GaugeGrouping.torusLargeSignEvent	constant
+Edge	PEPSProofs.GaugeGrouping.torusGaugeGrouping_fixed	PEPSProofs.GaugeGrouping.GaugeReferenceCircuit.norm_packedReference_le_one	theorem
+Edge	PEPSProofs.GaugeGrouping.torusGaugeGrouping_fixed	PEPSProofs.GaugeGrouping.exists_gaugeReferenceCircuit	theorem
+Edge	PEPSProofs.GaugeGrouping.torusGaugeGrouping_fixed	PEPSProofs.GaugeGrouping.gaugeColumnPerturbationConstant	constant
+Edge	PEPSProofs.GaugeGrouping.torusGaugeGrouping_fixed	PEPSProofs.GaugeGrouping.torusGaugeGrouping_fixed._proof_1_3	theorem
+Edge	PEPSProofs.GaugeGrouping.torusGaugeGrouping_fixed	PEPSProofs.GaugeGrouping.TorusGaugeRectanglesValid	constant
+Edge	PEPSProofs.GaugeGrouping.torusGaugeGrouping_fixed	PEPSProofs.GaugeGrouping.GaugeReferenceCircuit.height	constant
+Edge	PEPSProofs.GaugeGrouping.torusGaugeGrouping_fixed	PEPSProofs.GaugeGrouping.torusGaugeGrouping_fixed._proof_1_1	theorem
+Edge	PEPSProofs.GaugeGrouping.torusGaugeGrouping_fixed	PEPSProofs.GaugeGrouping.TorusEntry	constant
+Edge	PEPSProofs.GaugeGrouping.torusGaugeGrouping_fixed	PEPSProofs.GaugeGrouping.torusGaugeGrouping_fixed._proof_1_4	theorem
+Edge	PEPSProofs.GaugeGrouping.torusGaugeGrouping_fixed	PEPSProofs.GaugeGrouping.torusLargeSignEvent_measure_le_fixedWidth_of_local	theorem
+Edge	PEPSProofs.GaugeGrouping.torusGaugeGrouping_fixed	PEPSProofs.GaugeGrouping.GaugeReferenceCircuit.γ	constant
+Edge	PEPSProofs.GaugeGrouping.torusGaugeGrouping_fixed	PEPSProofs.GaugeGrouping.torusGaugeGrouping_fixed._proof_1_2	theorem
+Edge	PEPSProofs.GaugeGrouping.torusGaugeGrouping_fixed	PEPSProofs.GaugeGrouping.GaugeReferenceCircuit	constant
+Edge	PEPSProofs.GaugeGrouping.torusGaugeGrouping_fixed	PEPSProofs.GaugeGrouping.GaugeReferenceCircuit.leftLen	constant
+Edge	PEPSProofs.GaugeGrouping.torusGaugeGrouping_fixed	PEPSProofs.GaugeGrouping.rectangleGoodMassLower	constant
+Edge	PEPSProofs.GaugeGrouping.torusGaugeGrouping_fixed	PEPSProofs.GaugeGrouping.rectangleGoodMassLower._proof_1	theorem
+Axioms	PEPSProofs.GaugeGrouping.torusGaugeGrouping_growing	[propext, Classical.choice, Quot.sound]
+Statement PEPSProofs.GaugeGrouping.torusGaugeGrouping_growing
+∀ (p D : ℕ),
+  2 ≤ p →
+    2 ≤ D →
+      ∀ (budget : ℕ → ℕ),
+        (∀ (n : ℕ), 1 ≤ budget n) →
+          Filter.Tendsto (fun n => ↑(budget n) * Real.log (Real.log ↑n) / Real.log ↑n) Filter.atTop (nhds 0) →
+            ∃ g,
+              (∀ᶠ (n : ℕ) in Filter.atTop, 0 < g n) ∧
+                Filter.Tendsto (fun n => Real.log (g n) / Real.log ↑n) Filter.atTop (nhds 1) ∧
+                  ∃ L₀,
+                    ∀ (L : ℕ),
+                      L₀ ≤ L →
+                        ∀ [inst : NeZero L] [inst_1 : Fact (1 < L)] [inst_2 : Fact (2 < L)] (Labels : Type u_1),
+                          1 - Real.exp (-g (L ^ 2) / 4) ≤
+                            (QICLean.ComplexGaussian.law
+                                  (TNLean.PEPS.TorusVertex L L × PEPSProofs.GaugeGrouping.TorusEntry p D)).real
+                              (PEPSProofs.GaugeGrouping.torusLargeSignEvent Labels (budget (L ^ 2)) (2 ^ (-g (L ^ 2))))ᶜ
+EndStatement
+Edge	PEPSProofs.GaugeGrouping.torusGaugeGrouping_growing	PEPSProofs.GaugeGrouping.endpointWordLength	constant
+Edge	PEPSProofs.GaugeGrouping.torusGaugeGrouping_growing	_private.PEPSProofs.GaugeGroupingSignTheorem.0.PEPSProofs.GaugeGrouping.referenceWidth_pos	theorem
+Edge	PEPSProofs.GaugeGrouping.torusGaugeGrouping_growing	PEPSProofs.GaugeGrouping.width_add_const_small	theorem
+Edge	PEPSProofs.GaugeGrouping.torusGaugeGrouping_growing	PEPSProofs.GaugeGrouping.GaugeReferenceCircuit.torusGaugeRectanglesValid	theorem
+Edge	PEPSProofs.GaugeGrouping.torusGaugeGrouping_growing	PEPSProofs.GaugeGrouping.torusGaugeCountCutoff	constant
+Edge	PEPSProofs.GaugeGrouping.torusGaugeGrouping_growing	PEPSProofs.GaugeGrouping.GaugeReferenceCircuit.width	constant
+Edge	PEPSProofs.GaugeGrouping.torusGaugeGrouping_growing	PEPSProofs.GaugeGrouping.torusGaugeGrouping_growing._proof_1_4	theorem
+Edge	PEPSProofs.GaugeGrouping.torusGaugeGrouping_growing	_private.PEPSProofs.GaugeGroupingSignTheorem.0.PEPSProofs.GaugeGrouping.referenceHeight_pos	theorem
+Edge	PEPSProofs.GaugeGrouping.torusGaugeGrouping_growing	PEPSProofs.GaugeGrouping.torusGaugeGrouping_growing._proof_1_3	theorem
+Edge	PEPSProofs.GaugeGrouping.torusGaugeGrouping_growing	PEPSProofs.GaugeGrouping.GaugeReferenceCircuit.exists_radius	theorem
+Edge	PEPSProofs.GaugeGrouping.torusGaugeGrouping_growing	PEPSProofs.GaugeGrouping.TorusGaugeSample	constant
+Edge	PEPSProofs.GaugeGrouping.torusGaugeGrouping_growing	PEPSProofs.GaugeGrouping.GaugeReferenceCircuit.rightLen	constant
+Edge	PEPSProofs.GaugeGrouping.torusGaugeGrouping_growing	PEPSProofs.GaugeGrouping.GaugeReferenceCircuit.packedReference	constant
+Edge	PEPSProofs.GaugeGrouping.torusGaugeGrouping_growing	PEPSProofs.GaugeGrouping.torusLargeSignEvent_measure_le_of_local	theorem
+Edge	PEPSProofs.GaugeGrouping.torusGaugeGrouping_growing	PEPSProofs.GaugeGrouping.torusLargeSignEvent	constant
+Edge	PEPSProofs.GaugeGrouping.torusGaugeGrouping_growing	PEPSProofs.GaugeGrouping.GaugeReferenceCircuit.norm_packedReference_le_one	theorem
+Edge	PEPSProofs.GaugeGrouping.torusGaugeGrouping_growing	PEPSProofs.GaugeGrouping.exists_gaugeReferenceCircuit	theorem
+Edge	PEPSProofs.GaugeGrouping.torusGaugeGrouping_growing	PEPSProofs.GaugeGrouping.width_fits_sqrt	theorem
+Edge	PEPSProofs.GaugeGrouping.torusGaugeGrouping_growing	PEPSProofs.GaugeGrouping.HasTorusRectangleGaugeGap._proof_1	theorem
+Edge	PEPSProofs.GaugeGrouping.torusGaugeGrouping_growing	PEPSProofs.GaugeGrouping.gaugeColumnPerturbationConstant	constant
+Edge	PEPSProofs.GaugeGrouping.torusGaugeGrouping_growing	PEPSProofs.GaugeGrouping.torusGaugeGrouping_growing._proof_1_1	theorem
+Edge	PEPSProofs.GaugeGrouping.torusGaugeGrouping_growing	PEPSProofs.GaugeGrouping.TorusGaugeRectanglesValid	constant
+Edge	PEPSProofs.GaugeGrouping.torusGaugeGrouping_growing	PEPSProofs.GaugeGrouping.isOpen_torusLargeSignEvent	theorem
+Edge	PEPSProofs.GaugeGrouping.torusGaugeGrouping_growing	PEPSProofs.GaugeGrouping.torusGaugeCountCutoff_log_growth	theorem
+Edge	PEPSProofs.GaugeGrouping.torusGaugeGrouping_growing	PEPSProofs.GaugeGrouping.torusGaugeGrouping_growing._proof_1_2	theorem
+Edge	PEPSProofs.GaugeGrouping.torusGaugeGrouping_growing	PEPSProofs.GaugeGrouping.packedRectangleCount	constant
+Edge	PEPSProofs.GaugeGrouping.torusGaugeGrouping_growing	PEPSProofs.GaugeGrouping.torusGaugeGrouping_growing._proof_1_6	theorem
+Edge	PEPSProofs.GaugeGrouping.torusGaugeGrouping_growing	PEPSProofs.GaugeGrouping.GaugeReferenceCircuit.height	constant
+Edge	PEPSProofs.GaugeGrouping.torusGaugeGrouping_growing	PEPSProofs.GaugeGrouping.TorusEntry	constant
+Edge	PEPSProofs.GaugeGrouping.torusGaugeGrouping_growing	_private.PEPSProofs.GaugeGroupingSignTheorem.0.PEPSProofs.GaugeGrouping.referenceWidth_eq_add	theorem
+Edge	PEPSProofs.GaugeGrouping.torusGaugeGrouping_growing	PEPSProofs.GaugeGrouping.GaugeReferenceCircuit.γ	constant
+Edge	PEPSProofs.GaugeGrouping.torusGaugeGrouping_growing	PEPSProofs.GaugeGrouping.torusGaugeGrouping_growing._proof_1_5	theorem
+Edge	PEPSProofs.GaugeGrouping.torusGaugeGrouping_growing	PEPSProofs.GaugeGrouping.GaugeReferenceCircuit	constant
+Edge	PEPSProofs.GaugeGrouping.torusGaugeGrouping_growing	PEPSProofs.GaugeGrouping.GaugeReferenceCircuit.leftLen	constant
+Edge	PEPSProofs.GaugeGrouping.torusGaugeGrouping_growing	PEPSProofs.GaugeGrouping.rectangleGoodMassLower	constant
+Edge	PEPSProofs.GaugeGrouping.torusGaugeGrouping_growing	PEPSProofs.GaugeGrouping.rectangleGoodMassLower._proof_1	theorem
+Axioms	PEPSProofs.GaugeGrouping.torusLargeSignEvent_eq_sSup	[propext, Classical.choice, Quot.sound]
+Statement PEPSProofs.GaugeGrouping.torusLargeSignEvent_eq_sSup
+∀ {L p D : ℕ} [inst : NeZero L] [inst_1 : Fact (1 < L)] [inst_2 : Fact (2 < L)] (Labels : Type u_1) (B : ℕ) {v : ℝ},
+  0 ≤ v →
+    PEPSProofs.GaugeGrouping.torusLargeSignEvent Labels B v =
+      {x |
+        v <
+          sSup
+            {s |
+              ∃ block G,
+                PEPSProofs.GaugeGrouping.BlockComponentsBounded (TNLean.PEPS.torusGraph L L) block B ∧
+                  s = PEPSProofs.GaugeGrouping.torusRealGroupedSign x block G}}
+EndStatement
+Edge	PEPSProofs.GaugeGrouping.torusLargeSignEvent_eq_sSup	PEPSProofs.GaugeGrouping.torusRealGroupedSign_le_one	theorem
+Edge	PEPSProofs.GaugeGrouping.torusLargeSignEvent_eq_sSup	PEPSProofs.GaugeGrouping.TorusGauge	constant
+Edge	PEPSProofs.GaugeGrouping.torusLargeSignEvent_eq_sSup	PEPSProofs.GaugeGrouping.TorusGaugeSample	constant
+Edge	PEPSProofs.GaugeGrouping.torusLargeSignEvent_eq_sSup	PEPSProofs.GaugeGrouping.torusRealGroupedSign	constant
+Edge	PEPSProofs.GaugeGrouping.torusLargeSignEvent_eq_sSup	PEPSProofs.GaugeGrouping.torusLargeSignEvent	constant
+Edge	PEPSProofs.GaugeGrouping.torusLargeSignEvent_eq_sSup	PEPSProofs.GaugeGrouping.BlockComponentsBounded	constant
+Axioms	PEPSProofs.GaugeGrouping.isOpen_torusLargeSignEvent	[propext, Classical.choice, Quot.sound]
+Statement PEPSProofs.GaugeGrouping.isOpen_torusLargeSignEvent
+∀ {L p D : ℕ} [inst : NeZero L] [inst_1 : Fact (1 < L)] [inst_2 : Fact (2 < L)] (Labels : Type u_1) (B : ℕ) {v : ℝ},
+  0 ≤ v → IsOpen (PEPSProofs.GaugeGrouping.torusLargeSignEvent Labels B v)
+EndStatement
+Edge	PEPSProofs.GaugeGrouping.isOpen_torusLargeSignEvent	_private.PEPSProofs.GaugeGroupingTorusProbability.0.PEPSProofs.GaugeGrouping.isOpen_torusRealGroupedSign_gt	theorem
+Edge	PEPSProofs.GaugeGrouping.isOpen_torusLargeSignEvent	PEPSProofs.GaugeGrouping.isOpen_torusLargeSignEvent.match_1_7	constant
+Edge	PEPSProofs.GaugeGrouping.isOpen_torusLargeSignEvent	PEPSProofs.GaugeGrouping.TorusGauge	constant
+Edge	PEPSProofs.GaugeGrouping.isOpen_torusLargeSignEvent	PEPSProofs.GaugeGrouping.TorusGaugeSample	constant
+Edge	PEPSProofs.GaugeGrouping.isOpen_torusLargeSignEvent	PEPSProofs.GaugeGrouping.torusRealGroupedSign	constant
+Edge	PEPSProofs.GaugeGrouping.isOpen_torusLargeSignEvent	PEPSProofs.GaugeGrouping.isOpen_torusLargeSignEvent.match_1_5	constant
+Edge	PEPSProofs.GaugeGrouping.isOpen_torusLargeSignEvent	PEPSProofs.GaugeGrouping.torusLargeSignEvent	constant
+Edge	PEPSProofs.GaugeGrouping.isOpen_torusLargeSignEvent	PEPSProofs.GaugeGrouping.BlockComponentsBounded	constant
+Edge	PEPSProofs.GaugeGrouping.isOpen_torusLargeSignEvent	PEPSProofs.GaugeGrouping.TorusEntry	constant
+Edge	PEPSProofs.GaugeGrouping.isOpen_torusLargeSignEvent	PEPSProofs.GaugeGrouping.isOpen_torusLargeSignEvent._simp_1_1	theorem
+Axioms	PEPSProofs.GaugeGrouping.torusPairedIdeal_success_bounds	[propext, Classical.choice, Quot.sound]
+Statement PEPSProofs.GaugeGrouping.torusPairedIdeal_success_bounds
+∀ {L p D : ℕ} [inst : NeZero L] [inst_1 : Fact (1 < L)] [inst_2 : Fact (2 < L)] {Labels : Type u_1} {M : ℕ},
+  0 < M →
+    ∀ (x : PEPSProofs.GaugeGrouping.TorusGaugeSample L p D) (block : TNLean.PEPS.TorusVertex L L → Labels)
+      (G : PEPSProofs.GaugeGrouping.TorusGauge L D) (proposal : PMF (PEPSProofs.GaugeGrouping.TorusPairedRecord block)),
+      (∀ (j : PEPSProofs.GaugeGrouping.TorusPairedRecord block),
+          (proposal j).toReal =
+            |PEPSProofs.GaugeGrouping.torusPairedWeight x block G j| /
+              ∑ k, |PEPSProofs.GaugeGrouping.torusPairedWeight x block G k|) →
+        0 < PEPSProofs.GaugeGrouping.torusRealGroupedSign x block G →
+          PEPSProofs.GaugeGrouping.torusRealGroupedSign x block G ≤ 1 / 2 →
+            ∀ {ε : ℝ},
+              0 < ε →
+                ε < 1 →
+                  have s := PEPSProofs.GaugeGrouping.torusRealGroupedSign x block G;
+                  have probability :=
+                    PEPSProofs.GaugeGrouping.idealProposalSuccessProbability M
+                      (PEPSProofs.GaugeGrouping.torusPairedWeight x block G) proposal ε;
+                  ((1 + ε) * ↑M * s < 1 → probability = 0) ∧
+                    ∀ (δ : ℝ), 0 < δ → δ < 2 → ↑M ≤ s ^ (-2 + δ) → probability ≤ 3 * √s + 2 * s ^ (δ / 2)
+EndStatement
+Edge	PEPSProofs.GaugeGrouping.torusPairedIdeal_success_bounds	PEPSProofs.GaugeGrouping.TorusPairedRecord	constant
+Edge	PEPSProofs.GaugeGrouping.torusPairedIdeal_success_bounds	PEPSProofs.GaugeGrouping.TorusGauge	constant
+Edge	PEPSProofs.GaugeGrouping.torusPairedIdeal_success_bounds	PEPSProofs.GaugeGrouping.idealProposalSuccessProbability	constant
+Edge	PEPSProofs.GaugeGrouping.torusPairedIdeal_success_bounds	PEPSProofs.GaugeGrouping.TorusGaugeSample	constant
+Edge	PEPSProofs.GaugeGrouping.torusPairedIdeal_success_bounds	PEPSProofs.GaugeGrouping.torusRealGroupedSign	constant
+Edge	PEPSProofs.GaugeGrouping.torusPairedIdeal_success_bounds	PEPSProofs.GaugeGrouping.idealProposal_success_bounds	theorem
+Edge	PEPSProofs.GaugeGrouping.torusPairedIdeal_success_bounds	PEPSProofs.GaugeGrouping.torusRealGroupedSign_eq_paired	theorem
+Edge	PEPSProofs.GaugeGrouping.torusPairedIdeal_success_bounds	PEPSProofs.GaugeGrouping.TorusCrossingRecord	constant
+Edge	PEPSProofs.GaugeGrouping.torusPairedIdeal_success_bounds	_private.PEPSProofs.GaugeGroupingTorusIdeal.0.PEPSProofs.GaugeGrouping.torusPairedWeight_absSum_pos	theorem
+Edge	PEPSProofs.GaugeGrouping.torusPairedIdeal_success_bounds	PEPSProofs.GaugeGrouping.torusPairedWeight	constant
+Edge	PEPSProofs.GaugeGrouping.torusPairedIdeal_success_bounds	PEPSProofs.GaugeGrouping.torusCrossingBonds	constant
+Axioms	PEPSProofs.GaugeGrouping.torusPairedIdeal_success_le_exp	[propext, Classical.choice, Quot.sound]
+Statement PEPSProofs.GaugeGrouping.torusPairedIdeal_success_le_exp
+∀ {L p D : ℕ} [inst : NeZero L] [inst_1 : Fact (1 < L)] [inst_2 : Fact (2 < L)] {Labels : Type u_1} {M B : ℕ},
+  0 < M →
+    ∀ (x : PEPSProofs.GaugeGrouping.TorusGaugeSample L p D) (block : TNLean.PEPS.TorusVertex L L → Labels)
+      (G : PEPSProofs.GaugeGrouping.TorusGauge L D),
+      PEPSProofs.GaugeGrouping.BlockComponentsBounded (TNLean.PEPS.torusGraph L L) block B →
+        ∀ (proposal : PMF (PEPSProofs.GaugeGrouping.TorusPairedRecord block)),
+          (∀ (j : PEPSProofs.GaugeGrouping.TorusPairedRecord block),
+              (proposal j).toReal =
+                |PEPSProofs.GaugeGrouping.torusPairedWeight x block G j| /
+                  ∑ k, |PEPSProofs.GaugeGrouping.torusPairedWeight x block G k|) →
+            0 < PEPSProofs.GaugeGrouping.torusRealGroupedSign x block G →
+              ∀ {ε δ b : ℝ},
+                0 < ε →
+                  ε < 1 →
+                    0 < δ →
+                      δ < 2 →
+                        Real.log 2 ≤ b →
+                          x ∉ PEPSProofs.GaugeGrouping.torusLargeSignEvent Labels B (Real.exp (-b)) →
+                            ↑M ≤ Real.exp ((2 - δ) * b) →
+                              PEPSProofs.GaugeGrouping.idealProposalSuccessProbability M
+                                  (PEPSProofs.GaugeGrouping.torusPairedWeight x block G) proposal ε ≤
+                                3 * Real.exp (-b / 2) + 2 * Real.exp (-b * (δ / 2))
+EndStatement
+Edge	PEPSProofs.GaugeGrouping.torusPairedIdeal_success_le_exp	PEPSProofs.GaugeGrouping.TorusPairedRecord	constant
+Edge	PEPSProofs.GaugeGrouping.torusPairedIdeal_success_le_exp	PEPSProofs.GaugeGrouping.TorusGauge	constant
+Edge	PEPSProofs.GaugeGrouping.torusPairedIdeal_success_le_exp	PEPSProofs.GaugeGrouping.idealProposalSuccessProbability	constant
+Edge	PEPSProofs.GaugeGrouping.torusPairedIdeal_success_le_exp	PEPSProofs.GaugeGrouping.TorusGaugeSample	constant
+Edge	PEPSProofs.GaugeGrouping.torusPairedIdeal_success_le_exp	PEPSProofs.GaugeGrouping.torusRealGroupedSign	constant
+Edge	PEPSProofs.GaugeGrouping.torusPairedIdeal_success_le_exp	PEPSProofs.GaugeGrouping.torusRealGroupedSign_eq_paired	theorem
+Edge	PEPSProofs.GaugeGrouping.torusPairedIdeal_success_le_exp	PEPSProofs.GaugeGrouping.torusLargeSignEvent	constant
+Edge	PEPSProofs.GaugeGrouping.torusPairedIdeal_success_le_exp	PEPSProofs.GaugeGrouping.BlockComponentsBounded	constant
+Edge	PEPSProofs.GaugeGrouping.torusPairedIdeal_success_le_exp	PEPSProofs.GaugeGrouping.TorusCrossingRecord	constant
+Edge	PEPSProofs.GaugeGrouping.torusPairedIdeal_success_le_exp	_private.PEPSProofs.GaugeGroupingTorusIdeal.0.PEPSProofs.GaugeGrouping.torusPairedWeight_absSum_pos	theorem
+Edge	PEPSProofs.GaugeGrouping.torusPairedIdeal_success_le_exp	PEPSProofs.GaugeGrouping.torusPairedWeight	constant
+Edge	PEPSProofs.GaugeGrouping.torusPairedIdeal_success_le_exp	PEPSProofs.GaugeGrouping.idealProposal_success_le_exp	theorem
+Edge	PEPSProofs.GaugeGrouping.torusPairedIdeal_success_le_exp	PEPSProofs.GaugeGrouping.torusCrossingBonds	constant
+Axioms	PEPSProofs.GaugeGrouping.torusPairedImportanceSample_conditionalMean	[propext, Classical.choice, Quot.sound]
+Statement PEPSProofs.GaugeGrouping.torusPairedImportanceSample_conditionalMean
+∀ {L p D : ℕ} [inst : NeZero L] [inst_1 : Fact (1 < L)] [inst_2 : Fact (2 < L)] {Labels : Type u_1} {Ω : Type u_2}
+  [mΩ : MeasurableSpace Ω] [inst_3 : StandardBorelSpace Ω] {μ : MeasureTheory.Measure Ω}
+  [inst_4 : MeasureTheory.IsProbabilityMeasure μ] (x : PEPSProofs.GaugeGrouping.TorusGaugeSample L p D),
+  ∀ past ≤ mΩ,
+    ∀ (block : Ω → TNLean.PEPS.TorusVertex L L → Labels) (G : Ω → PEPSProofs.GaugeGrouping.TorusGauge L D)
+      (q : (ω : Ω) → PMF (PEPSProofs.GaugeGrouping.TorusPairedRecord (block ω))),
+      (∀ (ω : Ω) (j : PEPSProofs.GaugeGrouping.TorusPairedRecord (block ω)), 0 < ((q ω) j).toReal) →
+        ∀ (X : Ω → ℝ),
+          Measurable X →
+            MeasureTheory.Integrable X μ →
+              (∀ᵐ (ω : Ω) ∂μ,
+                  MeasureTheory.Measure.map X ((ProbabilityTheory.condExpKernel μ past) ω) =
+                    MeasureTheory.Measure.map
+                      (fun j => PEPSProofs.GaugeGrouping.torusPairedWeight x (block ω) (G ω) j / ((q ω) j).toReal)
+                      (q ω).toMeasure) →
+                μ[X | past] =ᵐ[μ] fun x_1 => PEPSProofs.GaugeGrouping.torusGaugeNormSq x
+EndStatement
+Edge	PEPSProofs.GaugeGrouping.torusPairedImportanceSample_conditionalMean	PEPSProofs.GaugeGrouping.torusGaugeNormSq	constant
+Edge	PEPSProofs.GaugeGrouping.torusPairedImportanceSample_conditionalMean	PEPSProofs.GaugeGrouping.TorusPairedRecord	constant
+Edge	PEPSProofs.GaugeGrouping.torusPairedImportanceSample_conditionalMean	PEPSProofs.GaugeGrouping.TorusGauge	constant
+Edge	PEPSProofs.GaugeGrouping.torusPairedImportanceSample_conditionalMean	PEPSProofs.GaugeGrouping.TorusGaugeSample	constant
+Edge	PEPSProofs.GaugeGrouping.torusPairedImportanceSample_conditionalMean	PEPSProofs.GaugeGrouping.torusPairedWeight_sum	theorem
+Edge	PEPSProofs.GaugeGrouping.torusPairedImportanceSample_conditionalMean	PEPSProofs.GaugeGrouping.TorusCrossingRecord	constant
+Edge	PEPSProofs.GaugeGrouping.torusPairedImportanceSample_conditionalMean	PEPSProofs.GaugeGrouping.torusPairedWeight	constant
+Edge	PEPSProofs.GaugeGrouping.torusPairedImportanceSample_conditionalMean	PEPSProofs.GaugeGrouping.torusCrossingBonds	constant
+Axioms	PEPSProofs.GaugeGrouping.torusAdaptiveSampling_relativeMSE	[propext, Classical.choice, Quot.sound]
+Statement PEPSProofs.GaugeGrouping.torusAdaptiveSampling_relativeMSE
+∀ {L p D B : ℕ} [inst : NeZero L] [inst_1 : Fact (1 < L)] [inst_2 : Fact (2 < L)] {Labels : Type u_1} {Ω : Type u_2}
+  [mΩ : MeasurableSpace Ω] [inst_3 : StandardBorelSpace Ω] {μ : MeasureTheory.Measure Ω}
+  [inst_4 : MeasureTheory.IsProbabilityMeasure μ] (M : ℕ),
+  0 < M →
+    ∀ (x : PEPSProofs.GaugeGrouping.TorusGaugeSample L p D),
+      0 < PEPSProofs.GaugeGrouping.torusGaugeNormSq x →
+        ∀ {s : ℝ},
+          0 < s →
+            s ≤ 1 →
+              x ∉ PEPSProofs.GaugeGrouping.torusLargeSignEvent Labels B s →
+                ∀ (past : ℕ → MeasurableSpace Ω),
+                  (∀ i < M, past i ≤ mΩ) →
+                    ∀ (block : ℕ → Ω → TNLean.PEPS.TorusVertex L L → Labels)
+                      (G : ℕ → Ω → PEPSProofs.GaugeGrouping.TorusGauge L D),
+                      (∀ i < M,
+                          ∀ (ω : Ω),
+                            PEPSProofs.GaugeGrouping.BlockComponentsBounded (TNLean.PEPS.torusGraph L L) (block i ω)
+                              B) →
+                        ∀ (q : (i : ℕ) → (ω : Ω) → PMF (PEPSProofs.GaugeGrouping.TorusPairedRecord (block i ω))),
+                          (∀ (i : ℕ) (ω : Ω) (j : PEPSProofs.GaugeGrouping.TorusPairedRecord (block i ω)),
+                              0 < ((q i ω) j).toReal) →
+                            ∀ (X : ℕ → Ω → ℝ),
+                              (∀ i < M, Measurable (X i)) →
+                                (∀ (j i : ℕ), j < i → i < M → Measurable (X j)) →
+                                  (∀ i < M,
+                                      ∀ᵐ (ω : Ω) ∂μ,
+                                        MeasureTheory.Measure.map (X i)
+                                            ((ProbabilityTheory.condExpKernel μ (past i)) ω) =
+                                          MeasureTheory.Measure.map
+                                            (fun j =>
+                                              PEPSProofs.GaugeGrouping.torusPairedWeight x (block i ω) (G i ω) j /
+                                                ((q i ω) j).toReal)
+                                            (q i ω).toMeasure) →
+                                    ENNReal.ofReal ((s⁻¹ ^ 2 - 1) / ↑M) ≤
+                                      ∫⁻ (ω : Ω),
+                                        ENNReal.ofReal
+                                          ((((∑ i ∈ Finset.range M, X i ω) / ↑M -
+                                                PEPSProofs.GaugeGrouping.torusGaugeNormSq x) /
+                                              PEPSProofs.GaugeGrouping.torusGaugeNormSq x) ^
+                                            2) ∂μ
+EndStatement
+Edge	PEPSProofs.GaugeGrouping.torusAdaptiveSampling_relativeMSE	PEPSProofs.GaugeGrouping.torusGaugeNormSq	constant
+Edge	PEPSProofs.GaugeGrouping.torusAdaptiveSampling_relativeMSE	PEPSProofs.GaugeGrouping.TorusPairedRecord	constant
+Edge	PEPSProofs.GaugeGrouping.torusAdaptiveSampling_relativeMSE	PEPSProofs.GaugeGrouping.TorusGauge	constant
+Edge	PEPSProofs.GaugeGrouping.torusAdaptiveSampling_relativeMSE	PEPSProofs.GaugeGrouping.TorusGaugeSample	constant
+Edge	PEPSProofs.GaugeGrouping.torusAdaptiveSampling_relativeMSE	PEPSProofs.GaugeGrouping.torusRealGroupedSign	constant
+Edge	PEPSProofs.GaugeGrouping.torusAdaptiveSampling_relativeMSE	PEPSProofs.GaugeGrouping.torusRealGroupedSign_eq_paired	theorem
+Edge	PEPSProofs.GaugeGrouping.torusAdaptiveSampling_relativeMSE	PEPSProofs.GaugeGrouping.torusLargeSignEvent	constant
+Edge	PEPSProofs.GaugeGrouping.torusAdaptiveSampling_relativeMSE	_private.PEPSProofs.GaugeGroupingAdaptiveSampling.0.PEPSProofs.GaugeGrouping.pmf_real_mass_sum	theorem
+Edge	PEPSProofs.GaugeGrouping.torusAdaptiveSampling_relativeMSE	PEPSProofs.GaugeGrouping.torusPairedWeight_sum	theorem
+Edge	PEPSProofs.GaugeGrouping.torusAdaptiveSampling_relativeMSE	_private.PEPSProofs.GaugeGroupingAdaptiveSampling.0.PEPSProofs.GaugeGrouping.lintegral_importance_shift_sq	theorem
+Edge	PEPSProofs.GaugeGrouping.torusAdaptiveSampling_relativeMSE	PEPSProofs.GaugeGrouping.importanceVariance_ge_of_sign_bound	theorem
+Edge	PEPSProofs.GaugeGrouping.torusAdaptiveSampling_relativeMSE	PEPSProofs.GaugeGrouping.BlockComponentsBounded	constant
+Edge	PEPSProofs.GaugeGrouping.torusAdaptiveSampling_relativeMSE	PEPSProofs.GaugeGrouping.TorusCrossingRecord	constant
+Edge	PEPSProofs.GaugeGrouping.torusAdaptiveSampling_relativeMSE	PEPSProofs.GaugeGrouping.torusPairedWeight	constant
+Edge	PEPSProofs.GaugeGrouping.torusAdaptiveSampling_relativeMSE	PEPSProofs.GaugeGrouping.importanceVariance	constant
+Edge	PEPSProofs.GaugeGrouping.torusAdaptiveSampling_relativeMSE	PEPSProofs.GaugeGrouping.torusCrossingBonds	constant
+Edge	PEPSProofs.GaugeGrouping.torusAdaptiveSampling_relativeMSE	_private.PEPSProofs.GaugeGroupingAdaptiveSampling.0.PEPSProofs.GaugeGrouping.lintegral_of_adaptive_steps	theorem
+Axioms	PEPSProofs.GaugeGrouping.torusGaugeNormSq_ae_pos	[propext, Classical.choice, Quot.sound]
+Statement PEPSProofs.GaugeGrouping.torusGaugeNormSq_ae_pos
+∀ {L p D : ℕ} [inst : NeZero L] [inst_1 : Fact (1 < L)] [inst_2 : Fact (2 < L)],
+  2 ≤ p →
+    2 ≤ D →
+      ∀ᵐ (x :
+        PEPSProofs.GaugeGrouping.TorusGaugeSample L p
+          D) ∂QICLean.ComplexGaussian.law (TNLean.PEPS.TorusVertex L L × PEPSProofs.GaugeGrouping.TorusEntry p D),
+        0 < PEPSProofs.GaugeGrouping.torusGaugeNormSq x
+EndStatement
+Edge	PEPSProofs.GaugeGrouping.torusGaugeNormSq_ae_pos	PEPSProofs.GaugeGrouping.torusGaugeNormSq	constant
+Edge	PEPSProofs.GaugeGrouping.torusGaugeNormSq_ae_pos	_private.PEPSProofs.GaugeGroupingNormPositivity.0.PEPSProofs.GaugeGrouping.gaugeSampleToNative_measurePreserving	theorem
+Edge	PEPSProofs.GaugeGrouping.torusGaugeNormSq_ae_pos	PEPSProofs.graphSquaredNorm_eq_partialContraction	theorem
+Edge	PEPSProofs.GaugeGrouping.torusGaugeNormSq_ae_pos	PEPSProofs.GaugeGrouping.TorusGaugeSample	constant
+Edge	PEPSProofs.GaugeGrouping.torusGaugeNormSq_ae_pos	PEPSProofs.graphSquaredNorm	constant
+Edge	PEPSProofs.GaugeGrouping.torusGaugeNormSq_ae_pos	PEPSProofs.GaugeGrouping.torusGaugeNormSq_ae_pos._proof_1_2	theorem
+Edge	PEPSProofs.GaugeGrouping.torusGaugeNormSq_ae_pos	PEPSProofs.gaussianGraphSiteSample	constant
+Edge	PEPSProofs.GaugeGrouping.torusGaugeNormSq_ae_pos	PEPSProofs.TorusLegs	constant
+Edge	PEPSProofs.GaugeGrouping.torusGaugeNormSq_ae_pos	PEPSProofs.gaussianGraphLaw	constant
+Edge	PEPSProofs.GaugeGrouping.torusGaugeNormSq_ae_pos	PEPSProofs.GaugeGrouping.torusGaugeNormSq_ae_pos._proof_1_1	theorem
+Edge	PEPSProofs.GaugeGrouping.torusGaugeNormSq_ae_pos	PEPSProofs.gaussianGraph_partialContraction_ae_pos	theorem
+Edge	PEPSProofs.GaugeGrouping.torusGaugeNormSq_ae_pos	PEPSProofs.nativeSamplesToGraph_measurePreserving	theorem
+Edge	PEPSProofs.GaugeGrouping.torusGaugeNormSq_ae_pos	PEPSProofs.nativeTorusLaw	constant
+Edge	PEPSProofs.GaugeGrouping.torusGaugeNormSq_ae_pos	PEPSProofs.partialContraction	constant
+Edge	PEPSProofs.GaugeGrouping.torusGaugeNormSq_ae_pos	PEPSProofs.SiteIndex	constant
+Edge	PEPSProofs.GaugeGrouping.torusGaugeNormSq_ae_pos	PEPSProofs.nativeSamplesToGraph	constant
+Edge	PEPSProofs.GaugeGrouping.torusGaugeNormSq_ae_pos	_private.PEPSProofs.GaugeGroupingNormPositivity.0.PEPSProofs.GaugeGrouping.gaugeSampleToNative	constant
+Edge	PEPSProofs.GaugeGrouping.torusGaugeNormSq_ae_pos	PEPSProofs.gaussianGraphSamples	constant
+Edge	PEPSProofs.GaugeGrouping.torusGaugeNormSq_ae_pos	PEPSProofs.GaugeGrouping.TorusEntry	constant
+Edge	PEPSProofs.GaugeGrouping.torusGaugeNormSq_ae_pos	PEPSProofs.GaugeGrouping.torusGaugeNormSq_ae_pos._proof_1_3	theorem
+Edge	PEPSProofs.GaugeGrouping.torusGaugeNormSq_ae_pos	PEPSProofs.gaussianGraphRows	constant
+Edge	PEPSProofs.GaugeGrouping.torusGaugeNormSq_ae_pos	_private.PEPSProofs.GaugeGroupingNormPositivity.0.PEPSProofs.GaugeGrouping.torusGaugeNormSq_eq_graphSquaredNorm	theorem
+Edge	PEPSProofs.GaugeGrouping.torusGaugeNormSq_ae_pos	PEPSProofs.nativeTorusSamples	constant
+Axioms	PEPSProofs.GaugeGrouping.nativeGaugeTensor_stateCoeff	[propext, Classical.choice, Quot.sound]
+Statement PEPSProofs.GaugeGrouping.nativeGaugeTensor_stateCoeff
+∀ {V : Type u_1} [inst : Fintype V] [inst_1 : LinearOrder V] {Γ : SimpleGraph V} [inst_2 : DecidableRel Γ.Adj] {D p : ℕ}
+  (G : ManyBody.Edge Γ → (Matrix (Fin D) (Fin D) ℂ)ˣ) (A : (v : V) → (TNLean.PEPS.IncidentEdge Γ v → Fin D) → Fin p → ℂ)
+  (σ : V → Fin p),
+  TNLean.PEPS.stateCoeff (PEPSProofs.GaugeGrouping.nativeGaugeTensor G A) σ = TNLean.PEPS.graphBondNetwork A σ
+EndStatement
+Edge	PEPSProofs.GaugeGrouping.nativeGaugeTensor_stateCoeff	_private.PEPSProofs.GaugeGroupingGaugeAction.0.PEPSProofs.GaugeGrouping.nativeSiteTensor	constant
+Edge	PEPSProofs.GaugeGrouping.nativeGaugeTensor_stateCoeff	PEPSProofs.GaugeGrouping.nativeGaugeTensor	constant
+Axioms	PEPSProofs.GaugeGrouping.nativeGaugeAmplitude_eq_literal	[propext, Classical.choice, Quot.sound]
+Statement PEPSProofs.GaugeGrouping.nativeGaugeAmplitude_eq_literal
+∀ {V : Type u_1} [inst : Fintype V] [inst_1 : LinearOrder V] {Γ : SimpleGraph V} [inst_2 : DecidableRel Γ.Adj] {D p : ℕ}
+  (G : ManyBody.Edge Γ → (Matrix (Fin D) (Fin D) ℂ)ˣ) (S : Finset (ManyBody.Edge Γ))
+  (A : (v : V) → (TNLean.PEPS.IncidentEdge Γ v → Fin D) → Fin p → ℂ) (j : ↥S → Fin D) (σ : V → Fin p),
+  PEPSProofs.GaugeGrouping.nativeGaugeAmplitude G S A j σ =
+    TNLean.PEPS.graphInsertedBondNetwork (PEPSProofs.GaugeGrouping.selectedGaugeProjectors (fun x => 1) S j)
+      (PEPSProofs.GaugeGrouping.nativeGaugeTensor G A).component σ
+EndStatement
+Edge	PEPSProofs.GaugeGrouping.nativeGaugeAmplitude_eq_literal	PEPSProofs.GaugeGrouping.selectedGaugeProjectors	constant
+Edge	PEPSProofs.GaugeGrouping.nativeGaugeAmplitude_eq_literal	PEPSProofs.GaugeGrouping.graphInsertedBondNetwork_nativeGaugeTensor	theorem
+Edge	PEPSProofs.GaugeGrouping.nativeGaugeAmplitude_eq_literal	PEPSProofs.GaugeGrouping.gaugeCoordinateProjection	constant
+Edge	PEPSProofs.GaugeGrouping.nativeGaugeAmplitude_eq_literal	PEPSProofs.GaugeGrouping.nativeGaugeTensor	constant
+Edge	PEPSProofs.GaugeGrouping.nativeGaugeAmplitude_eq_literal	PEPSProofs.GaugeGrouping.nativeGaugeAmplitude	constant
+Axioms	PEPSProofs.GaugeGrouping.torusRealGroupedSign_eq_paired	[propext, Classical.choice, Quot.sound]
+Statement PEPSProofs.GaugeGrouping.torusRealGroupedSign_eq_paired
+∀ {L p D : ℕ} [inst : NeZero L] [inst_1 : Fact (1 < L)] [inst_2 : Fact (2 < L)] {Labels : Type u_2}
+  (x : PEPSProofs.GaugeGrouping.TorusGaugeSample L p D) (block : TNLean.PEPS.TorusVertex L L → Labels)
+  (G : PEPSProofs.GaugeGrouping.TorusGauge L D),
+  PEPSProofs.GaugeGrouping.torusRealGroupedSign x block G =
+    (∑ a, PEPSProofs.GaugeGrouping.torusPairedWeight x block G a) /
+      ∑ a, |PEPSProofs.GaugeGrouping.torusPairedWeight x block G a|
+EndStatement
+Edge	PEPSProofs.GaugeGrouping.torusRealGroupedSign_eq_paired	PEPSProofs.GaugeGrouping.torusGaugeNormSq	constant
+Edge	PEPSProofs.GaugeGrouping.torusRealGroupedSign_eq_paired	PEPSProofs.GaugeGrouping.TorusPairedRecord	constant
+Edge	PEPSProofs.GaugeGrouping.torusRealGroupedSign_eq_paired	PEPSProofs.GaugeGrouping.TorusGauge	constant
+Edge	PEPSProofs.GaugeGrouping.torusRealGroupedSign_eq_paired	PEPSProofs.GaugeGrouping.TorusGaugeSample	constant
+Edge	PEPSProofs.GaugeGrouping.torusRealGroupedSign_eq_paired	PEPSProofs.GaugeGrouping.torusPairedWeight_absSum	theorem
+Edge	PEPSProofs.GaugeGrouping.torusRealGroupedSign_eq_paired	PEPSProofs.GaugeGrouping.torusRealGroupedSign	constant
+Edge	PEPSProofs.GaugeGrouping.torusRealGroupedSign_eq_paired	PEPSProofs.GaugeGrouping.nativeGaugeRealWeight_sum	theorem
+Edge	PEPSProofs.GaugeGrouping.torusRealGroupedSign_eq_paired	PEPSProofs.GaugeGrouping.torusPairedWeight_sum	theorem
+Edge	PEPSProofs.GaugeGrouping.torusRealGroupedSign_eq_paired	PEPSProofs.GaugeGrouping.groupedWeight	constant
+Edge	PEPSProofs.GaugeGrouping.torusRealGroupedSign_eq_paired	PEPSProofs.GaugeGrouping.TorusCrossingRecord	constant
+Edge	PEPSProofs.GaugeGrouping.torusRealGroupedSign_eq_paired	PEPSProofs.GaugeGrouping.torusGaugeTensor	constant
+Edge	PEPSProofs.GaugeGrouping.torusRealGroupedSign_eq_paired	PEPSProofs.GaugeGrouping.torusPairedWeight	constant
+Edge	PEPSProofs.GaugeGrouping.torusRealGroupedSign_eq_paired	PEPSProofs.GaugeGrouping.torusCrossingBonds	constant
+Edge	PEPSProofs.GaugeGrouping.torusRealGroupedSign_eq_paired	_private.PEPSProofs.GaugeGroupingPairedWeights.0.PEPSProofs.GaugeGrouping.realOrderedWeight	constant
+Edge	PEPSProofs.GaugeGrouping.torusRealGroupedSign_eq_paired	PEPSProofs.GaugeGrouping.nativeGaugeAmplitude	constant
+Axioms	PEPSProofs.GaugeGrouping.torusRealGroupedSign_pos	[propext, Classical.choice, Quot.sound]
+Statement PEPSProofs.GaugeGrouping.torusRealGroupedSign_pos
+∀ {L p D : ℕ} [inst : NeZero L] [inst_1 : Fact (1 < L)] [inst_2 : Fact (2 < L)] {Labels : Type u_1}
+  (x : PEPSProofs.GaugeGrouping.TorusGaugeSample L p D),
+  0 < PEPSProofs.GaugeGrouping.torusGaugeNormSq x →
+    ∀ (block : TNLean.PEPS.TorusVertex L L → Labels) (G : PEPSProofs.GaugeGrouping.TorusGauge L D),
+      0 < PEPSProofs.GaugeGrouping.torusRealGroupedSign x block G
+EndStatement
+Edge	PEPSProofs.GaugeGrouping.torusRealGroupedSign_pos	PEPSProofs.GaugeGrouping.torusGaugeNormSq	constant
+Edge	PEPSProofs.GaugeGrouping.torusRealGroupedSign_pos	PEPSProofs.GaugeGrouping.TorusPairedRecord	constant
+Edge	PEPSProofs.GaugeGrouping.torusRealGroupedSign_pos	PEPSProofs.GaugeGrouping.TorusGauge	constant
+Edge	PEPSProofs.GaugeGrouping.torusRealGroupedSign_pos	PEPSProofs.GaugeGrouping.TorusGaugeSample	constant
+Edge	PEPSProofs.GaugeGrouping.torusRealGroupedSign_pos	PEPSProofs.GaugeGrouping.torusRealGroupedSign	constant
+Edge	PEPSProofs.GaugeGrouping.torusRealGroupedSign_pos	PEPSProofs.GaugeGrouping.torusRealGroupedSign_eq_paired	theorem
+Edge	PEPSProofs.GaugeGrouping.torusRealGroupedSign_pos	PEPSProofs.GaugeGrouping.torusPairedWeight_sum	theorem
+Edge	PEPSProofs.GaugeGrouping.torusRealGroupedSign_pos	PEPSProofs.GaugeGrouping.TorusCrossingRecord	constant
+Edge	PEPSProofs.GaugeGrouping.torusRealGroupedSign_pos	PEPSProofs.GaugeGrouping.torusPairedWeight	constant
+Edge	PEPSProofs.GaugeGrouping.torusRealGroupedSign_pos	PEPSProofs.GaugeGrouping.torusCrossingBonds	constant
+Axioms	PEPSProofs.GaugeGrouping.torusPairedEstimate_mean_variance	[propext, Classical.choice, Quot.sound]
+Statement PEPSProofs.GaugeGrouping.torusPairedEstimate_mean_variance
+∀ {L p D : ℕ} [inst : NeZero L] [inst_1 : Fact (1 < L)] [inst_2 : Fact (2 < L)] {Labels : Type u_1} {M : ℕ},
+  0 < M →
+    ∀ (x : PEPSProofs.GaugeGrouping.TorusGaugeSample L p D) (block : TNLean.PEPS.TorusVertex L L → Labels)
+      (G : PEPSProofs.GaugeGrouping.TorusGauge L D) (q : PMF (PEPSProofs.GaugeGrouping.TorusPairedRecord block)),
+      (∀ (j : PEPSProofs.GaugeGrouping.TorusPairedRecord block),
+          PEPSProofs.GaugeGrouping.torusPairedWeight x block G j ≠ 0 → 0 < (q j).toReal) →
+        have μ := MeasureTheory.Measure.pi fun x => q.toMeasure;
+        have X := PEPSProofs.GaugeGrouping.torusPairedEstimate M x block G q;
+        ∫ (ω : Fin M → PEPSProofs.GaugeGrouping.TorusPairedRecord block), X ω ∂μ =
+            PEPSProofs.GaugeGrouping.torusGaugeNormSq x ∧
+          ProbabilityTheory.variance X μ / PEPSProofs.GaugeGrouping.torusGaugeNormSq x ^ 2 =
+            PEPSProofs.GaugeGrouping.torusPairedRelativeMSE M x block G q
+EndStatement
+Edge	PEPSProofs.GaugeGrouping.torusPairedEstimate_mean_variance	PEPSProofs.GaugeGrouping.torusGaugeNormSq	constant
+Edge	PEPSProofs.GaugeGrouping.torusPairedEstimate_mean_variance	PEPSProofs.GaugeGrouping.torusPairedEstimate	constant
+Edge	PEPSProofs.GaugeGrouping.torusPairedEstimate_mean_variance	PEPSProofs.GaugeGrouping.TorusPairedRecord	constant
+Edge	PEPSProofs.GaugeGrouping.torusPairedEstimate_mean_variance	PEPSProofs.GaugeGrouping.TorusGauge	constant
+Edge	PEPSProofs.GaugeGrouping.torusPairedEstimate_mean_variance	PEPSProofs.GaugeGrouping.TorusGaugeSample	constant
+Edge	PEPSProofs.GaugeGrouping.torusPairedEstimate_mean_variance	PEPSProofs.GaugeGrouping.torusPairedWeight_sum	theorem
+Edge	PEPSProofs.GaugeGrouping.torusPairedEstimate_mean_variance	PEPSProofs.GaugeGrouping.torusPairedEstimate_mean_variance._simp_1_3	theorem
+Edge	PEPSProofs.GaugeGrouping.torusPairedEstimate_mean_variance	PEPSProofs.importance_sample_mean	theorem
+Edge	PEPSProofs.GaugeGrouping.torusPairedEstimate_mean_variance	PEPSProofs.GaugeGrouping.TorusCrossingRecord	constant
+Edge	PEPSProofs.GaugeGrouping.torusPairedEstimate_mean_variance	PEPSProofs.GaugeGrouping.torusPairedRelativeMSE	constant
+Edge	PEPSProofs.GaugeGrouping.torusPairedEstimate_mean_variance	PEPSProofs.GaugeGrouping.torusPairedWeight	constant
+Edge	PEPSProofs.GaugeGrouping.torusPairedEstimate_mean_variance	PEPSProofs.GaugeGrouping.torusCrossingBonds	constant
+Edge	PEPSProofs.GaugeGrouping.torusPairedEstimate_mean_variance	PEPSProofs.importanceSample	constant
+Edge	PEPSProofs.GaugeGrouping.torusPairedEstimate_mean_variance	PEPSProofs.GaugeGrouping.torusPairedEstimate_mean_variance._simp_1_1	theorem
+Edge	PEPSProofs.GaugeGrouping.torusPairedEstimate_mean_variance	PEPSProofs.GaugeGrouping.torusPairedEstimate_mean_variance._simp_1_2	theorem
+Axioms	PEPSProofs.GaugeGrouping.torusPaired_relative_variance	[propext, Classical.choice, Quot.sound]
+Statement PEPSProofs.GaugeGrouping.torusPaired_relative_variance
+∀ {L p D : ℕ} [inst : NeZero L] [inst_1 : Fact (1 < L)] [inst_2 : Fact (2 < L)] {Labels : Type u_1} {M : ℕ},
+  0 < M →
+    ∀ (x : PEPSProofs.GaugeGrouping.TorusGaugeSample L p D),
+      0 < PEPSProofs.GaugeGrouping.torusGaugeNormSq x →
+        ∀ (block : TNLean.PEPS.TorusVertex L L → Labels) (G : PEPSProofs.GaugeGrouping.TorusGauge L D)
+          (q : PMF (PEPSProofs.GaugeGrouping.TorusPairedRecord block)),
+          (∀ (j : PEPSProofs.GaugeGrouping.TorusPairedRecord block),
+              PEPSProofs.GaugeGrouping.torusPairedWeight x block G j ≠ 0 → 0 < (q j).toReal) →
+            have s := PEPSProofs.GaugeGrouping.torusRealGroupedSign x block G;
+            have w := PEPSProofs.GaugeGrouping.torusPairedWeight x block G;
+            (s⁻¹ ^ 2 - 1) / ↑M ≤ PEPSProofs.GaugeGrouping.torusPairedRelativeMSE M x block G q ∧
+              ((∀ (j : PEPSProofs.GaugeGrouping.TorusPairedRecord block), (q j).toReal = |w j| / ∑ k, |w k|) →
+                PEPSProofs.GaugeGrouping.torusPairedRelativeMSE M x block G q = (s⁻¹ ^ 2 - 1) / ↑M)
+EndStatement
+Edge	PEPSProofs.GaugeGrouping.torusPaired_relative_variance	PEPSProofs.GaugeGrouping.torusGaugeNormSq	constant
+Edge	PEPSProofs.GaugeGrouping.torusPaired_relative_variance	PEPSProofs.GaugeGrouping.torusPairedEstimate	constant
+Edge	PEPSProofs.GaugeGrouping.torusPaired_relative_variance	PEPSProofs.GaugeGrouping.TorusPairedRecord	constant
+Edge	PEPSProofs.GaugeGrouping.torusPaired_relative_variance	PEPSProofs.GaugeGrouping.TorusGauge	constant
+Edge	PEPSProofs.GaugeGrouping.torusPaired_relative_variance	PEPSProofs.GaugeGrouping.TorusGaugeSample	constant
+Edge	PEPSProofs.GaugeGrouping.torusPaired_relative_variance	PEPSProofs.GaugeGrouping.torusPaired_relative_variance._simp_1_1	theorem
+Edge	PEPSProofs.GaugeGrouping.torusPaired_relative_variance	PEPSProofs.absoluteSum	constant
+Edge	PEPSProofs.GaugeGrouping.torusPaired_relative_variance	PEPSProofs.GaugeGrouping.torusRealGroupedSign	constant
+Edge	PEPSProofs.GaugeGrouping.torusPaired_relative_variance	PEPSProofs.GaugeGrouping.torusRealGroupedSign_eq_paired	theorem
+Edge	PEPSProofs.GaugeGrouping.torusPaired_relative_variance	PEPSProofs.GaugeGrouping.torusPairedWeight_sum	theorem
+Edge	PEPSProofs.GaugeGrouping.torusPaired_relative_variance	PEPSProofs.GaugeGrouping.torusPaired_relative_variance._simp_1_2	theorem
+Edge	PEPSProofs.GaugeGrouping.torusPaired_relative_variance	PEPSProofs.GaugeGrouping.torusPaired_relative_variance._simp_1_3	theorem
+Edge	PEPSProofs.GaugeGrouping.torusPaired_relative_variance	PEPSProofs.GaugeGrouping.TorusCrossingRecord	constant
+Edge	PEPSProofs.GaugeGrouping.torusPaired_relative_variance	PEPSProofs.GaugeGrouping.torusPairedRelativeMSE	constant
+Edge	PEPSProofs.GaugeGrouping.torusPaired_relative_variance	PEPSProofs.GaugeGrouping.torusPairedWeight	constant
+Edge	PEPSProofs.GaugeGrouping.torusPaired_relative_variance	PEPSProofs.GaugeGrouping.torusCrossingBonds	constant
+Edge	PEPSProofs.GaugeGrouping.torusPaired_relative_variance	PEPSProofs.importanceSample	constant
+Edge	PEPSProofs.GaugeGrouping.torusPaired_relative_variance	PEPSProofs.importance_pmf_relative_variance	theorem
+Axioms	PEPSProofs.GaugeGrouping.torusPairedIdeal_exists	[propext, Classical.choice, Quot.sound]
+Statement PEPSProofs.GaugeGrouping.torusPairedIdeal_exists
+∀ {L p D : ℕ} [inst : NeZero L] [inst_1 : Fact (1 < L)] [inst_2 : Fact (2 < L)] {Labels : Type u_1}
+  (x : PEPSProofs.GaugeGrouping.TorusGaugeSample L p D),
+  0 < PEPSProofs.GaugeGrouping.torusGaugeNormSq x →
+    ∀ (block : TNLean.PEPS.TorusVertex L L → Labels) (G : PEPSProofs.GaugeGrouping.TorusGauge L D),
+      have w := PEPSProofs.GaugeGrouping.torusPairedWeight x block G;
+      ∃ q,
+        (∀ (j : PEPSProofs.GaugeGrouping.TorusPairedRecord block), (q j).toReal = |w j| / ∑ k, |w k|) ∧
+          (∀ (j : PEPSProofs.GaugeGrouping.TorusPairedRecord block), w j ≠ 0 → 0 < (q j).toReal) ∧
+            ∀ (M : ℕ),
+              0 < M →
+                PEPSProofs.GaugeGrouping.torusPairedRelativeMSE M x block G q =
+                    ((PEPSProofs.GaugeGrouping.torusRealGroupedSign x block G)⁻¹ ^ 2 - 1) / ↑M ∧
+                  ∀ (r : PMF (PEPSProofs.GaugeGrouping.TorusPairedRecord block)),
+                    (∀ (j : PEPSProofs.GaugeGrouping.TorusPairedRecord block), w j ≠ 0 → 0 < (r j).toReal) →
+                      ProbabilityTheory.variance (PEPSProofs.GaugeGrouping.torusPairedEstimate M x block G q)
+                          (MeasureTheory.Measure.pi fun x => q.toMeasure) ≤
+                        ProbabilityTheory.variance (PEPSProofs.GaugeGrouping.torusPairedEstimate M x block G r)
+                          (MeasureTheory.Measure.pi fun x => r.toMeasure)
+EndStatement
+Edge	PEPSProofs.GaugeGrouping.torusPairedIdeal_exists	PEPSProofs.GaugeGrouping.torusGaugeNormSq	constant
+Edge	PEPSProofs.GaugeGrouping.torusPairedIdeal_exists	PEPSProofs.GaugeGrouping.torusPairedEstimate	constant
+Edge	PEPSProofs.GaugeGrouping.torusPairedIdeal_exists	PEPSProofs.GaugeGrouping.TorusPairedRecord	constant
+Edge	PEPSProofs.GaugeGrouping.torusPairedIdeal_exists	PEPSProofs.GaugeGrouping.TorusGauge	constant
+Edge	PEPSProofs.GaugeGrouping.torusPairedIdeal_exists	PEPSProofs.GaugeGrouping.TorusGaugeSample	constant
+Edge	PEPSProofs.GaugeGrouping.torusPairedIdeal_exists	PEPSProofs.absoluteSum	constant
+Edge	PEPSProofs.GaugeGrouping.torusPairedIdeal_exists	PEPSProofs.GaugeGrouping.torusRealGroupedSign	constant
+Edge	PEPSProofs.GaugeGrouping.torusPairedIdeal_exists	PEPSProofs.GaugeGrouping.torusPairedWeight_sum	theorem
+Edge	PEPSProofs.GaugeGrouping.torusPairedIdeal_exists	PEPSProofs.GaugeGrouping.torusPairedEstimate_mean_variance	theorem
+Edge	PEPSProofs.GaugeGrouping.torusPairedIdeal_exists	PEPSProofs.GaugeGrouping.torusPaired_relative_variance	theorem
+Edge	PEPSProofs.GaugeGrouping.torusPairedIdeal_exists	PEPSProofs.importance_ideal_pmf_exists	theorem
+Edge	PEPSProofs.GaugeGrouping.torusPairedIdeal_exists	PEPSProofs.GaugeGrouping.TorusCrossingRecord	constant
+Edge	PEPSProofs.GaugeGrouping.torusPairedIdeal_exists	PEPSProofs.GaugeGrouping.torusPairedRelativeMSE	constant
+Edge	PEPSProofs.GaugeGrouping.torusPairedIdeal_exists	PEPSProofs.GaugeGrouping.torusPairedWeight	constant
+Edge	PEPSProofs.GaugeGrouping.torusPairedIdeal_exists	PEPSProofs.GaugeGrouping.torusCrossingBonds	constant
+Axioms	PEPSProofs.GaugeGrouping.measurableSet_torusGaugeSamplingEvent	[propext, Classical.choice, Quot.sound]
+Statement PEPSProofs.GaugeGrouping.measurableSet_torusGaugeSamplingEvent
+∀ {L p D : ℕ} [inst : NeZero L] [inst_1 : Fact (1 < L)] [inst_2 : Fact (2 < L)] (Labels : Type u_2) (B : ℕ) (b : ℝ),
+  MeasurableSet (PEPSProofs.GaugeGrouping.torusGaugeSamplingEvent Labels B b)
+EndStatement
+Edge	PEPSProofs.GaugeGrouping.measurableSet_torusGaugeSamplingEvent	PEPSProofs.GaugeGrouping.torusGaugeNormSq	constant
+Edge	PEPSProofs.GaugeGrouping.measurableSet_torusGaugeSamplingEvent	PEPSProofs.GaugeGrouping.torusGaugeSamplingEvent	constant
+Edge	PEPSProofs.GaugeGrouping.measurableSet_torusGaugeSamplingEvent	PEPSProofs.GaugeGrouping.TorusGaugeSample	constant
+Edge	PEPSProofs.GaugeGrouping.measurableSet_torusGaugeSamplingEvent	PEPSProofs.GaugeGrouping.torusLargeSignEvent	constant
+Edge	PEPSProofs.GaugeGrouping.measurableSet_torusGaugeSamplingEvent	PEPSProofs.TorusLegs	constant
+Edge	PEPSProofs.GaugeGrouping.measurableSet_torusGaugeSamplingEvent	PEPSProofs.GaugeGrouping.isOpen_torusLargeSignEvent	theorem
+Edge	PEPSProofs.GaugeGrouping.measurableSet_torusGaugeSamplingEvent	PEPSProofs.SiteIndex	constant
+Edge	PEPSProofs.GaugeGrouping.measurableSet_torusGaugeSamplingEvent	PEPSProofs.GaugeGrouping.TorusEntry	constant
+Edge	PEPSProofs.GaugeGrouping.measurableSet_torusGaugeSamplingEvent	PEPSProofs.GaugeGrouping.torusGaugeTensor	constant
+Edge	PEPSProofs.GaugeGrouping.measurableSet_torusGaugeSamplingEvent	PEPSProofs.nativeTorusSiteIndexEquiv	constant
+Axioms	PEPSProofs.GaugeGrouping.torusGaugeSamplingEvent_measure	[propext, Classical.choice, Quot.sound]
+Statement PEPSProofs.GaugeGrouping.torusGaugeSamplingEvent_measure
+∀ {L p D : ℕ} [inst : NeZero L] [inst_1 : Fact (1 < L)] [inst_2 : Fact (2 < L)] (Labels : Type u_2) (B : ℕ) (b : ℝ),
+  2 ≤ p →
+    2 ≤ D →
+      (QICLean.ComplexGaussian.law (TNLean.PEPS.TorusVertex L L × PEPSProofs.GaugeGrouping.TorusEntry p D)).real
+          (PEPSProofs.GaugeGrouping.torusGaugeSamplingEvent Labels B b) =
+        1 -
+          (QICLean.ComplexGaussian.law (TNLean.PEPS.TorusVertex L L × PEPSProofs.GaugeGrouping.TorusEntry p D)).real
+            (PEPSProofs.GaugeGrouping.torusLargeSignEvent Labels B (Real.exp (-b)))
+EndStatement
+Edge	PEPSProofs.GaugeGrouping.torusGaugeSamplingEvent_measure	PEPSProofs.GaugeGrouping.torusGaugeNormSq	constant
+Edge	PEPSProofs.GaugeGrouping.torusGaugeSamplingEvent_measure	PEPSProofs.GaugeGrouping.torusGaugeSamplingEvent	constant
+Edge	PEPSProofs.GaugeGrouping.torusGaugeSamplingEvent_measure	PEPSProofs.GaugeGrouping.TorusGaugeSample	constant
+Edge	PEPSProofs.GaugeGrouping.torusGaugeSamplingEvent_measure	PEPSProofs.GaugeGrouping.torusLargeSignEvent	constant
+Edge	PEPSProofs.GaugeGrouping.torusGaugeSamplingEvent_measure	PEPSProofs.GaugeGrouping.isOpen_torusLargeSignEvent	theorem
+Edge	PEPSProofs.GaugeGrouping.torusGaugeSamplingEvent_measure	PEPSProofs.GaugeGrouping.TorusEntry	constant
+Edge	PEPSProofs.GaugeGrouping.torusGaugeSamplingEvent_measure	PEPSProofs.GaugeGrouping.torusGaugeNormSq_ae_pos	theorem
+Axioms	PEPSProofs.GaugeGrouping.torusAdaptiveSampling_relativeMSE_exp	[propext, Classical.choice, Quot.sound]
+Statement PEPSProofs.GaugeGrouping.torusAdaptiveSampling_relativeMSE_exp
+∀ {L p D B : ℕ} [inst : NeZero L] [inst_1 : Fact (1 < L)] [inst_2 : Fact (2 < L)] {Labels : Type u_1} {Ω : Type u_2}
+  [mΩ : MeasurableSpace Ω] [inst_3 : StandardBorelSpace Ω] {μ : MeasureTheory.Measure Ω}
+  [inst_4 : MeasureTheory.IsProbabilityMeasure μ] (M : ℕ),
+  0 < M →
+    ∀ (x : PEPSProofs.GaugeGrouping.TorusGaugeSample L p D) {b : ℝ},
+      0 ≤ b →
+        x ∈ PEPSProofs.GaugeGrouping.torusGaugeSamplingEvent Labels B b →
+          ∀ (past : ℕ → MeasurableSpace Ω),
+            (∀ i < M, past i ≤ mΩ) →
+              ∀ (block : ℕ → Ω → TNLean.PEPS.TorusVertex L L → Labels)
+                (G : ℕ → Ω → PEPSProofs.GaugeGrouping.TorusGauge L D),
+                (∀ i < M,
+                    ∀ (ω : Ω),
+                      PEPSProofs.GaugeGrouping.BlockComponentsBounded (TNLean.PEPS.torusGraph L L) (block i ω) B) →
+                  ∀ (q : (i : ℕ) → (ω : Ω) → PMF (PEPSProofs.GaugeGrouping.TorusPairedRecord (block i ω))),
+                    (∀ (i : ℕ) (ω : Ω) (j : PEPSProofs.GaugeGrouping.TorusPairedRecord (block i ω)),
+                        0 < ((q i ω) j).toReal) →
+                      ∀ (X : ℕ → Ω → ℝ),
+                        (∀ i < M, Measurable (X i)) →
+                          (∀ (j i : ℕ), j < i → i < M → Measurable (X j)) →
+                            (∀ i < M,
+                                ∀ᵐ (ω : Ω) ∂μ,
+                                  MeasureTheory.Measure.map (X i) ((ProbabilityTheory.condExpKernel μ (past i)) ω) =
+                                    MeasureTheory.Measure.map
+                                      (fun j =>
+                                        PEPSProofs.GaugeGrouping.torusPairedWeight x (block i ω) (G i ω) j /
+                                          ((q i ω) j).toReal)
+                                      (q i ω).toMeasure) →
+                              ENNReal.ofReal ((Real.exp (2 * b) - 1) / ↑M) ≤
+                                ∫⁻ (ω : Ω),
+                                  ENNReal.ofReal
+                                    ((((∑ i ∈ Finset.range M, X i ω) / ↑M -
+                                          PEPSProofs.GaugeGrouping.torusGaugeNormSq x) /
+                                        PEPSProofs.GaugeGrouping.torusGaugeNormSq x) ^
+                                      2) ∂μ
+EndStatement
+Edge	PEPSProofs.GaugeGrouping.torusAdaptiveSampling_relativeMSE_exp	PEPSProofs.GaugeGrouping.torusGaugeNormSq	constant
+Edge	PEPSProofs.GaugeGrouping.torusAdaptiveSampling_relativeMSE_exp	PEPSProofs.GaugeGrouping.torusAdaptiveSampling_relativeMSE	theorem
+Edge	PEPSProofs.GaugeGrouping.torusAdaptiveSampling_relativeMSE_exp	PEPSProofs.GaugeGrouping.TorusPairedRecord	constant
+Edge	PEPSProofs.GaugeGrouping.torusAdaptiveSampling_relativeMSE_exp	PEPSProofs.GaugeGrouping.TorusGauge	constant
+Edge	PEPSProofs.GaugeGrouping.torusAdaptiveSampling_relativeMSE_exp	PEPSProofs.GaugeGrouping.torusGaugeSamplingEvent	constant
+Edge	PEPSProofs.GaugeGrouping.torusAdaptiveSampling_relativeMSE_exp	PEPSProofs.GaugeGrouping.TorusGaugeSample	constant
+Edge	PEPSProofs.GaugeGrouping.torusAdaptiveSampling_relativeMSE_exp	PEPSProofs.GaugeGrouping.torusLargeSignEvent	constant
+Edge	PEPSProofs.GaugeGrouping.torusAdaptiveSampling_relativeMSE_exp	PEPSProofs.GaugeGrouping.BlockComponentsBounded	constant
+Edge	PEPSProofs.GaugeGrouping.torusAdaptiveSampling_relativeMSE_exp	PEPSProofs.GaugeGrouping.torusPairedWeight	constant
+Axioms	PEPSProofs.GaugeGrouping.torusGaugeGrouping_fixed_sampling	[propext, Classical.choice, Quot.sound]
+Statement PEPSProofs.GaugeGrouping.torusGaugeGrouping_fixed_sampling
+∀ (p D B : ℕ),
+  2 ≤ p →
+    2 ≤ D →
+      1 ≤ B →
+        ∃ c > 0,
+          ∃ c' > 0,
+            ∃ L₀,
+              ∀ (L : ℕ),
+                L₀ ≤ L →
+                  ∀ [inst : NeZero L] [inst_1 : Fact (1 < L)] [inst_2 : Fact (2 < L)] (Labels : Type u_2),
+                    have b := c * ↑L ^ 2;
+                    have good := PEPSProofs.GaugeGrouping.torusGaugeSamplingEvent Labels B b;
+                    Real.log 2 ≤ b ∧
+                      MeasurableSet good ∧
+                        1 - Real.exp (-c' * ↑L ^ 2) ≤
+                            (QICLean.ComplexGaussian.law
+                                  (TNLean.PEPS.TorusVertex L L × PEPSProofs.GaugeGrouping.TorusEntry p D)).real
+                              good ∧
+                          ∀ x ∈ good,
+                            ∀ (block : TNLean.PEPS.TorusVertex L L → Labels)
+                              (G : PEPSProofs.GaugeGrouping.TorusGauge L D),
+                              PEPSProofs.GaugeGrouping.BlockComponentsBounded (TNLean.PEPS.torusGraph L L) block B →
+                                have s := PEPSProofs.GaugeGrouping.torusRealGroupedSign x block G;
+                                have w := PEPSProofs.GaugeGrouping.torusPairedWeight x block G;
+                                0 < s ∧
+                                  s ≤ Real.exp (-b) ∧
+                                    ∃ q,
+                                      (∀ (j : PEPSProofs.GaugeGrouping.TorusPairedRecord block),
+                                          (q j).toReal = |w j| / ∑ k, |w k|) ∧
+                                        ∀ (M : ℕ),
+                                          0 < M →
+                                            PEPSProofs.GaugeGrouping.torusPairedRelativeMSE M x block G q =
+                                                (s⁻¹ ^ 2 - 1) / ↑M ∧
+                                              ∀ (ε : ℝ),
+                                                0 < ε →
+                                                  ε < 1 →
+                                                    have P :=
+                                                      PEPSProofs.GaugeGrouping.idealProposalSuccessProbability M w q ε;
+                                                    ((1 + ε) * ↑M * s < 1 → P = 0) ∧
+                                                      (∀ (δ : ℝ),
+                                                          0 < δ →
+                                                            δ < 2 → ↑M ≤ s ^ (-2 + δ) → P ≤ 3 * √s + 2 * s ^ (δ / 2)) ∧
+                                                        ∀ (δ : ℝ),
+                                                          0 < δ →
+                                                            δ < 2 →
+                                                              ↑M ≤ Real.exp ((2 - δ) * b) →
+                                                                P ≤ 3 * Real.exp (-b / 2) + 2 * Real.exp (-b * (δ / 2))
+EndStatement
+Edge	PEPSProofs.GaugeGrouping.torusGaugeGrouping_fixed_sampling	PEPSProofs.GaugeGrouping.torusGaugeNormSq	constant
+Edge	PEPSProofs.GaugeGrouping.torusGaugeGrouping_fixed_sampling	PEPSProofs.GaugeGrouping.torusPairedEstimate	constant
+Edge	PEPSProofs.GaugeGrouping.torusGaugeGrouping_fixed_sampling	PEPSProofs.GaugeGrouping.TorusPairedRecord	constant
+Edge	PEPSProofs.GaugeGrouping.torusGaugeGrouping_fixed_sampling	PEPSProofs.GaugeGrouping.TorusGauge	constant
+Edge	PEPSProofs.GaugeGrouping.torusGaugeGrouping_fixed_sampling	PEPSProofs.GaugeGrouping.idealProposalSuccessProbability	constant
+Edge	PEPSProofs.GaugeGrouping.torusGaugeGrouping_fixed_sampling	PEPSProofs.GaugeGrouping.torusGaugeSamplingEvent	constant
+Edge	PEPSProofs.GaugeGrouping.torusGaugeGrouping_fixed_sampling	PEPSProofs.GaugeGrouping.TorusGaugeSample	constant
+Edge	PEPSProofs.GaugeGrouping.torusGaugeGrouping_fixed_sampling	PEPSProofs.GaugeGrouping.torusRealGroupedSign	constant
+Edge	PEPSProofs.GaugeGrouping.torusGaugeGrouping_fixed_sampling	PEPSProofs.GaugeGrouping.torusLargeSignEvent	constant
+Edge	PEPSProofs.GaugeGrouping.torusGaugeGrouping_fixed_sampling	PEPSProofs.GaugeGrouping.torusGaugeGrouping_fixed	theorem
+Edge	PEPSProofs.GaugeGrouping.torusGaugeGrouping_fixed_sampling	PEPSProofs.GaugeGrouping.torusLargeSignEvent.congr_simp	theorem
+Edge	PEPSProofs.GaugeGrouping.torusGaugeGrouping_fixed_sampling	PEPSProofs.GaugeGrouping.torusRealGroupedSign_pos	theorem
+Edge	PEPSProofs.GaugeGrouping.torusGaugeGrouping_fixed_sampling	PEPSProofs.GaugeGrouping.torusPairedIdeal_exists	theorem
+Edge	PEPSProofs.GaugeGrouping.torusGaugeGrouping_fixed_sampling	PEPSProofs.GaugeGrouping.BlockComponentsBounded	constant
+Edge	PEPSProofs.GaugeGrouping.torusGaugeGrouping_fixed_sampling	PEPSProofs.GaugeGrouping.torusGaugeSamplingEvent_measure	theorem
+Edge	PEPSProofs.GaugeGrouping.torusGaugeGrouping_fixed_sampling	PEPSProofs.GaugeGrouping.TorusEntry	constant
+Edge	PEPSProofs.GaugeGrouping.torusGaugeGrouping_fixed_sampling	PEPSProofs.GaugeGrouping.TorusCrossingRecord	constant
+Edge	PEPSProofs.GaugeGrouping.torusGaugeGrouping_fixed_sampling	PEPSProofs.GaugeGrouping.torusPairedRelativeMSE	constant
+Edge	PEPSProofs.GaugeGrouping.torusGaugeGrouping_fixed_sampling	PEPSProofs.GaugeGrouping.torusPairedWeight	constant
+Edge	PEPSProofs.GaugeGrouping.torusGaugeGrouping_fixed_sampling	PEPSProofs.GaugeGrouping.torusCrossingBonds	constant
+Edge	PEPSProofs.GaugeGrouping.torusGaugeGrouping_fixed_sampling	PEPSProofs.GaugeGrouping.torusPairedIdeal_success_bounds	theorem
+Edge	PEPSProofs.GaugeGrouping.torusGaugeGrouping_fixed_sampling	PEPSProofs.GaugeGrouping.measurableSet_torusGaugeSamplingEvent	theorem
+Edge	PEPSProofs.GaugeGrouping.torusGaugeGrouping_fixed_sampling	PEPSProofs.GaugeGrouping.torusPairedIdeal_success_le_exp	theorem
+Axioms	PEPSProofs.AmplitudeFinitePowers.finite_powers	[propext, Classical.choice, Quot.sound]
+Statement PEPSProofs.AmplitudeFinitePowers.finite_powers
+∀ (h : ℕ),
+  (∃ D₀ c C,
+      0 < c ∧
+        0 < C ∧
+          ∀ (D : ℕ),
+            D₀ ≤ D →
+              ∀ (L : ℕ) [inst : NeZero L] [inst_1 : Fact (1 < L)] (t : PEPSProofs.AmplitudeFinitePowers.Domain L),
+                have b := c * Real.exp (-C * ↑t.size / ↑D ^ h);
+                b ≤
+                    ∫ (x : PEPSProofs.gaussianGraphSamples (TNLean.PEPS.torusGraph L L) D 1),
+                      1 - t.P D x ∂PEPSProofs.AmplitudeFinitePowers.Domain.law L D ∧
+                  b ≤
+                    ∫ (x : PEPSProofs.gaussianGraphSamples (TNLean.PEPS.torusGraph L L) D 1),
+                      t.error D x ∂PEPSProofs.AmplitudeFinitePowers.Domain.law L D) ∧
+    (∀ᶠ (D : ℕ) in Filter.atTop,
+        ∀ (L : ℕ) [inst : NeZero L] [inst_1 : Fact (1 < L)],
+          (∀ (v w : TNLean.PEPS.TorusVertex L L),
+              6 ≤ L →
+                v ≠ w →
+                  ¬(TNLean.PEPS.torusGraph L L).Adj v w →
+                    L ^ 2 ≤ D ^ h →
+                      1 <
+                        ∫ (x : PEPSProofs.gaussianGraphSamples (TNLean.PEPS.torusGraph L L) D 1),
+                          PEPSProofs.AmplitudeFinitePowers.pairError v w
+                            x ∂PEPSProofs.AmplitudeFinitePowers.Domain.law L D) ∧
+            ∀ (r : ℕ),
+              1 ≤ r →
+                4 * r < L →
+                  r ^ 2 ≤ D ^ h →
+                    1 <
+                        ∫ (x : PEPSProofs.gaussianGraphSamples (TNLean.PEPS.torusGraph L L) D 1),
+                          PEPSProofs.AmplitudeFinitePowers.lastError r
+                            x ∂PEPSProofs.AmplitudeFinitePowers.Domain.law L D ∧
+                      1 / 4 < PEPSProofs.AmplitudeFinitePowers.signedGap L D r) ∧
+      ∀ (ε : ℝ),
+        0 < ε →
+          ∀ᶠ (D : ℕ) in Filter.atTop,
+            ∀ (L : ℕ) [inst : NeZero L] [inst_1 : Fact (1 < L)],
+              (∀ (t : PEPSProofs.AmplitudeFinitePowers.Domain L),
+                  t.size ≤ D ^ h →
+                    (0 ≤
+                          ∫ (x : PEPSProofs.gaussianGraphSamples (TNLean.PEPS.torusGraph L L) D 1),
+                            t.P D x ∂PEPSProofs.AmplitudeFinitePowers.Domain.law L D ∧
+                        ∫ (x : PEPSProofs.gaussianGraphSamples (TNLean.PEPS.torusGraph L L) D 1),
+                            t.P D x ∂PEPSProofs.AmplitudeFinitePowers.Domain.law L D <
+                          ε) ∧
+                      2 - ε <
+                          ∫ (x : PEPSProofs.gaussianGraphSamples (TNLean.PEPS.torusGraph L L) D 1),
+                            t.error D x ∂PEPSProofs.AmplitudeFinitePowers.Domain.law L D ∧
+                        ∫ (x : PEPSProofs.gaussianGraphSamples (TNLean.PEPS.torusGraph L L) D 1),
+                            t.error D x ∂PEPSProofs.AmplitudeFinitePowers.Domain.law L D ≤
+                          2) ∧
+                ∀ (r : ℕ),
+                  1 ≤ r →
+                    4 * r < L →
+                      2 * r * (r + 1) ≤ D ^ h →
+                        |PEPSProofs.AmplitudeFinitePowers.signedGap L D r - Real.eulerMascheroniConstant| < ε
+EndStatement
+Edge	PEPSProofs.AmplitudeFinitePowers.finite_powers	PEPSProofs.AmplitudeFinitePowers.signedGap	constant
+Edge	PEPSProofs.AmplitudeFinitePowers.finite_powers	PEPSProofs.AmplitudeFinitePowers.Domain.error	constant
+Edge	PEPSProofs.AmplitudeFinitePowers.finite_powers	PEPSProofs.gaussianGraphSiteSample	constant
+Edge	PEPSProofs.AmplitudeFinitePowers.finite_powers	PEPSProofs.AmplitudeFinitePowers.Domain.law	constant
+Edge	PEPSProofs.AmplitudeFinitePowers.finite_powers	PEPSProofs.AmplitudeFinitePowers.Domain.size	constant
+Edge	PEPSProofs.AmplitudeFinitePowers.finite_powers	PEPSProofs.SiteIndex	constant
+Edge	PEPSProofs.AmplitudeFinitePowers.finite_powers	PEPSProofs.AmplitudeFinitePowers.lastError	constant
+Edge	PEPSProofs.AmplitudeFinitePowers.finite_powers	PEPSProofs.gaussianGraphSamples	constant
+Edge	PEPSProofs.AmplitudeFinitePowers.finite_powers	PEPSProofs.AmplitudeFinitePowers.pairError	constant
+Edge	PEPSProofs.AmplitudeFinitePowers.finite_powers	PEPSProofs.AmplitudeFinitePowers.Domain	constant
+Edge	PEPSProofs.AmplitudeFinitePowers.finite_powers	PEPSProofs.AmplitudeFinitePowers.finite_powers_limits	theorem
+Edge	PEPSProofs.AmplitudeFinitePowers.finite_powers	PEPSProofs.AmplitudeFinitePowers.exponential_all_orders	theorem
+Edge	PEPSProofs.AmplitudeFinitePowers.finite_powers	PEPSProofs.AmplitudeFinitePowers.Domain.P	constant
+Axioms	PEPSProofs.StripLog.stripLog	[propext, Classical.choice, Quot.sound]
+Statement PEPSProofs.StripLog.stripLog
+∀ {L : ℕ} [inst : NeZero L] [inst_1 : Fact (1 < L)] [inst_2 : Fact (2 < L)] {η : ℝ},
+  0 < η →
+    η < 1 →
+      have N := L * L;
+      (∀ (A : PEPSProofs.SquareTorusRows L 2 2),
+          Multiplicative.toAdd (WriterT.run (PEPSProofs.StripLog.evaluateLogNorm A)).2 ≤ 2500 * N ^ 9) ∧
+        (PEPSProofs.gaussianGraphLaw (TNLean.PEPS.torusGraph L L) 2 2).real
+            {x |
+              |(WriterT.run (PEPSProofs.StripLog.evaluateLogNorm (PEPSProofs.gaussianGraphRows x))).1 -
+                      Real.log (PEPSProofs.graphSquaredNorm (PEPSProofs.gaussianGraphRows x))| /
+                  ↑N >
+                2 / Real.log ↑N + Real.log (2 / η) / ↑N} ≤
+          η
+EndStatement
+Edge	PEPSProofs.StripLog.stripLog	PEPSProofs.restoredLogNormEstimate	constant
+Edge	PEPSProofs.StripLog.stripLog	PEPSProofs.graphSquaredNorm	constant
+Edge	PEPSProofs.StripLog.stripLog	PEPSProofs.StripLog.evaluateLogNorm_cost	theorem
+Edge	PEPSProofs.StripLog.stripLog	PEPSProofs.instIsProbabilityMeasureGaussianGraphSamplesGaussianGraphLaw	theorem
+Edge	PEPSProofs.StripLog.stripLog	PEPSProofs.gaussianGraphSiteSample	constant
+Edge	PEPSProofs.StripLog.stripLog	PEPSProofs.gaussianGraphLaw	constant
+Edge	PEPSProofs.StripLog.stripLog	PEPSProofs.SiteIndex	constant
+Edge	PEPSProofs.StripLog.stripLog	PEPSProofs.gaussianGraphSamples	constant
+Edge	PEPSProofs.StripLog.stripLog	PEPSProofs.restoredLogNormEstimate_error	theorem
+Edge	PEPSProofs.StripLog.stripLog	PEPSProofs.StripLog.logarithmicWidth	constant
+Edge	PEPSProofs.StripLog.stripLog	PEPSProofs.gaussianGraphRows	constant
+Edge	PEPSProofs.StripLog.stripLog	PEPSProofs.StripLog.evaluateLogNorm_value	theorem
+Edge	PEPSProofs.StripLog.stripLog	PEPSProofs.StripLog.separatorDensity_le	theorem
+Edge	PEPSProofs.StripLog.stripLog	PEPSProofs.StripLog.evaluateLogNorm	constant
+Edge	PEPSProofs.StripLog.stripLog	PEPSProofs.StripLog.separatorSites	constant
+Edge	PEPSProofs.StripLog.stripLog	PEPSProofs.SquareTorusRows	constant
+Axioms	PEPSProofs.Circuit.stripLogEval	[propext, Classical.choice, Quot.sound]
+Statement PEPSProofs.Circuit.stripLogEval
+∀ {L : ℕ} [inst : NeZero L] [inst_1 : Fact (1 < L)] [inst_2 : Fact (2 < L)],
+  PEPSProofs.Circuit.LogEval PEPSProofs.Circuit.rows PEPSProofs.StripLog.evaluateLogNorm
+    (PEPSProofs.StripLog.separatorSites L (PEPSProofs.StripLog.logarithmicWidth L)).card
+EndStatement
+Edge	PEPSProofs.Circuit.stripLogEval	PEPSProofs.activityOperators	constant
+Edge	PEPSProofs.Circuit.stripLogEval	PEPSProofs.Circuit.Builds.const	constant
+Edge	PEPSProofs.Circuit.stripLogEval	PEPSProofs.Circuit.rows	constant
+Edge	PEPSProofs.Circuit.stripLogEval	PEPSProofs.StripLog.evaluateSeparatedStrips	constant
+Edge	PEPSProofs.Circuit.stripLogEval	PEPSProofs.Circuit.Cost	constant
+Edge	PEPSProofs.Circuit.stripLogEval	PEPSProofs.Circuit.Builds	constant
+Edge	PEPSProofs.Circuit.stripLogEval	PEPSProofs.StripLog.diagonalLeg	constant
+Edge	PEPSProofs.Circuit.stripLogEval	PEPSProofs.TorusArithmetic.realPower	constant
+Edge	PEPSProofs.Circuit.stripLogEval	PEPSProofs.StripLog.tailSiteRows	constant
+Edge	PEPSProofs.Circuit.stripLogEval	PEPSProofs.StripLog.run_evaluateSeparatedStrips	theorem
+Edge	PEPSProofs.Circuit.stripLogEval	PEPSProofs.Circuit.Wire	constant
+Edge	PEPSProofs.Circuit.stripLogEval	PEPSProofs.Circuit.wire	theorem
+Edge	PEPSProofs.Circuit.stripLogEval	PEPSProofs.Circuit.input	theorem
+Edge	PEPSProofs.Circuit.stripLogEval	PEPSProofs.Circuit.real_mul	theorem
+Edge	PEPSProofs.Circuit.stripLogEval	PEPSProofs.StripLog.evaluateSeparatedStrips.congr_simp	theorem
+Edge	PEPSProofs.Circuit.stripLogEval	PEPSProofs.Circuit.RealCost	constant
+Edge	PEPSProofs.Circuit.stripLogEval	PEPSProofs.TorusArithmetic.run_realPower	theorem
+Edge	PEPSProofs.Circuit.stripLogEval	_private.PEPSProofs.CircuitStrip.0.PEPSProofs.Circuit.strips	theorem
+Edge	PEPSProofs.Circuit.stripLogEval	PEPSProofs.StripLog.stripNetwork	constant
+Edge	PEPSProofs.Circuit.stripLogEval	PEPSProofs.StripLog.bands	constant
+Edge	PEPSProofs.Circuit.stripLogEval	_private.PEPSProofs.TorusPrefixCost.0.PEPSProofs.TorusArithmetic.Vertex	constant
+Edge	PEPSProofs.Circuit.stripLogEval	_private.PEPSProofs.TorusPrefixCost.0.PEPSProofs.TorusArithmetic.Quad	constant
+Edge	PEPSProofs.Circuit.stripLogEval	PEPSProofs.TorusArithmetic.materializeActivityOperators	constant
+Edge	PEPSProofs.Circuit.stripLogEval	PEPSProofs.StripLog.logarithmicWidth	constant
+Edge	PEPSProofs.Circuit.stripLogEval	PEPSProofs.StripLog.tailSiteRows.congr_simp	theorem
+Edge	PEPSProofs.Circuit.stripLogEval	PEPSProofs.Circuit.Builds.re	constant
+Edge	PEPSProofs.Circuit.stripLogEval	PEPSProofs.Circuit.LogEval	constant
+Edge	PEPSProofs.Circuit.stripLogEval	PEPSProofs.StripLog.stripCount	constant
+Edge	PEPSProofs.Circuit.stripLogEval	PEPSProofs.Circuit.Builds.bound	constant
+Edge	PEPSProofs.Circuit.stripLogEval	PEPSProofs.Circuit.family	theorem
+Edge	PEPSProofs.Circuit.stripLogEval	PEPSProofs.torusPairedOperator	constant
+Edge	PEPSProofs.Circuit.stripLogEval	PEPSProofs.StripLog.evaluateLogNorm	constant
+Edge	PEPSProofs.Circuit.stripLogEval	PEPSProofs.StripLog.separatorSites	constant
+Edge	PEPSProofs.Circuit.stripLogEval	PEPSProofs.Circuit.activityEntry	theorem
+Edge	PEPSProofs.Circuit.stripLogEval	PEPSProofs.SquareTorusRows	constant
+Edge	PEPSProofs.Circuit.stripLogEval	PEPSProofs.Circuit.LogEval._proof_1	theorem
+Edge	PEPSProofs.Circuit.stripLogEval	PEPSProofs.TorusArithmetic.run_materializeActivityOperators	theorem
+Edge	PEPSProofs.Circuit.stripLogEval	PEPSProofs.Circuit.Builds.seq	constant
+Edge	PEPSProofs.Circuit.stripLogEval	PEPSProofs.StripLog.evaluateLogNorm._proof_1	theorem
+Axioms	PEPSProofs.Circuit.stripArithmetic	[propext, Classical.choice, Quot.sound]
+Statement PEPSProofs.Circuit.stripArithmetic
+∀ {L : ℕ} [inst : NeZero L] [inst_1 : Fact (1 < L)] [Fact (2 < L)],
+  have N := L * L;
+  ∃ E,
+    PEPSProofs.Circuit.RealCost PEPSProofs.Circuit.rows (2506 * N ^ 9) E ∧
+      ∀ (η : ℝ),
+        0 < η →
+          η < 1 →
+            (PEPSProofs.gaussianGraphLaw (TNLean.PEPS.torusGraph L L) 2 2).real
+                {x |
+                  |E (PEPSProofs.gaussianGraphRows x) -
+                          Real.log (PEPSProofs.graphSquaredNorm (PEPSProofs.gaussianGraphRows x))| /
+                      ↑N >
+                    2 / Real.log ↑N + Real.log (8 / η) / ↑N} ≤
+              η
+EndStatement
+Edge	PEPSProofs.Circuit.stripArithmetic	PEPSProofs.Circuit.stripLogEval	theorem
+Edge	PEPSProofs.Circuit.stripArithmetic	PEPSProofs.Circuit.stripGrid	constant
+Edge	PEPSProofs.Circuit.stripArithmetic	PEPSProofs.Circuit.rows	constant
+Edge	PEPSProofs.Circuit.stripArithmetic	PEPSProofs.graphSquaredNorm	constant
+Edge	PEPSProofs.Circuit.stripArithmetic	PEPSProofs.StripLog.evaluateLogNorm_cost	theorem
+Edge	PEPSProofs.Circuit.stripArithmetic	PEPSProofs.instIsProbabilityMeasureGaussianGraphSamplesGaussianGraphLaw	theorem
+Edge	PEPSProofs.Circuit.stripArithmetic	PEPSProofs.Circuit.Wire	constant
+Edge	PEPSProofs.Circuit.stripArithmetic	PEPSProofs.gaussianGraphSiteSample	constant
+Edge	PEPSProofs.Circuit.stripArithmetic	PEPSProofs.gaussianGraphLaw	constant
+Edge	PEPSProofs.Circuit.stripArithmetic	PEPSProofs.Circuit.RealCost	constant
+Edge	PEPSProofs.Circuit.stripArithmetic	PEPSProofs.Circuit.stripGridCost	theorem
+Edge	PEPSProofs.Circuit.stripArithmetic	PEPSProofs.SiteIndex	constant
+Edge	PEPSProofs.Circuit.stripArithmetic	PEPSProofs.Circuit.stripGrid_error	theorem
+Edge	PEPSProofs.Circuit.stripArithmetic	PEPSProofs.gaussianGraphSamples	constant
+Edge	PEPSProofs.Circuit.stripArithmetic	PEPSProofs.SiteRows	constant
+Edge	PEPSProofs.Circuit.stripArithmetic	PEPSProofs.StripLog.logarithmicWidth	constant
+Edge	PEPSProofs.Circuit.stripArithmetic	PEPSProofs.gaussianGraphRows	constant
+Edge	PEPSProofs.Circuit.stripArithmetic	PEPSProofs.Circuit.stripArithmetic._proof_1_1	theorem
+Edge	PEPSProofs.Circuit.stripArithmetic	PEPSProofs.Circuit.LogEval	constant
+Edge	PEPSProofs.Circuit.stripArithmetic	PEPSProofs.Circuit.Builds.bound	constant
+Edge	PEPSProofs.Circuit.stripArithmetic	PEPSProofs.StripLog.evaluateLogNorm	constant
+Edge	PEPSProofs.Circuit.stripArithmetic	PEPSProofs.StripLog.separatorSites	constant
+Edge	PEPSProofs.Circuit.stripArithmetic	PEPSProofs.SquareTorusRows	constant
+Edge	PEPSProofs.Circuit.stripArithmetic	PEPSProofs.Circuit.LogEval._proof_1	theorem
+Edge	PEPSProofs.Circuit.stripArithmetic	_private.PEPSProofs.CircuitStripArithmetic.0.PEPSProofs.Circuit.stripGood	theorem
+Axioms	PEPSProofs.SignedLocalProduct.signed_local_products	[propext, Classical.choice, Quot.sound]
+Statement PEPSProofs.SignedLocalProduct.signed_local_products
+∀ (K r : ℕ → ℕ) (A : (n : ℕ) → PEPSProofs.nativeTorusSamples (n + 1) 2 2 → ℂ),
+  (∀ (n : ℕ) [inst : Fact (1 < n + 1)], PEPSProofs.SignedLocalProduct.IsLocalSum (K n) (r n) (A n)) →
+    (∀ᶠ (n : ℕ) in Filter.atTop, 1 ≤ K n) →
+      ((fun n => ↑(r n)) =o[Filter.atTop] fun n => Real.log ↑((n + 1) ^ 2) / Real.log (Real.log ↑((n + 1) ^ 2))) →
+        ((fun n => ↑(K n) ^ 2 * (↑(r n) + 1)) =o[Filter.atTop] fun n => Real.log ↑((n + 1) ^ 2)) →
+          (∀ (ε : ℝ),
+              0 < ε →
+                ε < 1 →
+                  Filter.Tendsto
+                    (fun n =>
+                      (PEPSProofs.nativeTorusLaw (n + 1) 2 2).real
+                        {ω | PEPSProofs.signedLocalRelativeError n (A n) ω < ε})
+                    Filter.atTop (nhds 0)) ∧
+            1 ≤
+              Filter.liminf
+                (fun n =>
+                  ∫⁻ (ω : PEPSProofs.nativeTorusSamples (n + 1) 2 2),
+                    ENNReal.ofReal
+                      (PEPSProofs.signedLocalRelativeError n (A n) ω) ∂PEPSProofs.nativeTorusLaw (n + 1) 2 2)
+                Filter.atTop
+EndStatement
+Edge	PEPSProofs.SignedLocalProduct.signed_local_products	PEPSProofs.SignedLocalProduct.signed_local_products._proof_1_2	theorem
+Edge	PEPSProofs.SignedLocalProduct.signed_local_products	PEPSProofs.SignedLocalProduct.signed_local_products._proof_1_1	theorem
+Edge	PEPSProofs.SignedLocalProduct.signed_local_products	PEPSProofs.SignedLocalProduct.rectangle_bound	theorem
+Edge	PEPSProofs.SignedLocalProduct.signed_local_products	PEPSProofs.signedLocalRelativeError	constant
+Edge	PEPSProofs.SignedLocalProduct.signed_local_products	PEPSProofs.TorusLegs	constant
+Edge	PEPSProofs.SignedLocalProduct.signed_local_products	PEPSProofs.nativeTorusLaw	constant
+Edge	PEPSProofs.SignedLocalProduct.signed_local_products	PEPSProofs.SignedLocalProduct.native_conclusions_of_rectangle	theorem
+Edge	PEPSProofs.SignedLocalProduct.signed_local_products	PEPSProofs.SignedLocalProduct.IsLocalSum	constant
+Edge	PEPSProofs.SignedLocalProduct.signed_local_products	PEPSProofs.nativeTorusSamples	constant
+Checked 66 main-text declarations
+def PEPSProofs.ReadoutBorn.CheckerboardPaperStatement : Prop :=
+∀ (D p : ℕ),
+  6 ≤ D →
+    ∀ (hp : 2 ≤ p),
+      ∃ H B d,
+        0 < H ∧
+          0 < B ∧
+            ∀ (L : ℕ) (hL : 4 ≤ L) (he : 2 ∣ L) (phase : ZMod 2) (ε η : ℝ),
+              0 < ε →
+                ε < 1 →
+                  0 < η →
+                    η < 1 →
+                      PEPSProofs.ReadoutBorn.CheckerboardPaperAt L D p
+                        {v | PEPSProofs.ReadoutBorn.checkerboardSevenBlack he phase v = true} H B d ε η
+def PEPSProofs.ReadoutBorn.CheckerboardPaperAt : (L : ℕ) →
+  ℕ →
+    (p : ℕ) →
+      [NeZero L] →
+        [Fact (1 < L)] → [Fact (2 < L)] → [NeZero p] → Set (TNLean.PEPS.TorusVertex L L) → ℝ → ℝ → ℕ → ℝ → ℝ → Prop :=
+fun L D p [NeZero L] [Fact (1 < L)] [Fact (2 < L)] [NeZero p] color H B d ε η =>
+  let G := TNLean.PEPS.torusGraph L L;
+  have μ := PEPSProofs.gaussianGraphLaw G D p;
+  have X := PEPSProofs.ReadoutBorn.checkerboardScale L ε η;
+  ∃ r,
+    ↑r ≤ H * Real.log X ∧
+      (∀ (m : ℕ) (e : Fin m ↪ TNLean.PEPS.TorusVertex L L),
+          (∀ (i : Fin m), e i ∈ color) →
+            ∀ (b : TNLean.PEPS.TorusVertex L L → OrthonormalBasis (Fin p) ℂ (EuclideanSpace ℂ (Fin p))),
+              have ν := MeasureTheory.Measure.pi fun x => MeasureTheory.volume;
+              have run := fun A u =>
+                WriterT.run (PEPSProofs.ReadoutBorn.countedCheckerboardTranscriptInBasis b A e r u);
+              μ.real
+                    {z |
+                      ε <
+                        PEPSProofs.SequentialSampling.finiteTV
+                          (PEPSProofs.ReadoutBorn.denseBathOrderedBasisHistoryMass b (PEPSProofs.gaussianGraphRows z) e)
+                          fun h => ν.real {u | (run (PEPSProofs.gaussianGraphRows z) u).1 = h}} ≤
+                  η ∧
+                ∀ (A : PEPSProofs.SquareTorusRows L D p) (u : Fin m → ↑unitInterval),
+                  ↑(Multiplicative.toAdd (run A u).2) ≤ B * X ^ d) ∧
+        ∀ m ≤ L * L,
+          ∀ (Q : PEPSProofs.ReadoutBorn.CheckerboardAdaptiveProtocol (TNLean.PEPS.TorusVertex L L) p m color),
+            have P := fun z => PEPSProofs.ReadoutBorn.checkerboardStoppedBorn Q (PEPSProofs.gaussianGraphRows z);
+            have R := fun z s =>
+              (MeasureTheory.Measure.pi fun x => MeasureTheory.volume).real
+                {u | (WriterT.run (Q.countedRun (PEPSProofs.gaussianGraphRows z) r u)).1 = s};
+            μ.real {z | ε < PEPSProofs.SequentialSampling.finiteTV (P z) (R z)} ≤ η ∧
+              ∀ (A : PEPSProofs.SquareTorusRows L D p) (u : Fin m → ↑unitInterval),
+                ↑(Multiplicative.toAdd (WriterT.run (Q.countedRun A r u)).2) ≤ B * X ^ d

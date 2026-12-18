@@ -1,0 +1,5 @@
+'PEPSProofs.ReadoutBorn.CheckerboardEight.correction_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardEight.cost_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardEight.neighborhood_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked axioms for 53132 PEPSProofs theorem declarations
+Checked 11 direct dependencies for D = 8 log prices on the full closed neighborhood

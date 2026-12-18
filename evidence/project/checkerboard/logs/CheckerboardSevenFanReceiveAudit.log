@@ -1,0 +1,4 @@
+'PEPSProofs.ReadoutBorn.SevenBoundary.measurable_fed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.fed_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked axioms for 54374 PEPSProofs theorem declarations
+Checked 11 direct dependencies for the exact integrated cost for a jointly purified recipient

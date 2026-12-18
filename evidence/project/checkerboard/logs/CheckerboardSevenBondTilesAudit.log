@@ -1,0 +1,12 @@
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.tile_offsets' depends on axioms: [propext]
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.tile_point' depends on axioms: [propext, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.face_sites' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.tile_used' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.tile_center' depends on axioms: [propext, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.covered_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.along_halo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.along_le_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.blank_tile' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.core_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked axioms for 53614 PEPSProofs theorem declarations
+Checked 28 direct dependencies for lower-left anchors, the seven-dimensional halo and its side-degree bound

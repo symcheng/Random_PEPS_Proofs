@@ -1,0 +1,96 @@
+{
+  "thm:A": [
+    "PEPSProofs.thmA",
+    "PEPSProofs.thmA_regular_torus",
+    "PEPSProofs.Circuit.nativePrefix",
+    "PEPSProofs.Circuit.reject_zero_norm"
+  ],
+  "fd:thm:toruscontours": [
+    "PEPSProofs.FrontierFive.torusContours"
+  ],
+  "fd:thm:fivefull": [
+    "PEPSProofs.fiveFullTorus"
+  ],
+  "fd:thm:fullfrontier": [
+    "PEPSProofs.FrontierFive.fullFrontier"
+  ],
+  "ext:thm:fullobservables": [
+    "PEPSProofs.FrontierFive.fullObservables",
+    "PEPSProofs.Circuit.joint",
+    "PEPSProofs.Circuit.Builds.capacity",
+    "PEPSProofs.Circuit.reject_one_gate_pair",
+    "PEPSProofs.Circuit.shared_one_gate_pair",
+    "PEPSProofs.Circuit.reject_zero_shift"
+  ],
+  "ext:thm:sampler": [
+    "PEPSProofs.ReadoutBorn.bornSparseSampling",
+    "PEPSProofs.ReadoutBorn.bornSparseSampling_smallTorus",
+    "PEPSProofs.ReadoutBorn.bornSparseSampling_empty",
+    "PEPSProofs.ReadoutBorn.countedNativeSmallTorusTranscript_gaussian_ae",
+    "PEPSProofs.ReadoutBorn.countedNativeSmallTorusTranscript_gaussian_probability",
+    "PEPSProofs.ReadoutBorn.countedSharpSparseTranscript_cost",
+    "PEPSProofs.ReadoutBorn.countedSharpSparseTranscript_polynomial",
+    "PEPSProofs.ReadoutBorn.countedNativeSmallTorusTranscript_cost_monomial",
+    "PEPSProofs.Circuit.SamplingEval.minimum",
+    "PEPSProofs.Circuit.sparseSampler",
+    "PEPSProofs.Circuit.smallSampler",
+    "PEPSProofs.Circuit.branch_eq"
+  ],
+  "ext:thm:densebath": [
+    "PEPSProofs.ReadoutBorn.denseBath_fixedProfile_log_decay",
+    "PEPSProofs.ReadoutBorn.denseBath_fixedProfile_theorem",
+    "PEPSProofs.ReadoutBorn.denseBath_countedSampler",
+    "PEPSProofs.Circuit.densePair",
+    "PEPSProofs.Circuit.denseSampler",
+    "PEPSProofs.Circuit.denseBasisSampler"
+  ],
+  "ext:thm:checkerboardsixqubits": [
+    "PEPSProofs.ReadoutBorn.checkerboard_joint_all_parameters",
+    "PEPSProofs.ReadoutBorn.checkerboard_joint_paper",
+    "PEPSProofs.Circuit.checkerSampler",
+    "PEPSProofs.Circuit.checkerBasisSampler",
+    "PEPSProofs.Circuit.adaptiveSampler"
+  ],
+  "bias:thm:constant": [
+    "PEPSProofs.BiasConstant.fixed_bias",
+    "PEPSProofs.Circuit.bias"
+  ],
+  "thm:phase": [
+    "PEPSProofs.thmPhase",
+    "PEPSProofs.thmPhase_labelled",
+    "PEPSProofs.thmPhase_torus"
+  ],
+  "thm:invertiblegrouping": [
+    "PEPSProofs.GaugeGrouping.torusGaugeGrouping_fixed",
+    "PEPSProofs.GaugeGrouping.torusGaugeGrouping_growing",
+    "PEPSProofs.GaugeGrouping.torusLargeSignEvent_eq_sSup",
+    "PEPSProofs.GaugeGrouping.isOpen_torusLargeSignEvent",
+    "PEPSProofs.GaugeGrouping.torusPairedIdeal_success_bounds",
+    "PEPSProofs.GaugeGrouping.torusPairedIdeal_success_le_exp",
+    "PEPSProofs.GaugeGrouping.torusPairedImportanceSample_conditionalMean",
+    "PEPSProofs.GaugeGrouping.torusAdaptiveSampling_relativeMSE",
+    "PEPSProofs.GaugeGrouping.torusGaugeNormSq_ae_pos",
+    "PEPSProofs.GaugeGrouping.nativeGaugeTensor_stateCoeff",
+    "PEPSProofs.GaugeGrouping.nativeGaugeAmplitude_eq_literal",
+    "PEPSProofs.GaugeGrouping.torusRealGroupedSign_eq_paired",
+    "PEPSProofs.GaugeGrouping.torusRealGroupedSign_pos",
+    "PEPSProofs.GaugeGrouping.torusPairedEstimate_mean_variance",
+    "PEPSProofs.GaugeGrouping.torusPaired_relative_variance",
+    "PEPSProofs.GaugeGrouping.torusPairedIdeal_exists",
+    "PEPSProofs.GaugeGrouping.measurableSet_torusGaugeSamplingEvent",
+    "PEPSProofs.GaugeGrouping.torusGaugeSamplingEvent_measure",
+    "PEPSProofs.GaugeGrouping.torusAdaptiveSampling_relativeMSE_exp",
+    "PEPSProofs.GaugeGrouping.torusGaugeGrouping_fixed_sampling"
+  ],
+  "amp:thm:finitepowers": [
+    "PEPSProofs.AmplitudeFinitePowers.finite_powers"
+  ],
+  "thm:striplog": [
+    "PEPSProofs.StripLog.stripLog",
+    "PEPSProofs.Circuit.stripLogEval",
+    "PEPSProofs.Circuit.stripArithmetic"
+  ],
+  "thm:signedlocalproducts": [
+    "PEPSProofs.SignedLocalProduct.signed_local_products"
+  ]
+}

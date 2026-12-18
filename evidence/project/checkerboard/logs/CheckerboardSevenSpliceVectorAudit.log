@@ -1,0 +1,6 @@
+'PEPSProofs.ReadoutBorn.SevenBoundary.emission_entry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.emission_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.emission_measurable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.emission_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked axioms for 1993 PEPSProofs theorem declarations
+Checked 12 direct dependencies for unnormalized block outputs with correlated spectators

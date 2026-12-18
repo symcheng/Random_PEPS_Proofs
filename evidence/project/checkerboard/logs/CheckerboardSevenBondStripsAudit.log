@@ -1,0 +1,6 @@
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.family_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.orientation_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.strip_checks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.joint_of_codes' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked axioms for 53818 PEPSProofs theorem declarations
+Checked 15 direct dependencies for Both directions and all twelve laws share a single constant chosen before the torus or the coloring.

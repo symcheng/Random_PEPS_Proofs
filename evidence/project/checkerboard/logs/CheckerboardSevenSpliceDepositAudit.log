@@ -1,0 +1,6 @@
+'PEPSProofs.ReadoutBorn.SevenBoundary.reduced_port' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.deposited_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.measurable_blockCost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.split_payment' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked axioms for 2979 PEPSProofs theorem declarations
+Checked 14 direct dependencies for returning a retained leg to native boundary coordinates and separating its payment

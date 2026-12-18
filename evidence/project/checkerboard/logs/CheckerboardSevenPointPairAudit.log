@@ -1,0 +1,5 @@
+'PEPSProofs.ReadoutBorn.SevenBoundary.point_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.drop_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.send_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked axioms for 54971 PEPSProofs theorem declarations
+Checked 12 direct dependencies for paired inverse moments with a shared continuation and a fresh unit direction

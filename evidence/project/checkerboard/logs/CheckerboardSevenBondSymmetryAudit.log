@@ -1,0 +1,12 @@
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.pairOf_relabel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.cross_relabel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.wiring_relabel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.freeValue_relabel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.sectorValue_relabel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.kernelValue_relabel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Checked axioms for 52204 PEPSProofs theorem declarations
+Checked 18 direct dependencies for Simultaneous relabeling on both banks of the marked edge kernel.

@@ -1,0 +1,5 @@
+'PEPSProofs.ReadoutBorn.SevenBoundary.active_edge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.split_edge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.graph_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked axioms for 1976 PEPSProofs theorem declarations
+Checked 14 direct dependencies for graph inverse moments for arbitrary open-edge purifications

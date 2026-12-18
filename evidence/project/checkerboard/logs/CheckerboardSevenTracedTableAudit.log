@@ -1,0 +1,11 @@
+'PEPSProofs.ReadoutBorn.SevenGiftCertificate.TracedDimer.zero_rows' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenGiftCertificate.TracedDimer.all_rows' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenGiftCertificate.TracedDimer.traced_table' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Checked axioms for 54186 PEPSProofs theorem declarations
+Checked 14 direct dependencies for the fully traced dimer table for all row and column slots.

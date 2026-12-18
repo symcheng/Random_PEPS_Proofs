@@ -1,0 +1,10 @@
+'PEPSProofs.ReadoutBorn.SevenBoundary.aligned_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.aligned_clear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.aligned_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.count_away' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.aligned_accounts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.accounts_drop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.singleton_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.dimer_restrict' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked axioms for 55262 PEPSProofs theorem declarations
+Checked 19 direct dependencies for Split the pending counts at the actual recipients and isolate dimer inputs

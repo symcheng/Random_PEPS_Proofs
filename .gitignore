@@ -1,0 +1,30 @@
+# The generated inputs live at the project root and ship in the release ZIP.
+/PEPSProofs-v*.zip
+/PEPSProofs-v*/
+/PEPSProofs-fresh*/
+/PEPSProofs-copy*/
+/PEPSProofs-maps*/
+/generated/
+
+# Keep manuscript sources out of the proof distribution.
+*.tex
+*.bib
+*.bbl
+*.synctex.gz
+
+# Local tools and build products
+.DS_Store
+.lake/
+*.olean
+*.olean.*
+*.ilean
+*.ir
+__pycache__/
+*.py[cod]
+.venv/
+.vscode/
+.idea/
+*.log
+
+# These are checked inputs to the archived audits.
+!/evidence/**/*.log

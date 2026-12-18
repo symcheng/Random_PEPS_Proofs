@@ -1,0 +1,10 @@
+'PEPSProofs.ReadoutBorn.checkerboardScale_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.checkerboard_logFactor_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.checkerboard_radius_log' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.checkerboard_real_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.checkerboard_two_costs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.checkerboard_runConstant_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.checkerboard_polynomial_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.checkerboard_paper_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.checkerboard_paper_of_joint' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked 38 direct dependencies for the manuscript radius, integer cost degree and both transcripts

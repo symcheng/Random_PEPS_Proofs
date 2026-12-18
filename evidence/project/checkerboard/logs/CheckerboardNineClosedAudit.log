@@ -1,0 +1,8 @@
+'PEPSProofs.ReadoutBorn.CheckerboardNine.negative_second' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardNine.closed_shape' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardNine.closed_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardNine.contact_plan' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardNine.contact_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardNine.contacts' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked axioms for 2905 PEPSProofs theorem declarations
+Checked 10 direct dependencies for D = 9 weighted singleton deletion

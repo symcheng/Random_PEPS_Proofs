@@ -1,0 +1,13 @@
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.sharp_ratio_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.sharpPower_measurable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.sharpPower_exterior' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.sharpPower_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.sharp_cut_append' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.append_seed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.afterSeed_empty' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked axioms for 4151 PEPSProofs theorem declarations
+Checked 19 direct dependencies for Audit composition of two genuine sharp Gaussian cuts and the empty remainder.

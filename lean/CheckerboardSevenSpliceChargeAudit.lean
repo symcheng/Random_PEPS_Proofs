@@ -1,0 +1,46 @@
+import PEPSProofs.CheckerboardSevenSpliceCharge
+import Lean
+
+#print axioms PEPSProofs.ReadoutBorn.SevenBoundary.block_measurable
+#print axioms PEPSProofs.ReadoutBorn.SevenBoundary.initial_union
+#print axioms PEPSProofs.ReadoutBorn.SevenBoundary.charge_split
+#print axioms PEPSProofs.ReadoutBorn.SevenBoundary.charge_take
+
+open Lean Elab Command
+
+-- Check the transitive axioms of public project theorems, including imported proof terms.
+run_cmd do
+  let standard := #[``propext, ``Classical.choice, ``Quot.sound]
+  let mut count : Nat := 0
+  for (name, info) in (← getEnv).constants do
+    if (`PEPSProofs).isPrefixOf name then
+      if let .thmInfo _ := info then
+        let axioms ← Lean.collectAxioms name
+        let extra := axioms.filter (fun axiomName ↦ !standard.contains axiomName)
+        unless extra.isEmpty do
+          throwError m!"{name} uses nonstandard axioms: {extra}"
+        count := count + 1
+  unless count > 0 do
+    throwError "No PEPSProofs theorems found"
+  logInfo m!"Checked axioms for {count} PEPSProofs theorem declarations"
+
+run_cmd do
+  let edges : List (Name × Name) := [
+    (``PEPSProofs.ReadoutBorn.SevenBoundary.block_measurable, ``PEPSProofs.ReadoutBorn.SevenBoundary.blockOutput),
+    (``PEPSProofs.ReadoutBorn.SevenBoundary.block_measurable, ``PEPSProofs.ReadoutBorn.SevenBoundary.launch_measurable),
+    (``PEPSProofs.ReadoutBorn.SevenBoundary.initial_union, ``PEPSProofs.ReadoutBorn.SevenBoundary.initial_energy),
+    (``PEPSProofs.ReadoutBorn.SevenBoundary.initial_union, ``PEPSProofs.ReadoutBorn.SevenBoundary.scaleAt_union),
+    (``PEPSProofs.ReadoutBorn.SevenBoundary.initial_union, ``PEPSProofs.ReadoutBorn.SevenBoundary.net_moment),
+    (``PEPSProofs.ReadoutBorn.SevenBoundary.initial_union, ``PEPSProofs.ReadoutBorn.SevenBoundary.kernel_union_moment),
+    (``PEPSProofs.ReadoutBorn.SevenBoundary.initial_union, ``PEPSProofs.ReadoutBorn.SevenBoundary.blockOutput),
+    (``PEPSProofs.ReadoutBorn.SevenBoundary.initial_union, ``PEPSProofs.ReadoutBorn.SevenBoundary.restKernel),
+    (``PEPSProofs.ReadoutBorn.SevenBoundary.charge_split, ``PEPSProofs.ReadoutBorn.SevenBoundary.charge_initial),
+    (``PEPSProofs.ReadoutBorn.SevenBoundary.charge_split, ``PEPSProofs.ReadoutBorn.SevenBoundary.initial_union),
+    (``PEPSProofs.ReadoutBorn.SevenBoundary.charge_split, ``PEPSProofs.ReadoutBorn.SevenBoundary.splitCost),
+    (``PEPSProofs.ReadoutBorn.SevenBoundary.charge_take, ``PEPSProofs.ReadoutBorn.SevenBoundary.charge_split),
+    (``PEPSProofs.ReadoutBorn.SevenBoundary.charge_take, ``Finset.union_sdiff_of_subset)]
+  for (src, dst) in edges do
+    let d ← getConstInfo src
+    unless d.getUsedConstantsAsSet.contains dst do
+      throwError m!"Missing use of {dst} in {src}"
+  logInfo m!"Checked {edges.length} direct dependencies for the exact first block of either seven-dimensional integral"

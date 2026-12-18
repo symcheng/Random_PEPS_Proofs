@@ -1,0 +1,7 @@
+'PEPSProofs.ReadoutBorn.SevenBoundary.pack_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.pack_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.start_union' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.vacuum_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.initial_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked axioms for 2135 PEPSProofs theorem declarations
+Checked 16 direct dependencies for splitting the closed output register of the two-region column

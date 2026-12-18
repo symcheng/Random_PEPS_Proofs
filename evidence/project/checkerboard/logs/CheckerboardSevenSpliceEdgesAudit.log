@@ -1,0 +1,10 @@
+'PEPSProofs.ReadoutBorn.SevenBoundary.mem_bonds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.bonds_union' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.bonds_disjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.bonds_rim' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.bonds_seam' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.middle_union' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.middle_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.internal_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked axioms for 2040 PEPSProofs theorem declarations
+Checked 16 direct dependencies for normalization counts of the two regions and their common bonds

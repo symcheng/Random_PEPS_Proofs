@@ -1,0 +1,3 @@
+'PEPSProofs.ReadoutBorn.CheckerboardDirect.exterior_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked axioms for 50938 PEPSProofs theorem declarations
+Checked 2 direct dependencies for direct exterior sum with verified polygon inputs

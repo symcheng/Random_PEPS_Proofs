@@ -1,0 +1,182 @@
+{
+  "artifacts": {
+    "command": {
+      "joint": {
+        "files": 2,
+        "first": "2026-12-17T21:02:35+00:00",
+        "last": "2026-12-17T21:13:06+00:00"
+      },
+      "project": {
+        "files": 2,
+        "first": "2026-12-17T14:25:13+00:00",
+        "last": "2026-12-17T14:36:39+00:00"
+      },
+      "project_build": {
+        "files": 2541,
+        "first": "2026-12-17T05:06:41+00:00",
+        "last": "2026-12-17T14:25:11+00:00"
+      },
+      "stars": {
+        "files": 1695,
+        "first": "2026-12-17T15:27:31+00:00",
+        "last": "2026-12-17T21:02:28+00:00"
+      }
+    },
+    "coordinated": {
+      "evidence": {
+        "files": 2,
+        "first": "2026-12-17T13:41:06+00:00",
+        "last": "2026-12-17T13:41:06+00:00"
+      },
+      "join": {
+        "files": 9,
+        "first": "2026-12-17T13:19:22+00:00",
+        "last": "2026-12-17T13:21:57+00:00"
+      },
+      "joint": {
+        "files": 2,
+        "first": "2026-12-17T13:23:16+00:00",
+        "last": "2026-12-17T13:35:49+00:00"
+      },
+      "prerequisites_repeat": {
+        "files": 81,
+        "first": "2026-12-17T03:39:50+00:00",
+        "last": "2026-12-17T03:48:19+00:00"
+      },
+      "project": {
+        "files": 2,
+        "first": "2026-12-17T13:18:33+00:00",
+        "last": "2026-12-17T13:40:06+00:00"
+      },
+      "project_build": {
+        "files": 2460,
+        "first": "2026-12-17T03:48:59+00:00",
+        "last": "2026-12-17T13:17:53+00:00"
+      },
+      "stars": {
+        "files": 1686,
+        "first": "2026-12-17T03:41:12+00:00",
+        "last": "2026-12-17T08:56:44+00:00"
+      }
+    }
+  },
+  "command": {
+    "jobs": 36,
+    "packages": "pinned_external_checkouts",
+    "threads": 16
+  },
+  "disk_KiB": {
+    "audit_evidence": 14356,
+    "certificate_build": 5593876,
+    "external_packages": 9219328,
+    "project_build": 12376252,
+    "whole_workspace": 27265364
+  },
+  "executions": {
+    "command": [
+      {
+        "exit_code": 0,
+        "finish": "2026-12-18T05:13:21+08:00",
+        "seconds": 58352,
+        "stage": "replay.py",
+        "start": "2026-12-17T13:00:49+08:00"
+      }
+    ],
+    "coordinated": [
+      {
+        "exit_code": 0,
+        "finish": "2026-12-17T11:40:41+08:00",
+        "seconds": 3996,
+        "stage": "generation",
+        "start": "2026-12-17T10:34:05+08:00"
+      },
+      {
+        "exit_code": 0,
+        "finish": "2026-12-17T11:40:48+08:00",
+        "seconds": 2710,
+        "stage": "generation_repeat",
+        "start": "2026-12-17T10:55:38+08:00"
+      },
+      {
+        "exit_code": 0,
+        "finish": "2026-12-17T10:48:03+08:00",
+        "seconds": 504,
+        "stage": "witness_prerequisites",
+        "start": "2026-12-17T10:39:39+08:00"
+      },
+      {
+        "exit_code": 0,
+        "finish": "2026-12-17T11:39:17+08:00",
+        "seconds": 208,
+        "stage": "project_setup",
+        "start": "2026-12-17T11:35:49+08:00"
+      },
+      {
+        "exit_code": 0,
+        "finish": "2026-12-17T11:48:41+08:00",
+        "seconds": 770,
+        "stage": "prerequisites_repeat",
+        "start": "2026-12-17T11:35:51+08:00"
+      },
+      {
+        "exit_code": 0,
+        "finish": "2026-12-17T13:00:32+08:00",
+        "seconds": 21,
+        "stage": "audit_inputs",
+        "start": "2026-12-17T13:00:11+08:00"
+      },
+      {
+        "exit_code": 0,
+        "finish": "2026-12-17T21:18:17+08:00",
+        "seconds": 34946,
+        "stage": "project_build",
+        "start": "2026-12-17T11:35:51+08:00"
+      },
+      {
+        "exit_code": 0,
+        "finish": "2026-12-17T16:57:16+08:00",
+        "seconds": 22562,
+        "stage": "stars",
+        "start": "2026-12-17T10:41:14+08:00"
+      },
+      {
+        "exit_code": 0,
+        "finish": "2026-12-17T21:22:42+08:00",
+        "seconds": 34257,
+        "stage": "join",
+        "start": "2026-12-17T11:51:45+08:00"
+      },
+      {
+        "exit_code": 0,
+        "finish": "2026-12-17T21:40:17+08:00",
+        "seconds": 31164,
+        "stage": "project",
+        "start": "2026-12-17T13:00:53+08:00"
+      },
+      {
+        "exit_code": 0,
+        "finish": "2026-12-17T21:36:18+08:00",
+        "seconds": 30921,
+        "stage": "joint",
+        "start": "2026-12-17T13:00:57+08:00"
+      },
+      {
+        "exit_code": 0,
+        "finish": "2026-12-17T21:41:07+08:00",
+        "seconds": 31206,
+        "stage": "evidence",
+        "start": "2026-12-17T13:01:01+08:00"
+      }
+    ]
+  },
+  "input_manifest": "ad7c68334d2fa7378c50baccc2c86101a47d267b2b4c14bafb219710c6eb6a11",
+  "software": {
+    "architecture": "x86_64",
+    "cpp": "c++ (GCC) 11.5.0 20240719 (Red Hat 11.5.0-5)",
+    "git": "git version 2.39.1",
+    "lake": "Lake version 5.0.0-src+c9afcdd (Lean version 4.36.0-rc1)",
+    "lean": "Lean (version 4.36.0-rc1, x86_64-unknown-linux-gnu, commit c9afcddf514a6772bd4d649f7cfc04eff0b9f15e, Release)",
+    "python": "3.9.16",
+    "system": "Linux"
+  }
+}

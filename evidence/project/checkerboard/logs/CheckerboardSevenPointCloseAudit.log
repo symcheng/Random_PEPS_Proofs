@@ -1,0 +1,8 @@
+'PEPSProofs.ReadoutBorn.SevenBoundary.active_pair_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.active_pair_empty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.active_pair_received' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.shared_received' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.transmit_edge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.shared_light_dark' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked axioms for 55085 PEPSProofs theorem declarations
+Checked 19 direct dependencies for paired prices for a whole segment ending in a one-gift singleton

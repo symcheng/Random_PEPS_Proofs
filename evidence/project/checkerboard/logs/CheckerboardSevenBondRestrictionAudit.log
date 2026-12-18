@@ -1,0 +1,9 @@
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.deleteSlots_fixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.restrictSpin_fixes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.loops_deleteSlots' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.loops_restrict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.freeNumerator_restrict' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Checked axioms for 52453 PEPSProofs theorem declarations
+Checked 12 direct dependencies for Audit the eight-label restriction formula for every free subset.

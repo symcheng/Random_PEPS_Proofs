@@ -1,0 +1,6 @@
+'PEPSProofs.ReadoutBorn.CheckerboardEight.price_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardEight.root_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardEight.cost_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardEight.price_activity' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked axioms for 2521 PEPSProofs theorem declarations
+Checked 10 direct dependencies for D = 8 square-root activity, including boundary and seam charges

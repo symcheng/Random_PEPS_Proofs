@@ -1,0 +1,7 @@
+'PEPSProofs.ReadoutBorn.SevenBoundary.peel_family' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.peel_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.family_integrand' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.stocked_arrival' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.stocked_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked axioms for 55216 PEPSProofs theorem declarations
+Checked 19 direct dependencies for Fresh independent link in both pending integrals

@@ -1,0 +1,23 @@
+Checked 105 distinct checkerboard paper instances
+Checked appendix reuse: two full theorems and two sampling clauses
+通过传递公理审计的 Lean 定理入口共 70 个。
+正文  14/14  (100.0%)
+  thm:A  →  thmA, thmA_regular_torus, Circuit.nativePrefix, Circuit.reject_zero_norm
+  fd:thm:toruscontours  →  FrontierFive.torusContours
+  fd:thm:fivefull  →  fiveFullTorus
+  fd:thm:fullfrontier  →  FrontierFive.fullFrontier
+  ext:thm:fullobservables  →  FrontierFive.fullObservables, Circuit.joint, Circuit.Builds.capacity, Circuit.reject_one_gate_pair, Circuit.shared_one_gate_pair, Circuit.reject_zero_shift
+  ext:thm:sampler  →  ReadoutBorn.bornSparseSampling, ReadoutBorn.bornSparseSampling_smallTorus, ReadoutBorn.bornSparseSampling_empty, ReadoutBorn.countedNativeSmallTorusTranscript_gaussian_ae, ReadoutBorn.countedNativeSmallTorusTranscript_gaussian_probability, ReadoutBorn.countedSharpSparseTranscript_cost, ReadoutBorn.countedSharpSparseTranscript_polynomial, ReadoutBorn.countedNativeSmallTorusTranscript_cost_monomial, Circuit.SamplingEval.minimum, Circuit.sparseSampler, Circuit.smallSampler, Circuit.branch_eq
+  ext:thm:densebath  →  ReadoutBorn.denseBath_fixedProfile_log_decay, ReadoutBorn.denseBath_fixedProfile_theorem, ReadoutBorn.denseBath_countedSampler, Circuit.densePair, Circuit.denseSampler, Circuit.denseBasisSampler
+  ext:thm:checkerboardsixqubits  →  ReadoutBorn.checkerboard_joint_all_parameters, ReadoutBorn.checkerboard_joint_paper, Circuit.checkerSampler, Circuit.checkerBasisSampler, Circuit.adaptiveSampler
+  bias:thm:constant  →  BiasConstant.fixed_bias, Circuit.bias
+  thm:phase  →  thmPhase, thmPhase_labelled, thmPhase_torus
+  thm:invertiblegrouping  →  GaugeGrouping.torusGaugeGrouping_fixed, GaugeGrouping.torusGaugeGrouping_growing, GaugeGrouping.torusLargeSignEvent_eq_sSup, GaugeGrouping.isOpen_torusLargeSignEvent, GaugeGrouping.torusPairedIdeal_success_bounds, GaugeGrouping.torusPairedIdeal_success_le_exp, GaugeGrouping.torusPairedImportanceSample_conditionalMean, GaugeGrouping.torusAdaptiveSampling_relativeMSE, GaugeGrouping.torusGaugeNormSq_ae_pos, GaugeGrouping.nativeGaugeTensor_stateCoeff, GaugeGrouping.nativeGaugeAmplitude_eq_literal, GaugeGrouping.torusRealGroupedSign_eq_paired, GaugeGrouping.torusRealGroupedSign_pos, GaugeGrouping.torusPairedEstimate_mean_variance, GaugeGrouping.torusPaired_relative_variance, GaugeGrouping.torusPairedIdeal_exists, GaugeGrouping.measurableSet_torusGaugeSamplingEvent, GaugeGrouping.torusGaugeSamplingEvent_measure, GaugeGrouping.torusAdaptiveSampling_relativeMSE_exp, GaugeGrouping.torusGaugeGrouping_fixed_sampling
+  amp:thm:finitepowers  →  AmplitudeFinitePowers.finite_powers
+  thm:striplog  →  StripLog.stripLog, Circuit.stripLogEval, Circuit.stripArithmetic
+  thm:signedlocalproducts  →  SignedLocalProduct.signed_local_products
+附录  3/36  (8.3%)
+  ext:thm:checkerboardseven  →  AppendixReuse.checkerboardSeven
+  thm:gaugegrouping  →  GaugeGrouping.torusUnitaryGrouping_fixed, GaugeGrouping.torusUnitaryGrouping_growing
+  amp:thm:edgecorrect  →  AppendixReuse.edgeCorrect
+全文  17/50  (34.0%)

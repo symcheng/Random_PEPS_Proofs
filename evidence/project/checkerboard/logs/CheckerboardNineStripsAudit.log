@@ -1,0 +1,8 @@
+'PEPSProofs.ReadoutBorn.CheckerboardNine.strip_offsets' depends on axioms: [propext]
+'PEPSProofs.ReadoutBorn.CheckerboardNine.strip_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardNine.strip_balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardNine.translate_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardNine.correction_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardNine.correction_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked axioms for 1376 PEPSProofs theorem declarations
+Checked 7 direct dependencies for D = 9 strip potential cancellation under all orientations

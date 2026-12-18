@@ -1,0 +1,6 @@
+'PEPSProofs.ReadoutBorn.CheckerboardNine.leaf_constants' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardNine.leaf_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardNine.leaf_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardNine.paired_of_core' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked axioms for 3883 PEPSProofs theorem declarations
+Checked 11 direct dependencies for D = 9 leaf pair on the actual exterior

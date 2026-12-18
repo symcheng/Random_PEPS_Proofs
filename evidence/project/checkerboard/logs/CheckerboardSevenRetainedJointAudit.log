@@ -1,0 +1,20 @@
+'PEPSProofs.ReadoutBorn.SevenGiftCertificate.Retained.traced_cost' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenGiftCertificate.Retained.traced_probe' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenGiftCertificate.Retained.traced_conditional' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenGiftCertificate.Retained.traced_triple' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenGiftCertificate.Retained.paired_charge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenGiftCertificate.Retained.joint_triple' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Checked axioms for 54333 PEPSProofs theorem declarations
+Checked 21 direct dependencies for the mixed and traced three-site Gaussian estimates for a sending dimer

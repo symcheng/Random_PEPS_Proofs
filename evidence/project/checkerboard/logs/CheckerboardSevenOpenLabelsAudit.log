@@ -1,0 +1,6 @@
+'PEPSProofs.ReadoutBorn.SevenBoundary.labels_open' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.test_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.scale_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.kernel_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked axioms for 1999 PEPSProofs theorem declarations
+Checked 9 direct dependencies for open label order and normalization for arbitrary refreshed regions

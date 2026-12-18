@@ -1,0 +1,7 @@
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.frozen_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.frozen_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.contribution_ratios' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Checked axioms for 2817 PEPSProofs theorem declarations
+Checked 10 direct dependencies for Frozen history, exact binary prefactor and two exterior ratios.

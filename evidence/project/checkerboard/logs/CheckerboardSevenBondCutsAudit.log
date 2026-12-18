@@ -1,0 +1,6 @@
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.holder_route' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.holder_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.cut_estimate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.momentTail_of_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked axioms for 52873 PEPSProofs theorem declarations
+Checked 17 direct dependencies for the shared product budget and fourth root on exterior components.

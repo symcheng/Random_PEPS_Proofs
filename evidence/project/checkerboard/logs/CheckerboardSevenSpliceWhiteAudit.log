@@ -1,0 +1,6 @@
+'PEPSProofs.ReadoutBorn.SevenBoundary.pivot_rotate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.pivot_covariant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.white_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.charge_white' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked axioms for 2973 PEPSProofs theorem declarations
+Checked 11 direct dependencies for a fresh independent gift at any active unobserved sending endpoint

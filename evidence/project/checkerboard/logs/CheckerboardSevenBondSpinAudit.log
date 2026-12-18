@@ -1,0 +1,12 @@
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.matching_legs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.siteSpin_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.legSpin_ends' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.spins_to_edges' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.fixedNetwork_integrable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.fixedNetwork_integral' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Checked axioms for 1825 PEPSProofs theorem declarations
+Checked 22 direct dependencies for Fixed-label Gaussian network, endpoint traces and spin fields on the original graph.

@@ -1,0 +1,11 @@
+'PEPSProofs.ReadoutBorn.CheckerboardNine.select_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardNine.row_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardNine.projected_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardNine.projected_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardNine.selected_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.ReadoutGraphDimer.squared_dimerScale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.ReadoutGraphDimer.measurePreserving_uniformDimerCutGaussian' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Checked axioms for 2245 PEPSProofs theorem declarations
+Checked 17 direct dependencies for nine-dimensional physical-row projections and the joint Gaussian law

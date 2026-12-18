@@ -1,0 +1,6 @@
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.packedDelete_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.packedRestrict_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.maskAt_bijective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.freeAt_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked axioms for 52466 PEPSProofs theorem declarations
+Checked 15 direct dependencies for Audit the base-eight free numerator evaluator and complete mask numbering.

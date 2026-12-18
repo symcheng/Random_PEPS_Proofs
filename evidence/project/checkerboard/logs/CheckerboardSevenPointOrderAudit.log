@@ -1,0 +1,5 @@
+'PEPSProofs.ReadoutBorn.SevenBoundary.raw_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.moment_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.measurable_pointMoment' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked axioms for 54769 PEPSProofs theorem declarations
+Checked 9 direct dependencies for independent changes of the two registers of the incoming state

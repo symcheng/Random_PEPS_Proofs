@@ -1,0 +1,20 @@
+'PEPSProofs.ReadoutBorn.SevenGiftCertificate.TracedDimer.one_angle' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenGiftCertificate.TracedDimer.two_angle' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenGiftCertificate.TracedDimer.one_native' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenGiftCertificate.TracedDimer.two_native' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenGiftCertificate.TracedDimer.one_target' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenGiftCertificate.TracedDimer.two_target' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Checked axioms for 53259 PEPSProofs theorem declarations
+Checked 24 direct dependencies for the native one- and two-gift traced dimer prices.

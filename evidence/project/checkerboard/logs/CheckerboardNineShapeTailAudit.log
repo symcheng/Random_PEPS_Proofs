@@ -1,0 +1,6 @@
+'PEPSProofs.ReadoutBorn.CheckerboardNine.seam_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardNine.mass_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardNine.fixed_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardNine.tail_of_decay' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked axioms for 50780 PEPSProofs theorem declarations
+Checked 9 direct dependencies for D = 9 uniformly summable geometric charges outside the measurement ball

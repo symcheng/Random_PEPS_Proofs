@@ -1,0 +1,6 @@
+'PEPSProofs.ReadoutBorn.SevenBoundary.edge_fresh' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.arrival_exterior' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.old_labels' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.arrival_labels' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked axioms for 55208 PEPSProofs theorem declarations
+Checked 16 direct dependencies for Update labels on precisely one fresh joining edge

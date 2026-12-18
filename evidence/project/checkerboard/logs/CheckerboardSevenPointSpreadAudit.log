@@ -1,0 +1,8 @@
+'PEPSProofs.ReadoutBorn.SevenBoundary.spread_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.spread_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.plug_again' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.spread_distinct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.spread_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.start_distinct' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked axioms for 2595 PEPSProofs theorem declarations
+Checked 16 direct dependencies for the combined label register and its injectivity before taking a Gaussian marginal

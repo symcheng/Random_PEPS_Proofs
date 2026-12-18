@@ -1,0 +1,4 @@
+'PEPSProofs.ReadoutBorn.CheckerboardEight.core_edges' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardEight.chosen_core' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked axioms for 3732 PEPSProofs theorem declarations
+Checked 10 direct dependencies for D = 8 conditional core and exact leaf correction

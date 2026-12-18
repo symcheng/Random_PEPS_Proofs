@@ -1,0 +1,9 @@
+'PEPSProofs.ReadoutBorn.SevenBoundary.white_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.ensemble_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.bare_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.one_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.two_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.zero_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.ensemble_pending' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked axioms for 54580 PEPSProofs theorem declarations
+Checked 27 direct dependencies for white and dimer senders on the graph with retained pending inputs

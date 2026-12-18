@@ -1,0 +1,9 @@
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.white_history' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.costBound_of_momentTail' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.joint_of_spin_and_tail' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Checked axioms for 52581 PEPSProofs theorem declarations
+Checked 16 direct dependencies for Both binary sampling protocols, explicitly conditional on spin rows, two inverse moments and their joint tail.

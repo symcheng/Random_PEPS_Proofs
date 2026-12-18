@@ -1,0 +1,4 @@
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.attach_block' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.single_block' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked axioms for 4217 PEPSProofs theorem declarations
+Checked 7 direct dependencies for Audit the two-cut composition and its no-gift singleton specialization.

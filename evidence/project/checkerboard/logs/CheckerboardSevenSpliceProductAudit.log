@@ -1,0 +1,6 @@
+'PEPSProofs.ReadoutBorn.SevenBoundary.rows_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.rows_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.net_union' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.net_union_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked axioms for 2049 PEPSProofs theorem declarations
+Checked 14 direct dependencies for the exact energy under a cut into two pieces

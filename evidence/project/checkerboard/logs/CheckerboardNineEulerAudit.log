@@ -1,0 +1,9 @@
+'PEPSProofs.ReadoutBorn.CheckerboardNine.lift_euler' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardNine.holes_outside' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardNine.filled_connected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardNine.filled_perimeter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardNine.euler_fill' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardNine.filled_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardNine.isolated_euler' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked axioms for 1405 PEPSProofs theorem declarations
+Checked 14 direct dependencies for D = 9 Euler correction after filling isolated holes

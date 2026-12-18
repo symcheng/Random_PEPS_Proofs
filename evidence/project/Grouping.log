@@ -1,0 +1,3 @@
+'PEPSProofs.GaugeGrouping.growing_sign_exponent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.GaugeGrouping.growing_sampling_event' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.GaugeGrouping.ideal_sampling_on_event' depends on axioms: [propext, Classical.choice, Quot.sound]

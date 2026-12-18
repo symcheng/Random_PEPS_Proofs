@@ -1,0 +1,4 @@
+'PEPSProofs.ReadoutBorn.CheckerboardEight.mark_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardEight.torus_dimer' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked axioms for 53344 PEPSProofs theorem declarations
+Checked 5 direct dependencies for D = 8 actual torus dimer with a partial history on one color

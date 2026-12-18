@@ -1,0 +1,6 @@
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.sum_submasks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.sectorAt_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.packedKernel_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.packedMoment_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked axioms for 52479 PEPSProofs theorem declarations
+Checked 13 direct dependencies for Audit signed mask sums and the packed kernel before both moment powers.

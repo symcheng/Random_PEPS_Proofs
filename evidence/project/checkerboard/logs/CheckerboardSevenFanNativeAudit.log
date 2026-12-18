@@ -1,0 +1,7 @@
+'PEPSProofs.ReadoutBorn.SevenBoundary.measurable_linkMatrix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.twoLinks_gram' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.measurable_twoLinks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.one_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.two_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked axioms for 54556 PEPSProofs theorem declarations
+Checked 16 direct dependencies for one and two received links with their original native laws

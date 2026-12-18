@@ -1,0 +1,20 @@
+'PEPSProofs.ReadoutBorn.SevenGiftCertificate.Retained.incoming_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenGiftCertificate.Retained.measurable_incoming' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenGiftCertificate.Retained.incoming_trace' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenGiftCertificate.Retained.sender_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenGiftCertificate.Retained.measurable_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenGiftCertificate.Retained.one_sender' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Checked axioms for 912 PEPSProofs theorem declarations
+Checked 18 direct dependencies for one contracted Gaussian sender and a measured singleton

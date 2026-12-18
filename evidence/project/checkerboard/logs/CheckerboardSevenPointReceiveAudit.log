@@ -1,0 +1,6 @@
+'PEPSProofs.ReadoutBorn.SevenBoundary.deposit_distinct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.received_point' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.last_received' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.last_empty' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked axioms for 54976 PEPSProofs theorem declarations
+Checked 20 direct dependencies for the last actual graph singleton with zero or one incoming marked edge

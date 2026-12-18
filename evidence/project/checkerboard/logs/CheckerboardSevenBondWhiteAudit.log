@@ -1,0 +1,6 @@
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.white_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.white_sender' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.white_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.white_receive' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked axioms for 53746 PEPSProofs theorem declarations
+Checked 14 direct dependencies for commuting a black singleton through any number of nonadjacent white sites.

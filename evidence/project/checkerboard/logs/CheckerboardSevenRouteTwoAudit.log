@@ -1,0 +1,6 @@
+'PEPSProofs.ReadoutBorn.SevenBoundary.widen_seam' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.two_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.active_two_donors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.shared_two_donors' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked axioms for 55237 PEPSProofs theorem declarations
+Checked 14 direct dependencies for Two distinct independent donors send to the same terminal site

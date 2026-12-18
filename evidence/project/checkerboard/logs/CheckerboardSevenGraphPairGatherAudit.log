@@ -1,0 +1,6 @@
+'PEPSProofs.ReadoutBorn.SevenBoundary.net_reindex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.registered_gather' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.registered_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.paired_gather' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked axioms for 54868 PEPSProofs theorem declarations
+Checked 17 direct dependencies for actual registered and merged costs with all joining labels closed

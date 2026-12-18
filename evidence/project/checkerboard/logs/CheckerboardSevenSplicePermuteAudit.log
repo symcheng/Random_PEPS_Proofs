@@ -1,0 +1,7 @@
+'PEPSProofs.ReadoutBorn.SevenBoundary.outgoing_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.flip_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.receiving_measurable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.receiving_relabel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.receiving_same' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked axioms for 2500 PEPSProofs theorem declarations
+Checked 15 direct dependencies for equality of all joining columns with arbitrary spectators

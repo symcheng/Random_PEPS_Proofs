@@ -1,0 +1,8 @@
+'PEPSProofs.ReadoutBorn.SevenDimerCertificate.gaussianDimer_of_cubes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.trace_cubes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.small_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.zero_move' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked axioms for 53684 PEPSProofs theorem declarations
+Checked 14 direct dependencies for Audit the last scalar and all 15 no-gift conditional moments.

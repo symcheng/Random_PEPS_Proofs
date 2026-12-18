@@ -1,0 +1,9 @@
+'PEPSProofs.ReadoutBorn.SevenBoundary.slots_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.swivel_preserving' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.swivel_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.turnSite_preserving' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.turnSite_off' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.turnSite_on' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.physical_swivel' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked axioms for 2952 PEPSProofs theorem declarations
+Checked 16 direct dependencies for the joint rotation of a physical row and its marked virtual label

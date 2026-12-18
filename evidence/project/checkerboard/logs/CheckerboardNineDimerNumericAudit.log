@@ -1,0 +1,3 @@
+'PEPSProofs.ReadoutBorn.CheckerboardNine.poly_checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked axioms for 403 PEPSProofs theorem declarations
+Checked 4 direct dependencies for two exact degree ten angular polynomials

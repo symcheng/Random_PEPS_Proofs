@@ -1,0 +1,5 @@
+'PEPSProofs.ReadoutBorn.SevenBoundary.kernel_inside' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.conditional_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.SevenBoundary.ratio_of_columns' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked axioms for 2009 PEPSProofs theorem declarations
+Checked 12 direct dependencies for conditional graph ratio, including the zero numerator and sharp measurement cases

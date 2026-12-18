@@ -1,0 +1,7 @@
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.pair_move' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.transfer_cases' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEPSProofs.ReadoutBorn.CheckerboardSeven.segments_of_transfer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Checked axioms for 53680 PEPSProofs theorem declarations
+Checked 10 direct dependencies for Check reduction to the small traced number and positive transfer segments.
